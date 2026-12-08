@@ -1,0 +1,22 @@
+# Morphix: previews e revisao visual do design system
+title: Morphix DS Playground
+default_branch: main
+flutter_channel: stable
+widgets_dirs:
+  - lib
+
+previews:
+  # gh-pages (public GitHub Pages), bucket (S3, R2, Azure Blob, GCS) or
+  # artifact (zip attached to the CI run, nothing public).
+  target: gh-pages
+
+diff:
+  themes:
+    - light
+    - dark
+  viewport: 600x380
+  text_scale: 1.0
+  threshold: 0.12
+  max_allowed_percent: 0
+  fail_on_changes: false
+  approval_label: morphix-approved

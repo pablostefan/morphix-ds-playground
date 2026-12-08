@@ -1,0 +1,6 @@
+.dart_tool/
+.packages
+build/
+.morphix/
+pubspec.lock
+pubspec_overrides.yaml

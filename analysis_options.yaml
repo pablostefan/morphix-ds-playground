@@ -1,0 +1,6 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Flutter >= 3.47 depreca material.dart; migrar para material_ui depois.
+    deprecated_member_use: ignore
