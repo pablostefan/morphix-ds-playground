@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "description": "",
+      "category": "Native previews",
+      "tags": [
+        "flutter-preview"
+      ],
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "claro",
+          "name": "Claro",
+          "defaultDark": false
+        },
+        {
+          "id": "escuro",
+          "name": "Escuro",
+          "defaultDark": true
+        }
+      ]
+    },
+    {
+      "id": "card",
+      "title": "Card",
+      "description": "",
+      "category": "Native previews",
+      "tags": [
+        "flutter-preview"
+      ],
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "cartao",
+          "name": "Cartao",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "description": "",
+      "category": "Native previews",
+      "tags": [
+        "flutter-preview"
+      ],
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "acao_destrutiva",
+          "name": "Acao destrutiva",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "description": "Avatar com iniciais, ou imagem quando image e informada.",
+      "category": "Display",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_avatar.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "small",
+          "name": "Small",
+          "defaultDark": false
+        },
+        {
+          "id": "medium",
+          "name": "Medium",
+          "defaultDark": false
+        },
+        {
+          "id": "large",
+          "name": "Large",
+          "defaultDark": false
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "description": "Selo pequeno de status.",
+      "category": "Display",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_badge.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "neutral",
+          "name": "Neutral",
+          "defaultDark": false
+        },
+        {
+          "id": "success",
+          "name": "Success",
+          "defaultDark": false
+        },
+        {
+          "id": "warning",
+          "name": "Warning",
+          "defaultDark": false
+        },
+        {
+          "id": "error",
+          "name": "Error",
+          "defaultDark": false
+        },
+        {
+          "id": "dense",
+          "name": "Dense",
+          "defaultDark": false
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "description": "Faixa de aviso com icone, mensagem e acao opcional.",
+      "category": "Feedback",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/feedback/ds_banner.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "info",
+          "name": "Info",
+          "defaultDark": false
+        },
+        {
+          "id": "success",
+          "name": "Success",
+          "defaultDark": false
+        },
+        {
+          "id": "error",
+          "name": "Error",
+          "defaultDark": false
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "defaultDark": false
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "description": "Botao de acao principal do design system.",
+      "category": "Actions",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/actions/ds_button.dart"
+      ],
+      "previewFiles": [
+        "lib/src/morphix/stories.dart"
+      ],
+      "stories": [
+        {
+          "id": "primary",
+          "name": "Primary",
+          "defaultDark": false
+        },
+        {
+          "id": "secondary",
+          "name": "Secondary",
+          "defaultDark": false
+        },
+        {
+          "id": "danger",
+          "name": "Danger",
+          "defaultDark": false
+        },
+        {
+          "id": "loading",
+          "name": "Loading",
+          "defaultDark": false
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "defaultDark": false
+        },
+        {
+          "id": "icone",
+          "name": "Icone",
+          "defaultDark": false
+        },
+        {
+          "id": "danger_factory",
+          "name": "Danger (factory)",
+          "defaultDark": false
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "ds_card",
+      "title": "Ds Card",
+      "description": "Cartao com titulo e conteudo livre.",
+      "category": "Display",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_card.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "description": "Campo de texto com rotulo e mensagem de erro.",
+      "category": "Inputs",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/inputs/ds_text_field.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false
+        },
+        {
+          "id": "obscure",
+          "name": "Obscure",
+          "defaultDark": false
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "defaultDark": false
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false
+        }
+      ]
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "description": "",
+      "category": "Native previews",
+      "tags": [
+        "flutter-preview"
+      ],
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "botao_com_icone",
+          "name": "Botao com icone",
+          "defaultDark": false
+        }
+      ]
+    }
+  ],
+  "build": {
+    "branch": "main",
+    "branchSlug": "main",
+    "sha": "78ff9f920c92509a65a186df62a9fbb896552d46",
+    "shortSha": "78ff9f920c92",
+    "builtAt": "2026-12-08T02:33:55Z"
+  }
+}
