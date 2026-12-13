@@ -17,12 +17,14 @@
         {
           "id": "claro",
           "name": "Claro",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "example"
         },
         {
           "id": "escuro",
           "name": "Escuro",
-          "defaultDark": true
+          "defaultDark": true,
+          "kind": "example"
         }
       ]
     },
@@ -42,7 +44,8 @@
         {
           "id": "cartao",
           "name": "Cartao",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "example"
         }
       ]
     },
@@ -62,7 +65,8 @@
         {
           "id": "acao_destrutiva",
           "name": "Acao destrutiva",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "example"
         }
       ]
     },
@@ -80,22 +84,38 @@
         {
           "id": "small",
           "name": "Small",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "name": "Ana Souza",
+            "size": "small"
+          }
         },
         {
           "id": "medium",
           "name": "Medium",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "name": "Ana Souza",
+            "size": "medium"
+          }
         },
         {
           "id": "large",
           "name": "Large",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "name": "Ana Souza",
+            "size": "large"
+          }
         },
         {
           "id": "playground",
           "name": "Playground",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -113,32 +133,63 @@
         {
           "id": "neutral",
           "name": "Neutral",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Novo",
+            "tone": "neutral",
+            "dense": false
+          }
         },
         {
           "id": "success",
           "name": "Success",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Novo",
+            "tone": "success",
+            "dense": false
+          }
         },
         {
           "id": "warning",
           "name": "Warning",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Novo",
+            "tone": "warning",
+            "dense": false
+          }
         },
         {
           "id": "error",
           "name": "Error",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Novo",
+            "tone": "error",
+            "dense": false
+          }
         },
         {
           "id": "dense",
           "name": "Dense",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Novo",
+            "tone": "neutral",
+            "dense": true
+          }
         },
         {
           "id": "playground",
           "name": "Playground",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -156,27 +207,49 @@
         {
           "id": "info",
           "name": "Info",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Seus dados foram salvos.",
+            "kind": "info"
+          }
         },
         {
           "id": "success",
           "name": "Success",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Seus dados foram salvos.",
+            "kind": "success"
+          }
         },
         {
           "id": "error",
           "name": "Error",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Seus dados foram salvos.",
+            "kind": "error"
+          }
         },
         {
           "id": "disabled",
           "name": "Disabled",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Seus dados foram salvos.",
+            "kind": "info",
+            "onAction": null
+          }
         },
         {
           "id": "playground",
           "name": "Playground",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -196,42 +269,76 @@
         {
           "id": "primary",
           "name": "Primary",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Continuar",
+            "variant": "primary",
+            "loading": false
+          }
         },
         {
           "id": "secondary",
           "name": "Secondary",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Continuar",
+            "variant": "secondary",
+            "loading": false
+          }
         },
         {
           "id": "danger",
           "name": "Danger",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Continuar",
+            "variant": "danger",
+            "loading": false
+          }
         },
         {
           "id": "loading",
           "name": "Loading",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Continuar",
+            "variant": "primary",
+            "loading": true
+          }
         },
         {
           "id": "disabled",
           "name": "Disabled",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Continuar",
+            "onPressed": null,
+            "variant": "primary",
+            "loading": false
+          }
         },
         {
           "id": "icone",
           "name": "Icone",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "example"
         },
         {
           "id": "danger_factory",
           "name": "Danger (factory)",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "example"
         },
         {
           "id": "playground",
           "name": "Playground",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -249,12 +356,17 @@
         {
           "id": "default",
           "name": "Default",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "title": "Title"
+          }
         },
         {
           "id": "playground",
           "name": "Playground",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -272,22 +384,42 @@
         {
           "id": "default",
           "name": "Default",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "E-mail",
+            "obscure": false,
+            "enabled": true
+          }
         },
         {
           "id": "obscure",
           "name": "Obscure",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "E-mail",
+            "obscure": true,
+            "enabled": true
+          }
         },
         {
           "id": "disabled",
           "name": "Disabled",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "E-mail",
+            "obscure": false,
+            "enabled": true,
+            "onChanged": null
+          }
         },
         {
           "id": "playground",
           "name": "Playground",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -307,7 +439,46 @@
         {
           "id": "botao_com_icone",
           "name": "Botao com icone",
-          "defaultDark": false
+          "defaultDark": false,
+          "kind": "example"
+        }
+      ]
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "description": "A realistic orders page composed from the playground design system.",
+      "category": "Pages",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/pages/order_history_page.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant"
+        }
+      ]
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "description": "A small registration flow with editable details, review, and completion.",
+      "category": "Flows",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/pages/signup_flow.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant"
         }
       ]
     }
@@ -315,8 +486,8 @@
   "build": {
     "branch": "main",
     "branchSlug": "main",
-    "sha": "78ff9f920c92509a65a186df62a9fbb896552d46",
-    "shortSha": "78ff9f920c92",
-    "builtAt": "2026-12-08T02:33:55Z"
+    "sha": "03ad232a0bbe41fdf06b40f15a155d49cd5d813f",
+    "shortSha": "03ad232a0bbe",
+    "builtAt": "2026-12-13T15:43:17Z"
   }
 }
