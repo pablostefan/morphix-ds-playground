@@ -16,7 +16,8 @@ runs:
         known_hosts="$RUNNER_TEMP/morphix-known-hosts"
         umask 077
         printf '%s\n' "$DEPLOY_KEY" > "$key_path"
-        curl -fsSL https://api.github.com/meta | python3 -c 'import json, sys; keys = json.load(sys.stdin)["ssh_keys"]; print("\n".join("github.com " + key for key in keys if key.startswith("ssh-ed25519 ")))' > "$known_hosts"
-        test -s "$known_hosts"
+        # Public host key from https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
+        # Avoid unauthenticated API rate limits on shared GitHub runners.
+        echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$known_hosts"
         echo "GIT_SSH_COMMAND=ssh -i $key_path -o IdentitiesOnly=yes -o UserKnownHostsFile=$known_hosts -o StrictHostKeyChecking=yes" >> "$GITHUB_ENV"
         git config --global url."ssh://git@github.com/pablostefan/morphix".insteadOf "https://github.com/pablostefan/morphix"
