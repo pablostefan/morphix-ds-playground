@@ -58,7 +58,8 @@ jobs:
         with:
           node-version: '22'
       - run: flutter pub get
-      - run: dart run morphix ci run --config morphix.yaml
+      # Preview the Studio changes from Morphix PR #31 in this demo only.
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref codex/studio-voice-playback
         env:
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}
