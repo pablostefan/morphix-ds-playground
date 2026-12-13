@@ -20,3 +20,9 @@ diff:
   max_allowed_percent: 0
   fail_on_changes: false
   approval_label: morphix-approved
+
+# Analisa a leitura acessível dos exemplos nesta PR de teste.
+a11y:
+  enabled: true
+  gate: warn
+  scope: all
