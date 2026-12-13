@@ -20,3 +20,14 @@ diff:
   max_allowed_percent: 0
   fail_on_changes: false
   approval_label: morphix-approved
+
+graph:
+  enabled: true
+
+ai:
+  enabled: true
+
+a11y:
+  enabled: true
+  gate: warn
+  scope: all
