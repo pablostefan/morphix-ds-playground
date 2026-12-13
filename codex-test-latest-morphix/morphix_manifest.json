@@ -526,8 +526,8 @@
   "build": {
     "branch": "codex/test-latest-morphix",
     "branchSlug": "codex-test-latest-morphix",
-    "sha": "2638010b33953802225f380281d2ac0167a1cb36",
-    "shortSha": "2638010b3395",
-    "builtAt": "2026-12-13T22:15:33Z"
+    "sha": "c5a7eeb17af90a0e25a3fcf6f0d9db9022c6b643",
+    "shortSha": "c5a7eeb17af9",
+    "builtAt": "2026-12-13T22:22:34Z"
   }
 }
