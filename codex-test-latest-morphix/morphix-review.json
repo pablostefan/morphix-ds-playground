@@ -1,31 +1,41 @@
 {
   "schemaVersion": 1,
-  "sha": "49426bc133e1c251da8410c945c257d5dc878207",
-  "baseSha": "03ad232a0bbe41fdf06b40f15a155d49cd5d813f",
+  "sha": "fc32251919f584e5627d3738b73e7b6a0358616f",
+  "baseSha": "86584edbdd2a49ede9b8ae85ff4ea74259cd8448",
   "axes": {
     "visual": {
       "enabled": true,
-      "changedComponents": 9,
-      "changedStories": 26,
+      "changedComponents": 11,
+      "changedStories": 28,
       "totalStories": 38,
       "maxPercent": 100.0
     },
     "impact": {
-      "enabled": false
+      "enabled": true,
+      "changed": 11,
+      "dependents": 0,
+      "global": false,
+      "baseAvailable": true,
+      "visuallyConfirmed": 8,
+      "visuallySame": 1,
+      "unverified": 0,
+      "unexpected": 3
     },
     "figma": {
       "enabled": false
     },
     "explain": {
-      "enabled": false
+      "enabled": true,
+      "mode": "deterministic",
+      "components": 13
     },
     "a11y": {
       "enabled": true,
       "findings": 2,
       "newFindings": 0,
-      "readingChanges": 0,
-      "components": 1,
-      "baseAvailable": false,
+      "readingChanges": 6,
+      "components": 3,
+      "baseAvailable": true,
       "blocking": 0
     }
   },
@@ -36,15 +46,22 @@
         "status": "changed",
         "maxContentDiffPercent": 5.24
       },
-      "impact": null,
-      "explain": null,
-      "figma": null,
-      "a11y": {
-        "findings": 2,
-        "newFindings": 0,
-        "readingChanges": 0,
-        "headline": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text)."
-      }
+      "impact": {
+        "role": "none",
+        "via": [],
+        "path": [],
+        "depth": 0,
+        "visual": "unexpected"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
+      "figma": null
     },
     "card": {
       "change": "modified",
@@ -52,9 +69,28 @@
         "status": "changed",
         "maxContentDiffPercent": 0.22
       },
-      "impact": null,
-      "explain": null,
-      "figma": null
+      "impact": {
+        "role": "none",
+        "via": [],
+        "path": [],
+        "depth": 0,
+        "visual": "unexpected"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
+      "figma": null,
+      "a11y": {
+        "findings": 0,
+        "newFindings": 0,
+        "readingChanges": 2,
+        "headline": "Reading changed: Plano Plus\nR$ 29 por mes"
+      }
     },
     "danger_button": {
       "change": "modified",
@@ -63,7 +99,14 @@
         "maxContentDiffPercent": 0
       },
       "impact": null,
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "reasons": [
+          "code_no_pixels"
+        ]
+      },
       "figma": null
     },
     "ds_avatar": {
@@ -72,8 +115,24 @@
         "status": "unchanged",
         "maxContentDiffPercent": 0
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsAvatar"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "same"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: backgroundColor added: Theme.of(context).colorScheme.primaryContainer in ds_avatar.dart:37 (+1 more)",
+        "reasons": [
+          "code_no_pixels"
+        ]
+      },
       "figma": null
     },
     "ds_badge": {
@@ -82,8 +141,24 @@
         "status": "changed",
         "maxContentDiffPercent": 1.51
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsBadge"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
       "figma": null
     },
     "ds_banner": {
@@ -92,8 +167,24 @@
         "status": "changed",
         "maxContentDiffPercent": 13
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsBanner"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "color added: scheme.primary in ds_banner.dart:44 (+1 more)",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
       "figma": null
     },
     "ds_button": {
@@ -102,8 +193,24 @@
         "status": "changed",
         "maxContentDiffPercent": 16.71
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsButton"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:71",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
       "figma": null
     },
     "ds_card": {
@@ -112,8 +219,24 @@
         "status": "changed",
         "maxContentDiffPercent": 0.56
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsCard"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "elevation added: 2 in ds_card.dart:26 (+2 more)",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
       "figma": null
     },
     "ds_notice": {
@@ -122,8 +245,24 @@
         "status": "added",
         "maxContentDiffPercent": 100
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsNotice"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "New component",
+        "reasons": [
+          "component_added"
+        ]
+      },
       "figma": null
     },
     "ds_text_field": {
@@ -132,8 +271,24 @@
         "status": "changed",
         "maxContentDiffPercent": 0.47
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsTextField"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "border added: const OutlineInputBorder() in ds_text_field.dart:33",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
       "figma": null
     },
     "icon_button": {
@@ -142,29 +297,86 @@
         "status": "changed",
         "maxContentDiffPercent": 16.38
       },
-      "impact": null,
-      "explain": null,
+      "impact": {
+        "role": "none",
+        "via": [],
+        "path": [],
+        "depth": 0,
+        "visual": "unexpected"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
       "figma": null
     },
     "order_history_page": {
       "change": "modified",
       "visual": {
-        "status": "unchanged",
-        "maxContentDiffPercent": 0
+        "status": "changed",
+        "maxContentDiffPercent": 21.19
       },
-      "impact": null,
-      "explain": null,
-      "figma": null
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "OrderHistoryPage"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+3 more)",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
+      "figma": null,
+      "a11y": {
+        "findings": 0,
+        "newFindings": 0,
+        "readingChanges": 2,
+        "headline": "Reading changed: Your recent orders, Ana"
+      }
     },
     "signup_flow": {
       "change": "modified",
       "visual": {
-        "status": "unchanged",
-        "maxContentDiffPercent": 0
+        "status": "changed",
+        "maxContentDiffPercent": 16.08
       },
-      "impact": null,
-      "explain": null,
-      "figma": null
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "_SignupFlowState"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74 (+1 more)",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
+      "figma": null,
+      "a11y": {
+        "findings": 0,
+        "newFindings": 0,
+        "readingChanges": 2,
+        "headline": "Reading changed: Join us to track your orders and manage your account."
+      }
     }
   }
 }

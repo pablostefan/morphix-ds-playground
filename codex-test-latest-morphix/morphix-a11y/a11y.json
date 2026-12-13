@@ -1712,7 +1712,7 @@
             24.0,
             268.0,
             342.0,
-            216.0
+            272.0
           ]
         },
         {
@@ -1725,7 +1725,7 @@
           ],
           "rect": [
             44.0,
-            412.0,
+            468.0,
             237.10000610351562,
             52.0
           ]
@@ -1734,7 +1734,7 @@
           "label": "Order #MX-1031\nDelivered\nDesk lamp · Delivered 3 December",
           "rect": [
             24.0,
-            496.0,
+            552.0,
             342.0,
             152.0
           ]
@@ -1751,8 +1751,7 @@
         "2. AS",
         "3. Your recent orders, Ana",
         "4. Track your latest purchases in one place.",
-        "5. Order #MX-1048\nOn its way\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
-        "6. Track order, botão"
+        "5. Order #MX-1048\nOn its way\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00"
       ],
       "nodes": [
         {
@@ -1801,21 +1800,6 @@
             640.0,
             342.0,
             204.0
-          ]
-        },
-        {
-          "label": "Track order",
-          "flags": [
-            "button"
-          ],
-          "actions": [
-            "tap"
-          ],
-          "rect": [
-            44.0,
-            992.0,
-            302.0,
-            72.0
           ]
         }
       ],
