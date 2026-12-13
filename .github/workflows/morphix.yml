@@ -48,6 +48,17 @@ jobs:
       - uses: ./.github/actions/morphix-access
         with:
           deploy-key: ${{ secrets.MORPHIX_DEPLOY_KEY }}
-      - uses: pablostefan/morphix@22bde242ac627c613a30e1060e7ec91288eda95a
+      # GitHub cannot resolve a private remote action from a public repository.
+      # Use the CLI pinned in pubspec.yaml through the read-only deploy key.
+      - uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.50.2'
+          cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: flutter pub get
+      - run: dart run morphix ci run --config morphix.yaml
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MORPHIX_TOKEN: ${{ github.token }}
