@@ -28,12 +28,12 @@ class OrderHistoryPage extends StatelessWidget {
         padding: const EdgeInsets.all(24),
         children: [
           Text(
-            'Good afternoon, Ana',
+            'Your recent orders, Ana',
             style: Theme.of(context).textTheme.headlineSmall,
           ),
           const SizedBox(height: 8),
           const DsBanner(
-            message: 'Your order history is up to date.',
+            message: 'Track your latest purchases in one place.',
             kind: DsBannerKind.info,
           ),
           const SizedBox(height: 24),

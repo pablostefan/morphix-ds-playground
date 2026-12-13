@@ -71,7 +71,7 @@ class _SignupFlowState extends State<SignupFlow> {
       Text('Your details', style: Theme.of(context).textTheme.headlineSmall),
       const SizedBox(height: 16),
       const DsBanner(
-        message: 'Create an account to keep your orders in one place.',
+        message: 'Join us to track your orders and manage your account.',
         kind: DsBannerKind.info,
       ),
       const SizedBox(height: 20),

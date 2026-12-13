@@ -32,7 +32,7 @@ class DsBadge extends StatelessWidget {
     return DecoratedBox(
       decoration: BoxDecoration(
         color: _background(scheme),
-        borderRadius: BorderRadius.circular(DsRadius.pill),
+        borderRadius: BorderRadius.circular(DsRadius.md),
       ),
       child: Padding(
         padding: EdgeInsets.symmetric(
