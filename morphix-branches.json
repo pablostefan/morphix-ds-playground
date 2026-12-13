@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:06:44Z",
+  "generatedAt": "2026-12-13T21:54:09Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -7,6 +7,13 @@
       "branch": "main",
       "shortSha": "03ad232a0bbe",
       "builtAt": "2026-12-13T15:43:17Z",
+      "componentCount": 12
+    },
+    {
+      "slug": "codex-mcp-config-stage2",
+      "branch": "codex/mcp-config-stage2",
+      "shortSha": "b71c4007f7b6",
+      "builtAt": "2026-12-13T21:51:08Z",
       "componentCount": 12
     },
     {
