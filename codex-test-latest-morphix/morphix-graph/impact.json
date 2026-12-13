@@ -8,7 +8,8 @@
       "name": "cardPreview",
       "kind": "story",
       "change": "modified",
-      "file": "lib/src/morphix/native_previews.dart"
+      "file": "lib/src/morphix/native_previews.dart",
+      "component": "card"
     },
     {
       "id": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
@@ -96,6 +97,7 @@
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview",
       "name": "bannerPreview",
       "kind": "story",
+      "component": "banner",
       "depth": 1,
       "path": [
         "bannerPreview",
@@ -110,6 +112,7 @@
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
       "name": "dangerButtonPreview",
       "kind": "story",
+      "component": "danger_button",
       "depth": 1,
       "path": [
         "dangerButtonPreview",
@@ -124,6 +127,7 @@
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview",
       "name": "iconButtonPreview",
       "kind": "story",
+      "component": "icon_button",
       "depth": 1,
       "path": [
         "iconButtonPreview",
@@ -167,6 +171,36 @@
   ],
   "globals": [],
   "components": {
+    "banner": {
+      "role": "dependent",
+      "via": [
+        "ds_banner"
+      ],
+      "path": [
+        "bannerPreview",
+        "DsBanner"
+      ],
+      "depth": 1
+    },
+    "card": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "cardPreview"
+      ],
+      "depth": 0
+    },
+    "danger_button": {
+      "role": "dependent",
+      "via": [
+        "ds_button"
+      ],
+      "path": [
+        "dangerButtonPreview",
+        "DsButton"
+      ],
+      "depth": 1
+    },
     "ds_avatar": {
       "role": "changed",
       "via": [],
@@ -222,6 +256,17 @@
         "DsTextField"
       ],
       "depth": 0
+    },
+    "icon_button": {
+      "role": "dependent",
+      "via": [
+        "ds_button"
+      ],
+      "path": [
+        "iconButtonPreview",
+        "DsButton"
+      ],
+      "depth": 1
     },
     "order_history_page": {
       "role": "changed",

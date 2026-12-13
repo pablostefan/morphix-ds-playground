@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "sha": "c5a7eeb17af90a0e25a3fcf6f0d9db9022c6b643",
+  "sha": "8d30a880bb7cfe99a6fb217d4f5b56869043b85a",
   "baseSha": "e6e1738845aceda017e5b55483af182255787ba5",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 11,
-      "changedStories": 28,
+      "changedStories": 27,
       "totalStories": 38,
       "maxPercent": 100.0
     },
     "impact": {
       "enabled": true,
       "changed": 11,
-      "dependents": 0,
+      "dependents": 3,
       "global": false,
       "baseAvailable": true,
-      "visuallyConfirmed": 8,
-      "visuallySame": 1,
+      "visuallyConfirmed": 11,
+      "visuallySame": 2,
       "unverified": 0,
-      "unexpected": 3
+      "unexpected": 0
     },
     "figma": {
       "enabled": false
@@ -47,11 +47,16 @@
         "maxContentDiffPercent": 5.24
       },
       "impact": {
-        "role": "none",
-        "via": [],
-        "path": [],
-        "depth": 0,
-        "visual": "unexpected"
+        "role": "dependent",
+        "via": [
+          "ds_banner"
+        ],
+        "path": [
+          "bannerPreview",
+          "DsBanner"
+        ],
+        "depth": 1,
+        "visual": "changed"
       },
       "explain": {
         "verdict": "intentional",
@@ -70,11 +75,14 @@
         "maxContentDiffPercent": 0.22
       },
       "impact": {
-        "role": "none",
+        "role": "changed",
         "via": [],
-        "path": [],
+        "path": [
+          "cardPreview"
+        ],
         "depth": 0,
-        "visual": "unexpected"
+        "dependents": [],
+        "visual": "changed"
       },
       "explain": {
         "verdict": "intentional",
@@ -98,7 +106,18 @@
         "status": "unchanged",
         "maxContentDiffPercent": 0
       },
-      "impact": null,
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "ds_button"
+        ],
+        "path": [
+          "dangerButtonPreview",
+          "DsButton"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
       "explain": {
         "verdict": "unknown",
         "confidence": "high",
@@ -174,7 +193,9 @@
           "DsBanner"
         ],
         "depth": 0,
-        "dependents": [],
+        "dependents": [
+          "banner"
+        ],
         "visual": "changed"
       },
       "explain": {
@@ -200,7 +221,10 @@
           "DsButton"
         ],
         "depth": 0,
-        "dependents": [],
+        "dependents": [
+          "danger_button",
+          "icon_button"
+        ],
         "visual": "changed"
       },
       "explain": {
@@ -298,11 +322,16 @@
         "maxContentDiffPercent": 16.38
       },
       "impact": {
-        "role": "none",
-        "via": [],
-        "path": [],
-        "depth": 0,
-        "visual": "unexpected"
+        "role": "dependent",
+        "via": [
+          "ds_button"
+        ],
+        "path": [
+          "iconButtonPreview",
+          "DsButton"
+        ],
+        "depth": 1,
+        "visual": "changed"
       },
       "explain": {
         "verdict": "intentional",

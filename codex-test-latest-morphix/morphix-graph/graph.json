@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "c5a7eeb17af90a0e25a3fcf6f0d9db9022c6b643",
+  "sha": "8d30a880bb7cfe99a6fb217d4f5b56869043b85a",
   "analyzer": "14.7.0",
   "package": "morphix_ds_playground",
   "errors": 0,
@@ -31,28 +31,32 @@
       "kind": "story",
       "name": "bannerPreview",
       "file": "lib/src/morphix/native_previews.dart",
-      "hash": "fb3cf82ae9638846"
+      "hash": "fb3cf82ae9638846",
+      "component": "banner"
     },
     {
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#cardPreview",
       "kind": "story",
       "name": "cardPreview",
       "file": "lib/src/morphix/native_previews.dart",
-      "hash": "38660bd78dab0709"
+      "hash": "38660bd78dab0709",
+      "component": "card"
     },
     {
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
       "kind": "story",
       "name": "dangerButtonPreview",
       "file": "lib/src/morphix/native_previews.dart",
-      "hash": "99c27f0020a988c5"
+      "hash": "99c27f0020a988c5",
+      "component": "danger_button"
     },
     {
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview",
       "kind": "story",
       "name": "iconButtonPreview",
       "file": "lib/src/morphix/native_previews.dart",
-      "hash": "029f13993c4f241b"
+      "hash": "029f13993c4f241b",
+      "component": "icon_button"
     },
     {
       "id": "package:morphix_ds_playground/src/morphix/stories.dart",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "c5a7eeb17af90a0e25a3fcf6f0d9db9022c6b643",
+  "sha": "8d30a880bb7cfe99a6fb217d4f5b56869043b85a",
   "baseSha": "e6e1738845aceda017e5b55483af182255787ba5",
   "mode": "deterministic",
   "evidence": "graph",
@@ -172,8 +172,7 @@
       "affects": [
         "primary",
         "playground",
-        "icone",
-        "loading"
+        "icone"
       ],
       "note": "",
       "deterministic": {
@@ -211,14 +210,6 @@
             "themes": [
               "light",
               "dark"
-            ]
-          },
-          {
-            "id": "loading",
-            "name": "Loading",
-            "percent": 0.5,
-            "themes": [
-              "light"
             ]
           }
         ],
@@ -287,7 +278,10 @@
             ]
           }
         ],
-        "path": [],
+        "path": [
+          "iconButtonPreview",
+          "DsButton"
+        ],
         "files": [
           {
             "path": "lib/src/morphix/native_previews.dart",
@@ -562,7 +556,10 @@
             ]
           }
         ],
-        "path": [],
+        "path": [
+          "bannerPreview",
+          "DsBanner"
+        ],
         "files": [
           {
             "path": "lib/src/morphix/native_previews.dart",
@@ -978,7 +975,10 @@
           "maxContentDiffPercent": 0.0
         },
         "stories": [],
-        "path": [],
+        "path": [
+          "dangerButtonPreview",
+          "DsButton"
+        ],
         "files": [
           {
             "path": "lib/src/morphix/native_previews.dart",
