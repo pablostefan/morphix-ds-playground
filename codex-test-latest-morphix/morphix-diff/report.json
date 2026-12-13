@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T17:21:26.280Z",
+  "generatedAt": "2026-12-13T21:06:31.641Z",
   "baseBranch": "main",
   "baseSlug": "main",
   "baseSha": "03ad232a0bbe41fdf06b40f15a155d49cd5d813f",
   "headBranch": "codex/test-latest-morphix",
   "headSlug": "codex-test-latest-morphix",
-  "headSha": "2df2acfad28cc600c1db68c4afdcfd01ec9ba61c",
+  "headSha": "49426bc133e1c251da8410c945c257d5dc878207",
   "scope": "auto",
   "viewport": {
     "width": 600,
@@ -1708,10 +1708,10 @@
         },
         "loading": {
           "status": "changed",
-          "diffPixels": 529,
+          "diffPixels": 850,
           "totalPixels": 3648000,
-          "diffPercent": 0.015,
-          "contentDiffPercent": 0.65,
+          "diffPercent": 0.023,
+          "contentDiffPercent": 1.04,
           "contentAreaPixels": 81504,
           "bbox": {
             "x": 917,
@@ -1726,11 +1726,11 @@
           "diffImage": "morphix-diff/ds_button/loading/diff.png",
           "variants": {
             "light": {
-              "status": "unchanged",
-              "diffPixels": 339,
+              "status": "changed",
+              "diffPixels": 850,
               "totalPixels": 3648000,
-              "diffPercent": 0.009,
-              "contentDiffPercent": 0.42,
+              "diffPercent": 0.023,
+              "contentDiffPercent": 1.04,
               "contentAreaPixels": 81504,
               "bbox": {
                 "x": 917,
@@ -1740,11 +1740,11 @@
               },
               "regions": [
                 {
-                  "x": 1026,
-                  "y": 761,
-                  "width": 70,
-                  "height": 33,
-                  "pixels": 339
+                  "x": 1036,
+                  "y": 725,
+                  "width": 61,
+                  "height": 69,
+                  "pixels": 850
                 }
               ],
               "width": 2400,
@@ -1754,11 +1754,11 @@
               "diffImage": "morphix-diff/ds_button/loading/diff.png"
             },
             "dark": {
-              "status": "changed",
-              "diffPixels": 529,
+              "status": "unchanged",
+              "diffPixels": 217,
               "totalPixels": 3648000,
-              "diffPercent": 0.015,
-              "contentDiffPercent": 0.65,
+              "diffPercent": 0.006,
+              "contentDiffPercent": 0.27,
               "contentAreaPixels": 81504,
               "bbox": {
                 "x": 917,
@@ -1768,11 +1768,11 @@
               },
               "regions": [
                 {
-                  "x": 1033,
-                  "y": 758,
-                  "width": 64,
-                  "height": 38,
-                  "pixels": 529
+                  "x": 1025,
+                  "y": 725,
+                  "width": 30,
+                  "height": 36,
+                  "pixels": 217
                 }
               ],
               "width": 2400,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "2df2acfad28cc600c1db68c4afdcfd01ec9ba61c",
+  "sha": "49426bc133e1c251da8410c945c257d5dc878207",
   "baseSha": "03ad232a0bbe41fdf06b40f15a155d49cd5d813f",
   "axes": {
     "visual": {
@@ -18,6 +18,15 @@
     },
     "explain": {
       "enabled": false
+    },
+    "a11y": {
+      "enabled": true,
+      "findings": 2,
+      "newFindings": 0,
+      "readingChanges": 0,
+      "components": 1,
+      "baseAvailable": false,
+      "blocking": 0
     }
   },
   "components": {
@@ -29,7 +38,13 @@
       },
       "impact": null,
       "explain": null,
-      "figma": null
+      "figma": null,
+      "a11y": {
+        "findings": 2,
+        "newFindings": 0,
+        "readingChanges": 0,
+        "headline": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text)."
+      }
     },
     "card": {
       "change": "modified",
