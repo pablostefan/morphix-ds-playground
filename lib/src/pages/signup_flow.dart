@@ -9,7 +9,7 @@ import '../widgets/feedback/ds_banner.dart';
 import '../widgets/inputs/ds_text_field.dart';
 
 /// A small registration flow with editable details, review, and completion.
-@Morphix(category: 'Flows')
+@MorphixPage(category: 'Flows', tags: ['morphix:flow'])
 class SignupFlow extends StatefulWidget {
   const SignupFlow({super.key});
 
