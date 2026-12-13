@@ -10,7 +10,7 @@ class DsCard extends StatelessWidget {
     required this.title,
     required this.child,
     this.accent,
-    this.padding = const EdgeInsets.all(DsSpacing.md),
+    this.padding = const EdgeInsets.all(16),
     super.key,
   });
 
