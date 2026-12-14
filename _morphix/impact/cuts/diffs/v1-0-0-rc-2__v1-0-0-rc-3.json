@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T01:00:04Z",
+  "from": {
+    "id": "v1-0-0-rc-2",
+    "label": "v1.0.0-rc.2",
+    "ref": "v1.0.0-rc.2",
+    "sha": "f897bb736a29"
+  },
+  "to": {
+    "id": "v1-0-0-rc-3",
+    "label": "v1.0.0-rc.3",
+    "ref": "v1.0.0-rc.3",
+    "sha": "3c2360b97c12"
+  },
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components"
+    ]
+  },
+  "summary": {
+    "commitsCount": 1,
+    "prsCount": 0,
+    "authorsCount": 1,
+    "componentsAdded": 0,
+    "componentsModified": 2,
+    "componentsRemoved": 0,
+    "tokensChanged": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 2,
+    "globalChange": false
+  },
+  "prs": [],
+  "components": [
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    }
+  ],
+  "tokens": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFilesCount": 1
+}

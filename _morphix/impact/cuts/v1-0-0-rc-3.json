@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "id": "v1-0-0-rc-3",
+  "label": "v1.0.0-rc.3",
+  "ref": "v1.0.0-rc.3",
+  "refKind": "tag",
+  "sha": "3c2360b97c12",
+  "createdAt": "2026-12-14T00:59:58Z",
+  "package": "morphix_ds_playground",
+  "components": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 2,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "card",
+      "title": "Card",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "storyCount": 4,
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_avatar.dart"
+      ],
+      "symbolHashes": {
+        "DsAvatar": "f516a3ef510643a4"
+      }
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "storyCount": 6,
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_badge.dart"
+      ],
+      "symbolHashes": {
+        "DsBadge": "92be4f9e007d8553"
+      }
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "category": "Feedback",
+      "documented": true,
+      "storyCount": 5,
+      "sourcePaths": [
+        "lib/src/widgets/feedback/ds_banner.dart"
+      ],
+      "symbolHashes": {
+        "DsBanner": "ae7db1c19a71dafd"
+      }
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "category": "Actions",
+      "documented": true,
+      "storyCount": 8,
+      "sourcePaths": [
+        "lib/src/widgets/actions/ds_button.dart"
+      ],
+      "symbolHashes": {
+        "DsButton": "9212799a5da4b275"
+      }
+    },
+    {
+      "id": "ds_card",
+      "title": "Ds Card",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "storyCount": 2,
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_card.dart"
+      ],
+      "symbolHashes": {
+        "DsCard": "99969495d7249696"
+      }
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "component",
+      "category": "Feedback",
+      "documented": true,
+      "storyCount": 2,
+      "sourcePaths": [
+        "lib/src/widgets/feedback/ds_notice.dart"
+      ],
+      "symbolHashes": {
+        "DsNotice": "1c0f27e5375e7fee"
+      }
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "kind": "component",
+      "category": "Inputs",
+      "documented": true,
+      "storyCount": 4,
+      "sourcePaths": [
+        "lib/src/widgets/inputs/ds_text_field.dart"
+      ],
+      "symbolHashes": {
+        "DsTextField": "cfd9766d765a1792"
+      }
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "documented": true,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/pages/order_history_page.dart"
+      ],
+      "symbolHashes": {
+        "OrderHistoryPage": "795f4b8237cd3846"
+      }
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "category": "Flows",
+      "documented": true,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/pages/signup_flow.dart"
+      ],
+      "symbolHashes": {
+        "SignupFlow": "1c1ada76ec343822",
+        "_SignupFlowState": "1f1ded4214bdd731"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "name": "DsRadius",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "hash": "d2628ddd39bfb91c"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "name": "DsSpacing",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "hash": "60e0acc75557b763"
+    }
+  ],
+  "edges": [
+    {
+      "from": "order_history_page",
+      "to": "ds_button",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_avatar",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_badge",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_card",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_banner",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_button",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_avatar",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_badge",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_card",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_banner",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_text_field",
+      "kind": "uses"
+    },
+    {
+      "from": "ds_button",
+      "to": "DsSpacing",
+      "kind": "token"
+    },
+    {
+      "from": "ds_badge",
+      "to": "DsRadius",
+      "kind": "token"
+    },
+    {
+      "from": "ds_badge",
+      "to": "DsSpacing",
+      "kind": "token"
+    },
+    {
+      "from": "ds_card",
+      "to": "DsSpacing",
+      "kind": "token"
+    },
+    {
+      "from": "ds_banner",
+      "to": "DsRadius",
+      "kind": "token"
+    },
+    {
+      "from": "ds_banner",
+      "to": "DsSpacing",
+      "kind": "token"
+    }
+  ]
+}
