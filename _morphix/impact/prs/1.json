@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "fc1ba22cf410",
+  "sha": "abd4ec67cb7c",
   "baseSha": "6efc3c14eb47",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-  "updatedAt": "2026-12-14T08:01:30Z",
+  "updatedAt": "2026-12-14T15:26:36Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -22,13 +22,13 @@
     ]
   },
   "summary": {
-    "changedComponents": 13,
+    "changedComponents": 14,
     "internalImpacted": 3,
-    "pagesImpacted": 2,
+    "pagesImpacted": 3,
     "tokensChanged": 1,
-    "nonComponentFiles": 9,
-    "visuallyChanged": 11,
-    "a11yFindings": 0,
+    "nonComponentFiles": 10,
+    "visuallyChanged": 12,
+    "a11yFindings": 4,
     "fuzzFindings": 0,
     "globalChange": false
   },
@@ -54,6 +54,18 @@
       "visualStatus": "changed",
       "maxVisualDiffPercent": 0.22,
       "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+    },
+    {
+      "id": "checkout_flow",
+      "title": "Checkout Flow",
+      "kind": "page",
+      "category": "Flows",
+      "change": "added",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "New component",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow"
     },
     {
       "id": "danger_button",
@@ -243,7 +255,8 @@
     "lib/morphix_ds_playground.dart",
     "lib/src/tokens/ds_spacing.dart",
     "morphix.yaml",
-    "pubspec.yaml"
+    "pubspec.yaml",
+    "test/checkout_flow_test.dart"
   ],
   "externalImpact": null
 }

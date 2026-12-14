@@ -52,6 +52,32 @@
       ]
     },
     {
+      "id": "checkout_flow",
+      "title": "Checkout Flow",
+      "description": "Simulated checkout. No payment or order is sent.",
+      "category": "Flows",
+      "tags": [
+        "morphix:flow"
+      ],
+      "sourcePaths": [
+        "lib/src/pages/checkout_flow.dart"
+      ],
+      "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant"
+        }
+      ]
+    },
+    {
       "id": "danger_button",
       "title": "Danger Button",
       "description": "",
@@ -530,8 +556,8 @@
   "build": {
     "branch": "codex/test-latest-morphix",
     "branchSlug": "codex-test-latest-morphix",
-    "sha": "fc1ba22cf410131c0ed81b5380eff867f318ef13",
-    "shortSha": "fc1ba22cf410",
-    "builtAt": "2026-12-14T07:58:00Z"
+    "sha": "abd4ec67cb7c107376fb88dc42182e82dec3b137",
+    "shortSha": "abd4ec67cb7c",
+    "builtAt": "2026-12-14T15:22:40Z"
   }
 }

@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "sha": "fc1ba22cf410131c0ed81b5380eff867f318ef13",
+  "sha": "abd4ec67cb7c107376fb88dc42182e82dec3b137",
   "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "axes": {
     "visual": {
       "enabled": true,
-      "changedComponents": 11,
-      "changedStories": 28,
-      "totalStories": 38,
+      "changedComponents": 12,
+      "changedStories": 29,
+      "totalStories": 39,
       "maxPercent": 100.0
     },
     "impact": {
       "enabled": true,
-      "changed": 13,
+      "changed": 16,
       "dependents": 3,
       "global": false,
       "baseAvailable": true,
-      "visuallyConfirmed": 11,
+      "visuallyConfirmed": 12,
       "visuallySame": 2,
       "unverified": 0,
       "unexpected": 0
@@ -27,14 +27,14 @@
     "explain": {
       "enabled": true,
       "mode": "deterministic",
-      "components": 13
+      "components": 14
     },
     "a11y": {
       "enabled": true,
-      "findings": 2,
-      "newFindings": 0,
+      "findings": 6,
+      "newFindings": 4,
       "readingChanges": 6,
-      "components": 3,
+      "components": 4,
       "baseAvailable": true,
       "blocking": 0
     }
@@ -98,6 +98,38 @@
         "newFindings": 0,
         "readingChanges": 2,
         "headline": "Reading changed: Plano Plus\nR$ 29 por mes"
+      }
+    },
+    "checkout_flow": {
+      "change": "added",
+      "visual": {
+        "status": "added",
+        "maxContentDiffPercent": 100
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "_CheckoutFlowState"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "New component",
+        "reasons": [
+          "component_added"
+        ]
+      },
+      "figma": null,
+      "a11y": {
+        "findings": 4,
+        "newFindings": 4,
+        "readingChanges": 0,
+        "headline": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text."
       }
     },
     "danger_button": {

@@ -1,10 +1,46 @@
 {
   "schemaVersion": 1,
-  "sha": "fc1ba22cf410131c0ed81b5380eff867f318ef13",
+  "sha": "abd4ec67cb7c107376fb88dc42182e82dec3b137",
   "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "mode": "deterministic",
   "evidence": "graph",
   "components": {
+    "checkout_flow": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "New component",
+      "reasons": [
+        {
+          "code": "component_added",
+          "effect": "intentional",
+          "text": "new component"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "added",
+        "evidence": "graph",
+        "partial": false,
+        "change": "added",
+        "visual": {
+          "status": "added",
+          "maxContentDiffPercent": 100.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/pages/checkout_flow.dart",
+            "change": "added",
+            "cosmetic": false,
+            "otherChanges": true
+          }
+        ],
+        "literals": []
+      }
+    },
     "ds_notice": {
       "verdict": "intentional",
       "confidence": "high",
@@ -222,9 +258,9 @@
           {
             "id": "loading",
             "name": "Loading",
-            "percent": 1.0,
+            "percent": 0.83,
             "themes": [
-              "light"
+              "dark"
             ]
           }
         ],

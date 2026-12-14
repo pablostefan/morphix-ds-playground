@@ -174,6 +174,270 @@
       "findings": []
     },
     {
+      "component": "checkout_flow",
+      "story": "default",
+      "textScale": 1.0,
+      "reading": [
+        "1. Compra simulada · 1 de 4",
+        "2. 25",
+        "3. Carrinho",
+        "4. Mochila urbana\nR$ 89 por unidade",
+        "5. esmaecido, botão",
+        "6. 1",
+        "7. botão",
+        "8. Total: R$ 89",
+        "9. Escolher entrega, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 1 de 4",
+          "rect": [
+            20.0,
+            296.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "25",
+          "rect": [
+            20.0,
+            324.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Carrinho",
+          "rect": [
+            20.0,
+            340.0,
+            350.0,
+            32.0
+          ]
+        },
+        {
+          "label": "Mochila urbana\nR$ 89 por unidade",
+          "rect": [
+            20.0,
+            384.0,
+            239.75,
+            60.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            259.75,
+            390.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "1",
+          "rect": [
+            307.75,
+            404.0,
+            14.25,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            322.0,
+            390.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            456.0,
+            350.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Escolher entrega",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            496.0,
+            350.0,
+            52.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            5
+          ]
+        },
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "component": "checkout_flow",
+      "story": "default",
+      "textScale": 2.0,
+      "reading": [
+        "1. Compra simulada · 1 de 4",
+        "2. 25",
+        "3. Carrinho",
+        "4. Mochila urbana\nR$ 89 por unidade",
+        "5. esmaecido, botão",
+        "6. 1",
+        "7. botão",
+        "8. Total: R$ 89",
+        "9. Escolher entrega, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 1 de 4",
+          "rect": [
+            20.0,
+            82.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "25",
+          "rect": [
+            20.0,
+            210.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Carrinho",
+          "rect": [
+            20.0,
+            226.0,
+            350.0,
+            128.0
+          ]
+        },
+        {
+          "label": "Mochila urbana\nR$ 89 por unidade",
+          "rect": [
+            20.0,
+            366.0,
+            225.75,
+            200.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            245.75,
+            442.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "1",
+          "rect": [
+            293.75,
+            446.0,
+            28.25,
+            40.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            322.0,
+            442.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            578.0,
+            350.0,
+            96.0
+          ]
+        },
+        {
+          "label": "Escolher entrega",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            690.0,
+            350.0,
+            72.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            5
+          ]
+        },
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            7
+          ]
+        }
+      ]
+    },
+    {
       "component": "danger_button",
       "story": "acao_destrutiva",
       "textScale": 1.0,
@@ -1989,10 +2253,11 @@
     }
   ],
   "summary": {
-    "stories": 76,
-    "findings": 2,
+    "stories": 78,
+    "findings": 6,
     "byKind": {
-      "offscreen": 2
+      "offscreen": 2,
+      "missing_label": 4
     }
   }
 }

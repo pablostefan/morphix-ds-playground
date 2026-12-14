@@ -19,6 +19,29 @@
       "component": "card"
     },
     {
+      "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "name": "CheckoutFlow",
+      "kind": "widget",
+      "change": "added",
+      "file": "lib/src/pages/checkout_flow.dart",
+      "component": "checkout_flow"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "name": "_CheckoutFlowState",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/pages/checkout_flow.dart",
+      "component": "checkout_flow"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_Step",
+      "name": "_Step",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/pages/checkout_flow.dart"
+    },
+    {
       "id": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
       "name": "OrderHistoryPage",
       "kind": "widget",
@@ -201,6 +224,14 @@
       "via": [],
       "path": [
         "cardPreview"
+      ],
+      "depth": 0
+    },
+    "checkout_flow": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "_CheckoutFlowState"
       ],
       "depth": 0
     },
