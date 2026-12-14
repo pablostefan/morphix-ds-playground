@@ -490,8 +490,8 @@
   "build": {
     "branch": "test/azure-pipelines",
     "branchSlug": "test-azure-pipelines",
-    "sha": "cd6aca783624bdb10664a397690a5cc06942f58a",
-    "shortSha": "cd6aca783624",
-    "builtAt": "2026-12-14T05:51:29Z"
+    "sha": "d1e9647f994d0236e667c980f0781783c6bf6318",
+    "shortSha": "d1e9647f994d",
+    "builtAt": "2026-12-14T06:01:29Z"
   }
 }
