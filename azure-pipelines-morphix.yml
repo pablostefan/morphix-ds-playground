@@ -1,12 +1,20 @@
 trigger:
   branches:
     include:
-      - test/azure-pipelines
+      - main
 
 pr:
   branches:
     include:
-      - test/azure-pipelines
+      - main
+
+schedules:
+  - cron: '0 3 * * *'
+    displayName: Remove previews of closed PRs
+    branches:
+      include:
+        - main
+    always: true
 
 resources:
   repositories:
@@ -17,9 +25,10 @@ resources:
       endpoint: github-morphix
 
 pool:
-  name: Default
+  vmImage: ubuntu-latest
 
 steps:
   - template: templates/azure-pipelines/morphix.yml@morphix
     parameters:
+      config: morphix-azure.yaml
       azureSubscription: azure-morphix-storage
