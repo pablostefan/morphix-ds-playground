@@ -23,7 +23,7 @@ class ProfileCard extends StatelessWidget {
       child: Row(
         children: [
           DsAvatar(name: name, size: DsAvatarSize.large),
-          const SizedBox(width: DsSpacing.md),
+          const SizedBox(width: DsSpacing.lg),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
