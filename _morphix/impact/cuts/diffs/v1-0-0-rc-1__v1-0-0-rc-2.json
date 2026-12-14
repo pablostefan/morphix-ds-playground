@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T00:59:36Z",
+  "from": {
+    "id": "v1-0-0-rc-1",
+    "label": "v1.0.0-rc.1",
+    "ref": "v1.0.0-rc.1",
+    "sha": "2d176b1771cc"
+  },
+  "to": {
+    "id": "v1-0-0-rc-2",
+    "label": "v1.0.0-rc.2",
+    "ref": "v1.0.0-rc.2",
+    "sha": "f897bb736a29"
+  },
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "tokens_changed"
+    ]
+  },
+  "summary": {
+    "commitsCount": 1,
+    "prsCount": 0,
+    "authorsCount": 1,
+    "componentsAdded": 0,
+    "componentsModified": 2,
+    "componentsRemoved": 0,
+    "tokensChanged": 2,
+    "internalImpacted": 4,
+    "pagesImpacted": 2,
+    "globalChange": false
+  },
+  "prs": [],
+  "components": [
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 2,
+      "prs": []
+    },
+    {
+      "id": "ds_card",
+      "title": "Ds Card",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 2,
+      "prs": []
+    }
+  ],
+  "tokens": [
+    {
+      "name": "DsRadius",
+      "change": "modified",
+      "impactedCount": 4
+    },
+    {
+      "name": "DsSpacing",
+      "change": "modified",
+      "impactedCount": 4
+    }
+  ],
+  "impacted": [
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "depth": 1,
+      "via": [
+        "DsRadius",
+        "DsSpacing"
+      ],
+      "chain": [
+        "Ds Badge",
+        "DsRadius"
+      ]
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "depth": 1,
+      "via": [
+        "DsRadius",
+        "DsSpacing"
+      ],
+      "chain": [
+        "Ds Banner",
+        "DsRadius"
+      ]
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "DsRadius",
+        "DsSpacing",
+        "ds_button",
+        "ds_card"
+      ],
+      "chain": [
+        "Order History Page",
+        "Ds Button"
+      ]
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "DsRadius",
+        "DsSpacing",
+        "ds_button",
+        "ds_card"
+      ],
+      "chain": [
+        "Signup Flow",
+        "Ds Button"
+      ]
+    }
+  ],
+  "globals": [],
+  "nonComponentFilesCount": 1
+}

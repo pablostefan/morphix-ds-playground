@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T00:58:58Z",
+  "generatedAt": "2026-12-14T00:59:36Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -55,6 +55,25 @@
     }
   ],
   "cuts": [
+    {
+      "id": "v1-0-0-rc-2",
+      "label": "v1.0.0-rc.2",
+      "ref": "v1.0.0-rc.2",
+      "refKind": "tag",
+      "sha": "f897bb736a29",
+      "createdAt": "2026-12-14T00:59:28Z",
+      "previousCutId": "v1-0-0-rc-1",
+      "diffFile": "v1-0-0-rc-1__v1-0-0-rc-2.json",
+      "summary": {
+        "prsCount": 0,
+        "risk": "medium",
+        "componentsAdded": 0,
+        "componentsModified": 2,
+        "componentsRemoved": 0,
+        "tokensChanged": 2,
+        "impactedCount": 4
+      }
+    },
     {
       "id": "v1-0-0-rc-1",
       "label": "v1.0.0-rc.1",
