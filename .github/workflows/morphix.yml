@@ -35,7 +35,18 @@ jobs:
       - run: flutter pub get
         working-directory: apps/checkout
       - run: flutter analyze --no-fatal-infos
-      - run: flutter test
+      - name: Test design system and checkout analytics
+        id: tests
+        run: flutter test
+        env:
+          MORPHIX_ANALYTICS_REPORT: build/morphix/analytics.json
+      - name: Upload checkout analytics
+        if: always() && steps.tests.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: morphix-analytics
+          path: build/morphix/analytics.json
+          if-no-files-found: error
       - run: flutter test
         working-directory: apps/checkout
 

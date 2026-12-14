@@ -43,6 +43,16 @@ O teste confere as quatro visualizações (`cart`, `delivery`, `review` e
 Os seis eventos valem para uma compra sem voltar ou reiniciar. Revisitar
 uma tela gera outra visualização legítima.
 
+O job `checks` salva o relatório no artefato `morphix-analytics`, inclusive
+quando uma asserção falha. Para reproduzir localmente, rode a suíte completa:
+
+```bash
+MORPHIX_ANALYTICS_REPORT=build/morphix/analytics.json flutter test
+```
+
+O JSON mostra eventos esperados e observados por cenário e os problemas
+encontrados. Os valores das propriedades ficam fora do relatório.
+
 ## Integração
 
 O workflow executa a CLI do SDK e seleciona o Studio com `--studio-ref main`. Para atualizar o SDK e as anotações, ajuste as duas referências Git no `pubspec.yaml` para o mesmo commit publicado e resolva as dependências da raiz e do checkout.
