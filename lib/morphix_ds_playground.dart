@@ -12,3 +12,4 @@ export 'src/widgets/feedback/ds_notice.dart';
 export 'src/widgets/inputs/ds_text_field.dart';
 export 'src/pages/order_history_page.dart';
 export 'src/pages/signup_flow.dart';
+export 'src/pages/checkout_flow.dart';
