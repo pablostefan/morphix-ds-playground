@@ -315,7 +315,8 @@
       "affects": [
         "primary",
         "playground",
-        "icone"
+        "icone",
+        "loading"
       ],
       "note": "",
       "deterministic": {
@@ -352,6 +353,14 @@
             "percent": 16.38,
             "themes": [
               "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "loading",
+            "name": "Loading",
+            "percent": 0.72,
+            "themes": [
               "dark"
             ]
           }
