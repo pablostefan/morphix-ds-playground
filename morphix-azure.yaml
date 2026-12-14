@@ -1,0 +1,36 @@
+# Morphix: previews e revisao visual do design system (Azure Storage $web)
+title: Morphix DS Playground
+default_branch: main
+flutter_channel: stable
+widgets_dirs:
+  - lib
+
+previews:
+  target: bucket
+  public_url: https://stmorphixpablo01.z13.web.core.windows.net
+  bucket:
+    provider: azure
+    account: stmorphixpablo01
+    name: '$web'
+
+diff:
+  themes:
+    - light
+    - dark
+  viewport: 600x380
+  text_scale: 1.0
+  threshold: 0.12
+  max_allowed_percent: 0
+  fail_on_changes: false
+  approval_label: morphix-approved
+
+graph:
+  enabled: true
+
+ai:
+  enabled: true
+
+a11y:
+  enabled: true
+  gate: warn
+  scope: all
