@@ -86,9 +86,8 @@ jobs:
         with:
           name: morphix-analytics
           path: build/morphix
-      - run: dart run morphix ci run --config morphix.yaml --studio-ref "$STUDIO_REF"
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref main
         env:
-          STUDIO_REF: ${{ github.head_ref == 'codex/phase6-checkout' && 'codex/phase6-analytics' || 'main' }}
           MORPHIX_PUBLISH_ANALYTICS: ${{ steps.analytics.outcome == 'success' }}
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}
