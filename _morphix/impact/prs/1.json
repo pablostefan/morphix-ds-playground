@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "number": "1",
+  "title": "Teste: validar Morphix com componentes, página e fluxo",
+  "branch": "codex/test-latest-morphix",
+  "branchSlug": "codex-test-latest-morphix",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "e0bf39a5c15f",
+  "baseSha": "e6e1738845ac",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
+  "updatedAt": "2026-12-14T00:56:12Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 13,
+    "internalImpacted": 3,
+    "pagesImpacted": 2,
+    "tokensChanged": 0,
+    "nonComponentFiles": 4,
+    "visuallyChanged": 11,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 5.24,
+      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+    },
+    {
+      "id": "card",
+      "title": "Card",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.22,
+      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "same",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change; code: title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+    },
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "same",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change; code: backgroundColor added: Theme.of(context).colorScheme.primaryContainer in ds_avatar.dart:37 (+1 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar"
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 1.51,
+      "explainHeadline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "modified",
+      "impactedCount": 1,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 13.0,
+      "explainHeadline": "color added: scheme.primary in ds_banner.dart:44 (+1 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "category": "Actions",
+      "change": "modified",
+      "impactedCount": 2,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 16.71,
+      "explainHeadline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:71",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+    },
+    {
+      "id": "ds_card",
+      "title": "Ds Card",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.56,
+      "explainHeadline": "elevation added: 2 in ds_card.dart:26 (+2 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard"
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "added",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "New component",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "kind": "component",
+      "category": "Inputs",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.47,
+      "explainHeadline": "border added: const OutlineInputBorder() in ds_text_field.dart:33",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField"
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 16.38,
+      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 21.19,
+      "explainHeadline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+3 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "category": "Flows",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 16.08,
+      "explainHeadline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74 (+1 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
+    }
+  ],
+  "impacted": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_banner"
+      ],
+      "chain": [
+        "bannerPreview",
+        "DsBanner"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "dangerButtonPreview",
+        "DsButton"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "iconButtonPreview",
+        "DsButton"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    }
+  ],
+  "globals": [],
+  "nonComponentFiles": [
+    ".github/workflows/morphix.yml",
+    "lib/morphix_ds_playground.dart",
+    "morphix.yaml",
+    "pubspec.yaml"
+  ],
+  "externalImpact": null
+}

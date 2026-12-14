@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T00:56:13Z",
+  "title": "Morphix DS Playground",
+  "defaultBranch": "main",
+  "retentionDays": 90,
+  "prs": [
+    {
+      "number": "1",
+      "title": "Teste: validar Morphix com componentes, página e fluxo",
+      "branch": "codex/test-latest-morphix",
+      "branchSlug": "codex-test-latest-morphix",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "e0bf39a5c15f",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
+      "updatedAt": "2026-12-14T00:56:12Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "medium",
+      "changedCount": 13,
+      "impactedCount": 3,
+      "pagesImpacted": 2,
+      "visuallyChanged": 11,
+      "globalChange": false,
+      "componentNames": [
+        "banner",
+        "Banner",
+        "card",
+        "Card",
+        "danger_button",
+        "Danger Button",
+        "ds_avatar",
+        "Ds Avatar",
+        "ds_badge",
+        "Ds Badge",
+        "ds_banner",
+        "Ds Banner",
+        "ds_button",
+        "Ds Button",
+        "ds_card",
+        "Ds Card",
+        "ds_notice",
+        "Ds Notice",
+        "ds_text_field",
+        "Ds Text Field",
+        "icon_button",
+        "Icon Button",
+        "order_history_page",
+        "Order History Page",
+        "signup_flow",
+        "Signup Flow"
+      ]
+    }
+  ],
+  "cuts": [],
+  "config": {
+    "defaultBranch": "main",
+    "previewsTarget": "ghPages",
+    "diffScope": "auto",
+    "axes": {
+      "graph": true,
+      "ai": true,
+      "fuzz": false,
+      "a11y": true,
+      "figma": false
+    },
+    "impactCenter": {
+      "enabled": true,
+      "storage": "static",
+      "retentionDays": 90,
+      "risk": {
+        "mediumImpacted": 5,
+        "highImpacted": 25
+      },
+      "cuts": {
+        "enabled": true,
+        "refPatterns": [
+          "v*-rc.*",
+          "rc/*",
+          "release/*"
+        ],
+        "maxCuts": 30
+      },
+      "teams": {
+        "enabled": false,
+        "webhookEnv": "MORPHIX_TEAMS_WEBHOOK",
+        "onPr": "always",
+        "onCut": true,
+        "maxItems": 8
+      }
+    }
+  }
+}
