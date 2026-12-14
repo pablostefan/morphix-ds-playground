@@ -13,6 +13,7 @@
         "lib/src/morphix/native_previews.dart"
       ],
       "previewFiles": [],
+      "previewSymbol": "package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview",
       "stories": [
         {
           "id": "claro",
@@ -40,6 +41,7 @@
         "lib/src/morphix/native_previews.dart"
       ],
       "previewFiles": [],
+      "previewSymbol": "package:morphix_ds_playground/src/morphix/native_previews.dart#cardPreview",
       "stories": [
         {
           "id": "cartao",
@@ -61,6 +63,7 @@
         "lib/src/morphix/native_previews.dart"
       ],
       "previewFiles": [],
+      "previewSymbol": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
       "stories": [
         {
           "id": "acao_destrutiva",
@@ -435,6 +438,7 @@
         "lib/src/morphix/native_previews.dart"
       ],
       "previewFiles": [],
+      "previewSymbol": "package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview",
       "stories": [
         {
           "id": "botao_com_icone",
@@ -486,8 +490,8 @@
   "build": {
     "branch": "main",
     "branchSlug": "main",
-    "sha": "e6e1738845aceda017e5b55483af182255787ba5",
-    "shortSha": "e6e1738845ac",
-    "builtAt": "2026-12-13T22:03:41Z"
+    "sha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
+    "shortSha": "6efc3c14eb47",
+    "builtAt": "2026-12-14T06:13:04Z"
   }
 }
