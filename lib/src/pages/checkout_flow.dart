@@ -4,9 +4,19 @@ import 'package:morphix_annotations/morphix_annotations.dart';
 import '../widgets/actions/ds_button.dart';
 
 /// Simulated checkout. No payment or order is sent.
-@MorphixPage(category: 'Flows', tags: ['morphix:flow'])
+@MorphixPage(category: 'Flows', tags: ['morphix:flow'], auto: false)
 class CheckoutFlow extends StatefulWidget {
-  const CheckoutFlow({super.key});
+  const CheckoutFlow({super.key}) : _initialStep = _Step.cart;
+
+  const CheckoutFlow.cart({super.key}) : _initialStep = _Step.cart;
+
+  const CheckoutFlow.delivery({super.key}) : _initialStep = _Step.delivery;
+
+  const CheckoutFlow.review({super.key}) : _initialStep = _Step.review;
+
+  const CheckoutFlow.confirmation({super.key}) : _initialStep = _Step.receipt;
+
+  final _Step _initialStep;
 
   @override
   State<CheckoutFlow> createState() => _CheckoutFlowState();
@@ -15,9 +25,15 @@ class CheckoutFlow extends StatefulWidget {
 enum _Step { cart, delivery, review, receipt }
 
 class _CheckoutFlowState extends State<CheckoutFlow> {
-  _Step step = _Step.cart;
+  late _Step step;
   int quantity = 1;
   bool express = false;
+
+  @override
+  void initState() {
+    super.initState();
+    step = widget._initialStep;
+  }
 
   @override
   Widget build(BuildContext context) {
