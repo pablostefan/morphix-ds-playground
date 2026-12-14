@@ -32,8 +32,12 @@ jobs:
         with:
           flutter-version: '3.50.2'
       - run: flutter pub get
+      - run: flutter pub get
+        working-directory: apps/checkout
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
+      - run: flutter test
+        working-directory: apps/checkout
 
   morphix:
     if: >-
@@ -58,7 +62,9 @@ jobs:
         with:
           node-version: '22'
       - run: flutter pub get
-      - run: dart run morphix ci run --config morphix.yaml --studio-ref main
+      - run: flutter pub get
+        working-directory: apps/checkout
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref codex/team-scopes
         env:
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}
