@@ -19,7 +19,8 @@
       "id": "DEMO-102",
       "componentId": "ds_badge",
       "scenario": "Leitor de tela não anuncia o estado de alerta",
-      "status": "confirmed"
+      "status": "confirmed",
+      "fixPr": "9"
     },
     {
       "id": "DEMO-101",
