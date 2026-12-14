@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "issues": [
+    {
+      "id": "DEMO-104",
+      "componentId": "ds_button",
+      "scenario": "Texto cortado ao ampliar a fonte do sistema",
+      "status": "pending"
+    },
+    {
+      "id": "DEMO-103",
+      "componentId": "ds_badge",
+      "scenario": "Contraste baixo no tema escuro",
+      "status": "confirmed",
+      "fixPr": "1",
+      "cutId": "v1-0-0-rc-3"
+    },
+    {
+      "id": "DEMO-102",
+      "componentId": "ds_badge",
+      "scenario": "Leitor de tela não anuncia o estado de alerta",
+      "status": "confirmed"
+    },
+    {
+      "id": "DEMO-101",
+      "componentId": "ds_card",
+      "scenario": "Espaçamento definido pela tela do aplicativo",
+      "status": "excluded"
+    }
+  ]
+}
