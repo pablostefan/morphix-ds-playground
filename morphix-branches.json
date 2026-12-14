@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:55:39Z",
+  "generatedAt": "2026-12-14T05:55:45Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -22,13 +22,6 @@
       "shortSha": "cd6aca783624",
       "builtAt": "2026-12-14T05:51:29Z",
       "componentCount": 12
-    },
-    {
-      "slug": "v1.0.0-rc.3",
-      "branch": "v1.0.0-rc.3",
-      "shortSha": "3c2360b97c12",
-      "builtAt": "2026-12-14T00:59:45Z",
-      "componentCount": 13
     }
   ]
 }
