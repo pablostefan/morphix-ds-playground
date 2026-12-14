@@ -55,6 +55,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Review your details'), findsOneWidget);
+    expect(find.text('Step 2 of 2 · Review details'), findsOneWidget);
     expect(find.text('Ready to create'), findsOneWidget);
     await tester.tap(find.text('Create account'));
     await tester.pumpAndSettle();
@@ -62,6 +63,6 @@ void main() {
 
     await tester.tap(find.text('Start again'));
     await tester.pumpAndSettle();
-    expect(find.text('Your details'), findsOneWidget);
+    expect(find.text('Step 1 of 2 · Your details'), findsOneWidget);
   });
 }

@@ -68,10 +68,13 @@ class _SignupFlowState extends State<SignupFlow> {
     mainAxisSize: MainAxisSize.min,
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text('Your details', style: Theme.of(context).textTheme.headlineSmall),
+      Text(
+        'Step 1 of 2 · Your details',
+        style: Theme.of(context).textTheme.headlineSmall,
+      ),
       const SizedBox(height: 16),
       const DsBanner(
-        message: 'Join us to track your orders and manage your account.',
+        message: 'Enter your name and email to get started.',
         kind: DsBannerKind.info,
       ),
       const SizedBox(height: 20),
@@ -113,7 +116,7 @@ class _SignupFlowState extends State<SignupFlow> {
       ),
       const SizedBox(height: 16),
       DsCard(
-        title: 'Account profile',
+        title: 'Step 2 of 2 · Review details',
         child: Row(
           children: [
             DsAvatar(name: _name, size: DsAvatarSize.large),

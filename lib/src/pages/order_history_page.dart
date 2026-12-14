@@ -28,12 +28,12 @@ class OrderHistoryPage extends StatelessWidget {
         padding: const EdgeInsets.all(24),
         children: [
           Text(
-            'Your recent orders, Ana',
+            'Recent purchases',
             style: Theme.of(context).textTheme.headlineSmall,
           ),
           const SizedBox(height: 8),
           const DsBanner(
-            message: 'Track your latest purchases in one place.',
+            message: 'Select an order to track delivery.',
             kind: DsBannerKind.info,
           ),
           const SizedBox(height: 24),
@@ -46,7 +46,7 @@ class OrderHistoryPage extends StatelessWidget {
                   children: [
                     DsBadge(label: 'On its way', tone: DsBadgeTone.warning),
                     SizedBox(width: 8),
-                    Flexible(child: Text('Estimated delivery: 18 December')),
+                    Flexible(child: Text('Arriving on 18 December')),
                   ],
                 ),
                 const SizedBox(height: 12),
