@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:11:24Z",
+  "generatedAt": "2026-12-14T06:12:23Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -15,13 +15,6 @@
       "shortSha": "ef0c8d1514e3",
       "builtAt": "2026-12-14T06:08:10Z",
       "componentCount": 13
-    },
-    {
-      "slug": "test-azure-pipelines",
-      "branch": "test/azure-pipelines",
-      "shortSha": "d1e9647f994d",
-      "builtAt": "2026-12-14T06:01:29Z",
-      "componentCount": 12
     }
   ]
 }
