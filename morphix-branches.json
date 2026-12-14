@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:00:04Z",
+  "generatedAt": "2026-12-14T01:00:08Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -14,13 +14,6 @@
       "branch": "codex/test-latest-morphix",
       "shortSha": "e0bf39a5c15f",
       "builtAt": "2026-12-14T00:52:06Z",
-      "componentCount": 13
-    },
-    {
-      "slug": "v1.0.0-rc.2",
-      "branch": "v1.0.0-rc.2",
-      "shortSha": "f897bb736a29",
-      "builtAt": "2026-12-14T00:59:10Z",
       "componentCount": 13
     },
     {
