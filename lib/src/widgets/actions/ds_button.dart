@@ -69,7 +69,7 @@ class DsButton extends StatelessWidget {
       DsButtonVariant.primary => FilledButton(
         onPressed: enabled,
         style: FilledButton.styleFrom(
-          padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 16),
+          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
         ),
         child: content,
       ),
