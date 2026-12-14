@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:00:04Z",
+  "generatedAt": "2026-12-14T05:56:08Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,9 +13,9 @@
       "baseBranch": "main",
       "author": "pablostefan",
       "state": "open",
-      "sha": "e0bf39a5c15f",
+      "sha": "aa60656b954b",
       "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-      "updatedAt": "2026-12-14T00:56:12Z",
+      "updatedAt": "2026-12-14T05:56:06Z",
       "closedAt": null,
       "previewAvailable": true,
       "risk": "medium",
@@ -143,7 +143,6 @@
       },
       "teams": {
         "enabled": false,
-        "webhookEnv": "MORPHIX_TEAMS_WEBHOOK",
         "onPr": "always",
         "onCut": true,
         "maxItems": 8

@@ -1,9 +1,36 @@
 {
   "schemaVersion": 1,
-  "sha": "e0bf39a5c15f1a05a9153186d4e1d26f645de5ed",
+  "sha": "aa60656b954b4144a4adc3b2ac272915d159b407",
   "analyzer": "14.7.0",
   "package": "morphix_ds_playground",
   "errors": 0,
+  "deprecatedUsages": [
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "symbol": "DsSpacing.medium",
+      "package": "checkout",
+      "module": "apps/checkout",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "line": 23,
+      "column": 48
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "symbol": "DsButton.legacy",
+      "package": "checkout",
+      "module": "apps/checkout",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "line": 24,
+      "column": 24
+    }
+  ],
+  "analyzedPackages": [
+    ".",
+    "apps/checkout"
+  ],
+  "skippedPackages": [],
   "nodes": [
     {
       "id": "morphix:theme",
@@ -11,6 +38,20 @@
       "name": "Theme.of(context)",
       "hash": "e7bcb08af7801b99",
       "global": true
+    },
+    {
+      "id": "package:checkout/checkout_page.dart",
+      "kind": "file",
+      "name": "apps/checkout/lib/checkout_page.dart",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "hash": "50bfabc5d61c19b6"
+    },
+    {
+      "id": "package:checkout/checkout_page.dart#CheckoutPage",
+      "kind": "widget",
+      "name": "CheckoutPage",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "hash": "c8e1542ec142bc99"
     },
     {
       "id": "package:morphix_ds_playground/morphix_ds_playground.dart",
@@ -192,7 +233,7 @@
       "kind": "file",
       "name": "lib/src/tokens/ds_spacing.dart",
       "file": "lib/src/tokens/ds_spacing.dart",
-      "hash": "43f9d0578cb01c1d"
+      "hash": "1715b62f7e571196"
     },
     {
       "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
@@ -206,14 +247,14 @@
       "kind": "token",
       "name": "DsSpacing",
       "file": "lib/src/tokens/ds_spacing.dart",
-      "hash": "60e0acc75557b763"
+      "hash": "f9a4324fa6705a10"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart",
       "kind": "file",
       "name": "lib/src/widgets/actions/ds_button.dart",
       "file": "lib/src/widgets/actions/ds_button.dart",
-      "hash": "f5a97597df0c8d7f"
+      "hash": "715701ea64df1ef8"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
@@ -221,7 +262,7 @@
       "name": "DsButton",
       "file": "lib/src/widgets/actions/ds_button.dart",
       "component": "ds_button",
-      "hash": "0ac1b7ea7a1c58ea"
+      "hash": "ff88a117ff6e125c"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant",
@@ -371,6 +412,24 @@
       "from": "morphix:theme",
       "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
       "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
       "uncertain": false
     },
     {

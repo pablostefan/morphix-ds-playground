@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "e0bf39a5c15f1a05a9153186d4e1d26f645de5ed",
+  "sha": "aa60656b954b4144a4adc3b2ac272915d159b407",
   "baseSha": "e6e1738845aceda017e5b55483af182255787ba5",
   "mode": "deterministic",
   "evidence": "graph",
@@ -151,20 +151,26 @@
     "ds_button": {
       "verdict": "intentional",
       "confidence": "high",
-      "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:71",
+      "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+1 more)",
       "reasons": [
         {
           "code": "literal_explains",
           "effect": "intentional",
-          "text": "`style` added in `ds_button.dart:71` explains the change",
+          "text": "`style` added in `ds_button.dart:78` explains the change",
           "file": "lib/src/widgets/actions/ds_button.dart",
-          "line": 71
+          "line": 78
         }
       ],
       "causes": [
         {
           "file": "lib/src/widgets/actions/ds_button.dart",
-          "line": 71,
+          "line": 21,
+          "before": "",
+          "after": "@Deprecated('Use DsButton instead.') const DsButton.legacy({required String lab…"
+        },
+        {
+          "file": "lib/src/widgets/actions/ds_button.dart",
+          "line": 78,
           "before": "",
           "after": "FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert…"
         }
@@ -216,9 +222,10 @@
           {
             "id": "loading",
             "name": "Loading",
-            "percent": 0.74,
+            "percent": 0.51,
             "themes": [
-              "light"
+              "light",
+              "dark"
             ]
           }
         ],
@@ -233,7 +240,14 @@
         "literals": [
           {
             "file": "lib/src/widgets/actions/ds_button.dart",
-            "line": 71,
+            "line": 21,
+            "kind": "code",
+            "before": "",
+            "after": "@Deprecated('Use DsButton instead.') const DsButton.legacy({required String lab…"
+          },
+          {
+            "file": "lib/src/widgets/actions/ds_button.dart",
+            "line": 78,
             "kind": "prop_added",
             "name": "style",
             "before": "",

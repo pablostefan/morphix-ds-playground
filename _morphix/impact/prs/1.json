@@ -7,16 +7,17 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "e0bf39a5c15f",
+  "sha": "aa60656b954b",
   "baseSha": "e6e1738845ac",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-  "updatedAt": "2026-12-14T00:56:12Z",
+  "updatedAt": "2026-12-14T05:56:06Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
     "level": "medium",
     "reasons": [
       "changed_components",
+      "tokens_changed",
       "visual_changes"
     ]
   },
@@ -24,8 +25,8 @@
     "changedComponents": 13,
     "internalImpacted": 3,
     "pagesImpacted": 2,
-    "tokensChanged": 0,
-    "nonComponentFiles": 4,
+    "tokensChanged": 1,
+    "nonComponentFiles": 9,
     "visuallyChanged": 11,
     "a11yFindings": 0,
     "fuzzFindings": 0,
@@ -110,7 +111,7 @@
       "impactedCount": 2,
       "visualStatus": "changed",
       "maxVisualDiffPercent": 16.71,
-      "explainHeadline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:71",
+      "explainHeadline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+1 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
     },
     {
@@ -235,7 +236,12 @@
   "globals": [],
   "nonComponentFiles": [
     ".github/workflows/morphix.yml",
+    "README.md",
+    "apps/checkout/lib/checkout_page.dart",
+    "apps/checkout/pubspec.yaml",
+    "apps/checkout/test/checkout_page_test.dart",
     "lib/morphix_ds_playground.dart",
+    "lib/src/tokens/ds_spacing.dart",
     "morphix.yaml",
     "pubspec.yaml"
   ],
