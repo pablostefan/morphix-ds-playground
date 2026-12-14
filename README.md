@@ -32,7 +32,7 @@ Com uma versão do Morphix que suporte `graph.consumers`, abra **Impacto → Gra
 
 ## Integração
 
-O workflow executa a CLI do SDK e seleciona o Studio com `--studio-ref codex/team-scopes`. Para atualizar o SDK e as anotações, ajuste as duas referências Git no `pubspec.yaml` para o mesmo commit publicado e resolva as dependências da raiz e do checkout.
+O workflow executa a CLI do SDK e seleciona o Studio com `--studio-ref main`. Para atualizar o SDK e as anotações, ajuste as duas referências Git no `pubspec.yaml` para o mesmo commit publicado e resolva as dependências da raiz e do checkout.
 
 O Morphix interpreta um subconjunto dos parâmetros do `@Preview`: por exemplo, `theme`, `textScaleFactor` e `localizations` ainda não são aplicados. Consulte a documentação do Morphix para as limitações completas.
 

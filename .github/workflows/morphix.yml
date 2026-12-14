@@ -64,7 +64,7 @@ jobs:
       - run: flutter pub get
       - run: flutter pub get
         working-directory: apps/checkout
-      - run: dart run morphix ci run --config morphix.yaml --studio-ref codex/team-scopes
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref main
         env:
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}
