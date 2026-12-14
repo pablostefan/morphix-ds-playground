@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "sha": "d873608517a58820d56d022fdc6c20a9d8c20ecb",
+  "baseSha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
+  "mode": "deterministic",
+  "evidence": "graph",
+  "components": {
+    "checkout_flow": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "added this.expressDelivery = true in checkout_flow.dart:9 (+12 more)",
+      "reasons": [
+        {
+          "code": "structural_change",
+          "effect": "info",
+          "text": "the code changed in ways no single value describes; compare Base and Head"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 9,
+          "before": "",
+          "after": "this.expressDelivery = true"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 9,
+          "before": "",
+          "after": "this.onEvent"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 36,
+          "before": "",
+          "after": "final bool expressDelivery"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 37,
+          "before": "",
+          "after": "final void Function(String step, String event, {Map<String, Object?> properties…"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 60,
+          "before": "",
+          "after": "_recordView()"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 61,
+          "before": "",
+          "after": "} int get fee => express ? 15 : 0"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 64,
+          "before": "",
+          "after": "int get total => 89 * quantity + fee"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 66,
+          "before": "",
+          "after": "@override void didUpdateWidget(CheckoutFlow oldWidget) {super.didUpdateWidget(o…"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "baseLine": 43,
+          "before": "final total = 89 * quantity + (express ? 15 : 0)",
+          "after": ""
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 163,
+          "before": "",
+          "after": "else if (step == _Step.delivery && !widget.expressDelivery) Text(delivery)"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 187,
+          "before": "(",
+          "after": "_advance"
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "baseLine": 112,
+          "before": "=> setState(() {if (step == _Step.receipt) {quantity = 1; express = false; step…",
+          "after": ""
+        },
+        {
+          "file": "lib/src/pages/checkout_flow.dart",
+          "line": 190,
+          "before": "setState(() => step = _Step.values[step.index - 1])",
+          "after": "_navigate(_Step.values[step.index - 1])"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 100.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/pages/checkout_flow.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 9,
+            "kind": "code",
+            "before": "",
+            "after": "this.expressDelivery = true"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 9,
+            "kind": "code",
+            "before": "",
+            "after": "this.onEvent"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 36,
+            "kind": "code",
+            "before": "",
+            "after": "final bool expressDelivery"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 37,
+            "kind": "code",
+            "before": "",
+            "after": "final void Function(String step, String event, {Map<String, Object?> properties…"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 60,
+            "kind": "code",
+            "before": "",
+            "after": "_recordView()"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 61,
+            "kind": "code",
+            "before": "",
+            "after": "} int get fee => express ? 15 : 0"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 64,
+            "kind": "code",
+            "before": "",
+            "after": "int get total => 89 * quantity + fee"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 66,
+            "kind": "code",
+            "before": "",
+            "after": "@override void didUpdateWidget(CheckoutFlow oldWidget) {super.didUpdateWidget(o…"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "baseLine": 43,
+            "kind": "code",
+            "before": "final total = 89 * quantity + (express ? 15 : 0)",
+            "after": ""
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 163,
+            "kind": "code",
+            "before": "",
+            "after": "else if (step == _Step.delivery && !widget.expressDelivery) Text(delivery)"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 187,
+            "baseLine": 112,
+            "kind": "code",
+            "name": "onPressed",
+            "before": "(",
+            "after": "_advance"
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "baseLine": 112,
+            "kind": "code",
+            "name": "onPressed",
+            "before": "=> setState(() {if (step == _Step.receipt) {quantity = 1; express = false; step…",
+            "after": ""
+          },
+          {
+            "file": "lib/src/pages/checkout_flow.dart",
+            "line": 190,
+            "baseLine": 125,
+            "kind": "code",
+            "name": "onPressed",
+            "before": "setState(() => step = _Step.values[step.index - 1])",
+            "after": "_navigate(_Step.values[step.index - 1])"
+          }
+        ]
+      }
+    }
+  },
+  "tokenCheck": {
+    "tokens": 8,
+    "owners": {
+      "spacing": [
+        "DsSpacing"
+      ],
+      "radius": [
+        "DsRadius"
+      ]
+    },
+    "findings": []
+  }
+}

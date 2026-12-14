@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "number": "10",
+  "title": "Teste · Analytics no checkout com entrega padrão e expressa",
+  "branch": "codex/phase6-checkout",
+  "branchSlug": "codex-phase6-checkout",
+  "baseBranch": "codex/test-latest-morphix",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "d873608517a5",
+  "baseSha": "27f453a62eac",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/10",
+  "updatedAt": "2026-12-14T23:34:08Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 1,
+    "internalImpacted": 0,
+    "pagesImpacted": 1,
+    "tokensChanged": 0,
+    "nonComponentFiles": 4,
+    "visuallyChanged": 1,
+    "a11yFindings": 4,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "checkout_flow",
+      "title": "Checkout Flow",
+      "kind": "page",
+      "category": "Flows",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "added this.expressDelivery = true in checkout_flow.dart:9 (+12 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow"
+    }
+  ],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    ".github/workflows/morphix.yml",
+    "README.md",
+    "pubspec.yaml",
+    "test/checkout_analytics_test.dart"
+  ],
+  "externalImpact": null
+}

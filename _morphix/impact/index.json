@@ -1,10 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:08:15Z",
+  "generatedAt": "2026-12-14T23:34:09Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
   "prs": [
+    {
+      "number": "10",
+      "title": "Teste · Analytics no checkout com entrega padrão e expressa",
+      "branch": "codex/phase6-checkout",
+      "branchSlug": "codex-phase6-checkout",
+      "baseBranch": "codex/test-latest-morphix",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "d873608517a5",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/10",
+      "updatedAt": "2026-12-14T23:34:08Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "medium",
+      "changedCount": 1,
+      "impactedCount": 0,
+      "pagesImpacted": 1,
+      "visuallyChanged": 1,
+      "globalChange": false,
+      "componentNames": [
+        "checkout_flow",
+        "Checkout Flow"
+      ]
+    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",
