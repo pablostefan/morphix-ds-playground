@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "abd4ec67cb7c107376fb88dc42182e82dec3b137",
+  "sha": "188d72c44a6503e118953d201290df2faa2fece5",
   "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "mode": "deterministic",
   "evidence": "graph",
@@ -16,7 +16,38 @@
           "text": "new component"
         }
       ],
-      "causes": [],
+      "causes": [
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 17,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Navegar') Widget checkoutFlowNavigate(BuildContext …"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 21,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Carrinho') Widget checkoutFlowCart(BuildContext con…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 25,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Entrega') Widget checkoutFlowDelivery(BuildContext …"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 29,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Revisão') Widget checkoutFlowReview(BuildContext co…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 33,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Confirmação') Widget checkoutFlowConfirmation(Build…"
+        }
+      ],
       "affects": [],
       "note": "",
       "deterministic": {
@@ -32,13 +63,55 @@
         "path": [],
         "files": [
           {
+            "path": "lib/src/morphix/stories.dart",
+            "change": "modified",
+            "cosmetic": false,
+            "otherChanges": true
+          },
+          {
             "path": "lib/src/pages/checkout_flow.dart",
             "change": "added",
             "cosmetic": false,
             "otherChanges": true
           }
         ],
-        "literals": []
+        "literals": [
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 17,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Navegar') Widget checkoutFlowNavigate(BuildContext …"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 21,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Carrinho') Widget checkoutFlowCart(BuildContext con…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 25,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Entrega') Widget checkoutFlowDelivery(BuildContext …"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 29,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Revisão') Widget checkoutFlowReview(BuildContext co…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 33,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Confirmação') Widget checkoutFlowConfirmation(Build…"
+          }
+        ]
       }
     },
     "ds_notice": {
@@ -185,19 +258,47 @@
       }
     },
     "ds_button": {
-      "verdict": "intentional",
+      "verdict": "unknown",
       "confidence": "high",
-      "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+1 more)",
+      "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+6 more)",
       "reasons": [
         {
-          "code": "literal_explains",
-          "effect": "intentional",
-          "text": "`style` added in `ds_button.dart:78` explains the change",
-          "file": "lib/src/widgets/actions/ds_button.dart",
-          "line": 78
+          "code": "structural_change",
+          "effect": "info",
+          "text": "the code changed in ways no single value describes; compare Base and Head"
         }
       ],
       "causes": [
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 17,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Navegar') Widget checkoutFlowNavigate(BuildContext …"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 21,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Carrinho') Widget checkoutFlowCart(BuildContext con…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 25,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Entrega') Widget checkoutFlowDelivery(BuildContext …"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 29,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Revisão') Widget checkoutFlowReview(BuildContext co…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 33,
+          "before": "",
+          "after": "@Story(CheckoutFlow, name: 'Confirmação') Widget checkoutFlowConfirmation(Build…"
+        },
         {
           "file": "lib/src/widgets/actions/ds_button.dart",
           "line": 21,
@@ -214,8 +315,7 @@
       "affects": [
         "primary",
         "playground",
-        "icone",
-        "loading"
+        "icone"
       ],
       "note": "",
       "deterministic": {
@@ -254,18 +354,16 @@
               "light",
               "dark"
             ]
-          },
-          {
-            "id": "loading",
-            "name": "Loading",
-            "percent": 0.83,
-            "themes": [
-              "dark"
-            ]
           }
         ],
         "path": [],
         "files": [
+          {
+            "path": "lib/src/morphix/stories.dart",
+            "change": "modified",
+            "cosmetic": false,
+            "otherChanges": true
+          },
           {
             "path": "lib/src/widgets/actions/ds_button.dart",
             "change": "modified",
@@ -273,6 +371,41 @@
           }
         ],
         "literals": [
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 17,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Navegar') Widget checkoutFlowNavigate(BuildContext …"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 21,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Carrinho') Widget checkoutFlowCart(BuildContext con…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 25,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Entrega') Widget checkoutFlowDelivery(BuildContext …"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 29,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Revisão') Widget checkoutFlowReview(BuildContext co…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 33,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(CheckoutFlow, name: 'Confirmação') Widget checkoutFlowConfirmation(Build…"
+          },
           {
             "file": "lib/src/widgets/actions/ds_button.dart",
             "line": 21,

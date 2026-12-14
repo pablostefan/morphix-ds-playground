@@ -19,6 +19,46 @@
       "component": "card"
     },
     {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowCart",
+      "name": "checkoutFlowCart",
+      "kind": "story",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowConfirmation",
+      "name": "checkoutFlowConfirmation",
+      "kind": "story",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowDelivery",
+      "name": "checkoutFlowDelivery",
+      "kind": "story",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowNavigate",
+      "name": "checkoutFlowNavigate",
+      "kind": "story",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowReview",
+      "name": "checkoutFlowReview",
+      "kind": "story",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow"
+    },
+    {
       "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
       "name": "CheckoutFlow",
       "kind": "widget",

@@ -62,7 +62,9 @@
       "sourcePaths": [
         "lib/src/pages/checkout_flow.dart"
       ],
-      "previewFiles": [],
+      "previewFiles": [
+        "lib/src/morphix/stories.dart"
+      ],
       "kind": "page",
       "viewport": {
         "width": 390.0,
@@ -70,10 +72,34 @@
       },
       "stories": [
         {
-          "id": "default",
-          "name": "Default",
+          "id": "navegar",
+          "name": "Navegar",
           "defaultDark": false,
-          "kind": "variant"
+          "kind": "example"
+        },
+        {
+          "id": "carrinho",
+          "name": "Carrinho",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "entrega",
+          "name": "Entrega",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "revis_o",
+          "name": "Revisão",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "confirma_o",
+          "name": "Confirmação",
+          "defaultDark": false,
+          "kind": "example"
         }
       ]
     },
@@ -556,8 +582,8 @@
   "build": {
     "branch": "codex/test-latest-morphix",
     "branchSlug": "codex-test-latest-morphix",
-    "sha": "abd4ec67cb7c107376fb88dc42182e82dec3b137",
-    "shortSha": "abd4ec67cb7c",
-    "builtAt": "2026-12-14T15:22:40Z"
+    "sha": "188d72c44a6503e118953d201290df2faa2fece5",
+    "shortSha": "188d72c44a65",
+    "builtAt": "2026-12-14T15:46:01Z"
   }
 }

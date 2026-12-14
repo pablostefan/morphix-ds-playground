@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "abd4ec67cb7c",
+  "sha": "188d72c44a65",
   "baseSha": "6efc3c14eb47",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-  "updatedAt": "2026-12-14T15:26:36Z",
+  "updatedAt": "2026-12-14T15:49:33Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -28,7 +28,7 @@
     "tokensChanged": 1,
     "nonComponentFiles": 10,
     "visuallyChanged": 12,
-    "a11yFindings": 4,
+    "a11yFindings": 8,
     "fuzzFindings": 0,
     "globalChange": false
   },
@@ -123,7 +123,7 @@
       "impactedCount": 2,
       "visualStatus": "changed",
       "maxVisualDiffPercent": 16.71,
-      "explainHeadline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+1 more)",
+      "explainHeadline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+6 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
     },
     {

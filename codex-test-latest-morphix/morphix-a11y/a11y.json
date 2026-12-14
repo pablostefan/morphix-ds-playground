@@ -175,7 +175,7 @@
     },
     {
       "component": "checkout_flow",
-      "story": "default",
+      "story": "navegar",
       "textScale": 1.0,
       "reading": [
         "1. Compra simulada · 1 de 4",
@@ -307,7 +307,7 @@
     },
     {
       "component": "checkout_flow",
-      "story": "default",
+      "story": "navegar",
       "textScale": 2.0,
       "reading": [
         "1. Compra simulada · 1 de 4",
@@ -436,6 +436,862 @@
           ]
         }
       ]
+    },
+    {
+      "component": "checkout_flow",
+      "story": "carrinho",
+      "textScale": 1.0,
+      "reading": [
+        "1. Compra simulada · 1 de 4",
+        "2. 25",
+        "3. Carrinho",
+        "4. Mochila urbana\nR$ 89 por unidade",
+        "5. esmaecido, botão",
+        "6. 1",
+        "7. botão",
+        "8. Total: R$ 89",
+        "9. Escolher entrega, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 1 de 4",
+          "rect": [
+            20.0,
+            296.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "25",
+          "rect": [
+            20.0,
+            324.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Carrinho",
+          "rect": [
+            20.0,
+            340.0,
+            350.0,
+            32.0
+          ]
+        },
+        {
+          "label": "Mochila urbana\nR$ 89 por unidade",
+          "rect": [
+            20.0,
+            384.0,
+            239.75,
+            60.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            259.75,
+            390.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "1",
+          "rect": [
+            307.75,
+            404.0,
+            14.25,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            322.0,
+            390.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            456.0,
+            350.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Escolher entrega",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            496.0,
+            350.0,
+            52.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            5
+          ]
+        },
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "component": "checkout_flow",
+      "story": "carrinho",
+      "textScale": 2.0,
+      "reading": [
+        "1. Compra simulada · 1 de 4",
+        "2. 25",
+        "3. Carrinho",
+        "4. Mochila urbana\nR$ 89 por unidade",
+        "5. esmaecido, botão",
+        "6. 1",
+        "7. botão",
+        "8. Total: R$ 89",
+        "9. Escolher entrega, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 1 de 4",
+          "rect": [
+            20.0,
+            82.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "25",
+          "rect": [
+            20.0,
+            210.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Carrinho",
+          "rect": [
+            20.0,
+            226.0,
+            350.0,
+            128.0
+          ]
+        },
+        {
+          "label": "Mochila urbana\nR$ 89 por unidade",
+          "rect": [
+            20.0,
+            366.0,
+            225.75,
+            200.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            245.75,
+            442.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "1",
+          "rect": [
+            293.75,
+            446.0,
+            28.25,
+            40.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            322.0,
+            442.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            578.0,
+            350.0,
+            96.0
+          ]
+        },
+        {
+          "label": "Escolher entrega",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            690.0,
+            350.0,
+            72.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            5
+          ]
+        },
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "component": "checkout_flow",
+      "story": "entrega",
+      "textScale": 1.0,
+      "reading": [
+        "1. Compra simulada · 2 de 4",
+        "2. 50",
+        "3. Entrega",
+        "4. Entrega expressa\nPadrão · 5 dias úteis · grátis",
+        "5. Total: R$ 89",
+        "6. Revisar pedido, botão",
+        "7. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 2 de 4",
+          "rect": [
+            20.0,
+            262.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "50",
+          "rect": [
+            20.0,
+            290.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Entrega",
+          "rect": [
+            20.0,
+            306.0,
+            350.0,
+            32.0
+          ]
+        },
+        {
+          "label": "Entrega expressa\nPadrão · 5 dias úteis · grátis",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            350.0,
+            350.0,
+            80.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            442.0,
+            350.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Revisar pedido",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            482.0,
+            350.0,
+            52.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            534.0,
+            350.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_flow",
+      "story": "entrega",
+      "textScale": 2.0,
+      "reading": [
+        "1. Compra simulada · 2 de 4",
+        "2. 50",
+        "3. Entrega",
+        "4. Entrega expressa\nPadrão · 5 dias úteis · grátis",
+        "5. Total: R$ 89",
+        "6. Revisar pedido, botão",
+        "7. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 2 de 4",
+          "rect": [
+            20.0,
+            54.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "50",
+          "rect": [
+            20.0,
+            182.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Entrega",
+          "rect": [
+            20.0,
+            198.0,
+            350.0,
+            64.0
+          ]
+        },
+        {
+          "label": "Entrega expressa\nPadrão · 5 dias úteis · grátis",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            274.0,
+            350.0,
+            272.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            558.0,
+            350.0,
+            96.0
+          ]
+        },
+        {
+          "label": "Revisar pedido",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            670.0,
+            350.0,
+            72.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            742.0,
+            350.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_flow",
+      "story": "revis_o",
+      "textScale": 1.0,
+      "reading": [
+        "1. Compra simulada · 3 de 4",
+        "2. 75",
+        "3. Revisão do pedido",
+        "4. 1 × Mochila urbana",
+        "5. Padrão · 5 dias úteis · grátis",
+        "6. Total: R$ 89",
+        "7. Confirmar pedido, botão",
+        "8. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 3 de 4",
+          "rect": [
+            20.0,
+            256.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "75",
+          "rect": [
+            20.0,
+            284.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Revisão do pedido",
+          "rect": [
+            20.0,
+            300.0,
+            350.0,
+            64.0
+          ]
+        },
+        {
+          "label": "1 × Mochila urbana",
+          "rect": [
+            20.0,
+            376.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Padrão · 5 dias úteis · grátis",
+          "rect": [
+            20.0,
+            396.0,
+            350.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            448.0,
+            350.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Confirmar pedido",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            488.0,
+            350.0,
+            52.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            540.0,
+            350.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_flow",
+      "story": "revis_o",
+      "textScale": 2.0,
+      "reading": [
+        "1. Compra simulada · 3 de 4",
+        "2. 75",
+        "3. Revisão do pedido",
+        "4. 1 × Mochila urbana",
+        "5. Padrão · 5 dias úteis · grátis",
+        "6. Total: R$ 89",
+        "7. Confirmar pedido, botão",
+        "8. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 3 de 4",
+          "rect": [
+            20.0,
+            26.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "75",
+          "rect": [
+            20.0,
+            154.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Revisão do pedido",
+          "rect": [
+            20.0,
+            170.0,
+            350.0,
+            192.0
+          ]
+        },
+        {
+          "label": "1 × Mochila urbana",
+          "rect": [
+            20.0,
+            374.0,
+            350.0,
+            80.0
+          ]
+        },
+        {
+          "label": "Padrão · 5 dias úteis · grátis",
+          "rect": [
+            20.0,
+            454.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            586.0,
+            350.0,
+            96.0
+          ]
+        },
+        {
+          "label": "Confirmar pedido",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            698.0,
+            350.0,
+            72.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            770.0,
+            350.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_flow",
+      "story": "confirma_o",
+      "textScale": 1.0,
+      "reading": [
+        "1. Compra simulada · 4 de 4",
+        "2. 100",
+        "3. Pedido confirmado",
+        "4. 1 × Mochila urbana",
+        "5. Padrão · 5 dias úteis · grátis",
+        "6. Simulação concluída. Nenhuma cobrança foi feita.",
+        "7. Total: R$ 89",
+        "8. Nova compra, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 4 de 4",
+          "rect": [
+            20.0,
+            250.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "100",
+          "rect": [
+            20.0,
+            278.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Pedido confirmado",
+          "rect": [
+            20.0,
+            294.0,
+            350.0,
+            64.0
+          ]
+        },
+        {
+          "label": "1 × Mochila urbana",
+          "rect": [
+            20.0,
+            370.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Padrão · 5 dias úteis · grátis",
+          "rect": [
+            20.0,
+            390.0,
+            350.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Simulação concluída. Nenhuma cobrança foi feita.",
+          "rect": [
+            20.0,
+            430.0,
+            350.0,
+            60.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            502.0,
+            350.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Nova compra",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            542.0,
+            350.0,
+            52.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_flow",
+      "story": "confirma_o",
+      "textScale": 2.0,
+      "reading": [
+        "1. Compra simulada · 4 de 4",
+        "2. 100",
+        "3. Pedido confirmado",
+        "4. 1 × Mochila urbana",
+        "5. Padrão · 5 dias úteis · grátis",
+        "6. Simulação concluída. Nenhuma cobrança foi feita.",
+        "7. Total: R$ 89",
+        "8. Nova compra, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 4 de 4",
+          "rect": [
+            20.0,
+            20.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "100",
+          "rect": [
+            20.0,
+            148.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Pedido confirmado",
+          "rect": [
+            20.0,
+            164.0,
+            350.0,
+            192.0
+          ]
+        },
+        {
+          "label": "1 × Mochila urbana",
+          "rect": [
+            20.0,
+            368.0,
+            350.0,
+            80.0
+          ]
+        },
+        {
+          "label": "Padrão · 5 dias úteis · grátis",
+          "rect": [
+            20.0,
+            448.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "Simulação concluída. Nenhuma cobrança foi feita.",
+          "rect": [
+            20.0,
+            568.0,
+            350.0,
+            200.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            780.0,
+            350.0,
+            64.0
+          ]
+        },
+        {
+          "label": "Nova compra",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            892.0,
+            350.0,
+            72.0
+          ]
+        }
+      ],
+      "findings": []
     },
     {
       "component": "danger_button",
@@ -2253,11 +3109,11 @@
     }
   ],
   "summary": {
-    "stories": 78,
-    "findings": 6,
+    "stories": 86,
+    "findings": 10,
     "byKind": {
       "offscreen": 2,
-      "missing_label": 4
+      "missing_label": 8
     }
   }
 }

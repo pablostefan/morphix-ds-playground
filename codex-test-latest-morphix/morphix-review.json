@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sha": "abd4ec67cb7c107376fb88dc42182e82dec3b137",
+  "sha": "188d72c44a6503e118953d201290df2faa2fece5",
   "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 12,
-      "changedStories": 29,
-      "totalStories": 39,
+      "changedStories": 32,
+      "totalStories": 43,
       "maxPercent": 100.0
     },
     "impact": {
       "enabled": true,
-      "changed": 16,
+      "changed": 21,
       "dependents": 3,
       "global": false,
       "baseAvailable": true,
@@ -31,8 +31,8 @@
     },
     "a11y": {
       "enabled": true,
-      "findings": 6,
-      "newFindings": 4,
+      "findings": 10,
+      "newFindings": 8,
       "readingChanges": 6,
       "components": 4,
       "baseAvailable": true,
@@ -126,8 +126,8 @@
       },
       "figma": null,
       "a11y": {
-        "findings": 4,
-        "newFindings": 4,
+        "findings": 8,
+        "newFindings": 8,
         "readingChanges": 0,
         "headline": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text."
       }
@@ -260,11 +260,11 @@
         "visual": "changed"
       },
       "explain": {
-        "verdict": "intentional",
+        "verdict": "unknown",
         "confidence": "high",
-        "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+1 more)",
+        "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+6 more)",
         "reasons": [
-          "literal_explains"
+          "structural_change"
         ]
       },
       "figma": null
