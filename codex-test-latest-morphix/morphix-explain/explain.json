@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sha": "ef0c8d1514e3343e369f50fd65a66390d09a4532",
-  "baseSha": "e6e1738845aceda017e5b55483af182255787ba5",
+  "sha": "fc1ba22cf410131c0ed81b5380eff867f318ef13",
+  "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "mode": "deterministic",
   "evidence": "graph",
   "components": {
@@ -222,10 +222,9 @@
           {
             "id": "loading",
             "name": "Loading",
-            "percent": 0.81,
+            "percent": 1.0,
             "themes": [
-              "light",
-              "dark"
+              "light"
             ]
           }
         ],

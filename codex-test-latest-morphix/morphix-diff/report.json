@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T06:11:16.305Z",
+  "generatedAt": "2026-12-14T08:01:21.359Z",
   "baseBranch": "main",
   "baseSlug": "main",
-  "baseSha": "e6e1738845aceda017e5b55483af182255787ba5",
+  "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "headBranch": "codex/test-latest-morphix",
   "headSlug": "codex-test-latest-morphix",
-  "headSha": "ef0c8d1514e3343e369f50fd65a66390d09a4532",
+  "headSha": "fc1ba22cf410131c0ed81b5380eff867f318ef13",
   "scope": "auto",
   "viewport": {
     "width": 600,
@@ -1708,10 +1708,10 @@
         },
         "loading": {
           "status": "changed",
-          "diffPixels": 657,
+          "diffPixels": 811,
           "totalPixels": 3648000,
-          "diffPercent": 0.018,
-          "contentDiffPercent": 0.81,
+          "diffPercent": 0.022,
+          "contentDiffPercent": 1,
           "contentAreaPixels": 81504,
           "bbox": {
             "x": 917,
@@ -1727,10 +1727,10 @@
           "variants": {
             "light": {
               "status": "changed",
-              "diffPixels": 657,
+              "diffPixels": 811,
               "totalPixels": 3648000,
-              "diffPercent": 0.018,
-              "contentDiffPercent": 0.81,
+              "diffPercent": 0.022,
+              "contentDiffPercent": 1,
               "contentAreaPixels": 81504,
               "bbox": {
                 "x": 917,
@@ -1741,10 +1741,10 @@
               "regions": [
                 {
                   "x": 1025,
-                  "y": 748,
+                  "y": 725,
                   "width": 72,
-                  "height": 48,
-                  "pixels": 657
+                  "height": 70,
+                  "pixels": 811
                 }
               ],
               "width": 2400,
@@ -1754,11 +1754,11 @@
               "diffImage": "morphix-diff/ds_button/loading/diff.png"
             },
             "dark": {
-              "status": "changed",
-              "diffPixels": 516,
+              "status": "unchanged",
+              "diffPixels": 40,
               "totalPixels": 3648000,
-              "diffPercent": 0.014,
-              "contentDiffPercent": 0.63,
+              "diffPercent": 0.001,
+              "contentDiffPercent": 0.05,
               "contentAreaPixels": 81504,
               "bbox": {
                 "x": 917,
@@ -1768,11 +1768,11 @@
               },
               "regions": [
                 {
-                  "x": 1041,
-                  "y": 728,
-                  "width": 56,
-                  "height": 67,
-                  "pixels": 516
+                  "x": 1030,
+                  "y": 774,
+                  "width": 23,
+                  "height": 20,
+                  "pixels": 40
                 }
               ],
               "width": 2400,
