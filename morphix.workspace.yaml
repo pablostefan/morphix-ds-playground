@@ -1,0 +1,7 @@
+scopes:
+  ds:
+    config: morphix.yaml
+    paths: [lib, test, pubspec.yaml, apps/checkout]
+  profile:
+    config: apps/profile/morphix.yaml
+    paths: [lib/src/tokens]

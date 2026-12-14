@@ -1,0 +1,16 @@
+# Catálogo isolado da equipe profile.
+title: Morphix Profile
+default_branch: main
+flutter_channel: stable
+widgets_dirs:
+  - lib
+
+previews:
+  target: artifact
+
+graph:
+  enabled: true
+
+impact_center:
+  enabled: true
+  storage: static

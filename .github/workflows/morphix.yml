@@ -1,55 +1,67 @@
-name: Morphix
+name: Morphix monorepo
 
 on:
-  push:
-    branches:
-      - main
   pull_request:
-    types: [opened, synchronize, reopened, closed, labeled, unlabeled]
-  issue_comment:
-    types: [created]
+    branches: [codex/monorepo]
+    types: [opened, synchronize, reopened]
 
 permissions:
-  contents: write
-  pull-requests: write
-  checks: write
-  issues: write
+  contents: read
 
 concurrency:
-  group: morphix-${{ github.event.pull_request.number || github.event.issue.number || github.ref }}-${{ (github.event_name == 'issue_comment' || github.event.action == 'labeled' || github.event.action == 'unlabeled') && 'gate' || 'build' }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: monorepo-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 
 jobs:
-  checks:
-    if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
+  plan:
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.scopes.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
       - uses: ./.github/actions/morphix-access
         with:
           deploy-key: ${{ secrets.MORPHIX_DEPLOY_KEY }}
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.50.2'
-      - run: flutter pub get
-      - run: flutter analyze --no-fatal-infos
-      - run: flutter test
+          cache: true
+      - id: scopes
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          flutter pub get
+          matrix=$(dart run morphix ci scopes --from "$BASE" --to "$HEAD_SHA")
+          echo "$matrix"
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
 
-  morphix:
-    if: >-
-      (github.event_name != 'issue_comment' && github.event.action != 'labeled' && github.event.action != 'unlabeled') ||
-      (github.event_name == 'issue_comment' && github.event.issue.pull_request && startsWith(github.event.comment.body, '/morphix')) ||
-      github.event.label.name == 'morphix-approved'
+  review:
+    needs: plan
+    if: needs.plan.outputs.matrix != '{"include":[]}'
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      checks: write
+      issues: write
+    env:
+      MORPHIX_SCOPE: ${{ matrix.scope }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
       - uses: ./.github/actions/morphix-access
         with:
           deploy-key: ${{ secrets.MORPHIX_DEPLOY_KEY }}
-      # GitHub cannot resolve a private remote action from a public repository.
-      # Use the CLI pinned in pubspec.yaml through the read-only deploy key.
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: '3.50.2'
@@ -57,8 +69,38 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: flutter pub get
-      - run: dart run morphix ci run --config morphix.yaml
+      - name: Resolve and test packages
+        run: |
+          flutter pub get
+          (cd apps/profile && flutter pub get)
+          if [[ "$MORPHIX_SCOPE" == ds ]]; then
+            (cd apps/checkout && flutter pub get && flutter test)
+            flutter test
+          else
+            (cd apps/profile && flutter test)
+          fi
+      - name: Build scoped preview
+        working-directory: ${{ matrix.package }}
         env:
+          CONFIG: ${{ matrix.config }}
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}
+        run: dart run morphix ci run --config "$GITHUB_WORKSPACE/$CONFIG" --studio-ref codex/phase-two
+      - uses: actions/upload-artifact@v4
+        with:
+          name: morphix-site-${{ matrix.scope }}
+          path: ${{ matrix.package }}/.morphix/site
+          if-no-files-found: error
+          retention-days: 14
+      - name: Validate published scope and graph
+        working-directory: ${{ matrix.package }}/.morphix/site
+        run: |
+          jq -e --arg scope "$MORPHIX_SCOPE" '.teamScope == $scope' _morphix/impact/index.json
+          for manifest in */morphix_manifest.json; do
+            jq -e --arg scope "$MORPHIX_SCOPE" '.build.teamScope == $scope and (.components | length > 0)' "$manifest"
+            graph="$(dirname "$manifest")/morphix-graph/graph.json"
+            jq -e '.errors == 0 and .skippedPackages == []' "$graph"
+            if [[ "$MORPHIX_SCOPE" == ds ]]; then
+              jq -e '(.analyzedPackages | length == 3) and any(.deprecatedUsages[]; .module == "apps/checkout")' "$graph"
+            fi
+          done

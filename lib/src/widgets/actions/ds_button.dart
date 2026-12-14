@@ -18,6 +18,13 @@ class DsButton extends StatelessWidget {
     super.key,
   });
 
+  @Deprecated('Use DsButton instead.')
+  const DsButton.legacy({
+    required String label,
+    VoidCallback? onPressed,
+    Key? key,
+  }) : this(label: label, onPressed: onPressed, key: key);
+
   /// Botao com icone a esquerda.
   const DsButton.icon({
     required this.label,

@@ -1,0 +1,27 @@
+name: profile
+description: Catálogo de perfil da equipe profile para o Morphix.
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  morphix_ds_playground:
+    path: ../..
+  morphix_annotations:
+    git:
+      url: https://github.com/pablostefan/morphix.git
+      path: packages/morphix_annotations
+      ref: 9c0509ccb94e30d906974e4b5d344ccfe1657513
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  morphix:
+    git:
+      url: https://github.com/pablostefan/morphix.git
+      path: packages/morphix
+      ref: 9c0509ccb94e30d906974e4b5d344ccfe1657513
