@@ -530,8 +530,8 @@
   "build": {
     "branch": "codex/test-latest-morphix",
     "branchSlug": "codex-test-latest-morphix",
-    "sha": "aa60656b954b4144a4adc3b2ac272915d159b407",
-    "shortSha": "aa60656b954b",
-    "builtAt": "2026-12-14T05:52:07Z"
+    "sha": "ef0c8d1514e3343e369f50fd65a66390d09a4532",
+    "shortSha": "ef0c8d1514e3",
+    "builtAt": "2026-12-14T06:08:10Z"
   }
 }
