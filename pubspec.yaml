@@ -12,7 +12,7 @@ dependencies:
     git:
       url: https://github.com/pablostefan/morphix.git
       path: packages/morphix_annotations
-      ref: d1e67f8dd294eceef7793d5c3854a869f7f8acae
+      ref: bab89799385c6c0c9e11591c3343e371c8b2f9de
 
 dev_dependencies:
   flutter_test:
@@ -22,4 +22,4 @@ dev_dependencies:
     git:
       url: https://github.com/pablostefan/morphix.git
       path: packages/morphix
-      ref: d1e67f8dd294eceef7793d5c3854a869f7f8acae
+      ref: bab89799385c6c0c9e11591c3343e371c8b2f9de

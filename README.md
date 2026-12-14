@@ -53,6 +53,11 @@ MORPHIX_ANALYTICS_REPORT=build/morphix/analytics.json flutter test
 O JSON mostra eventos esperados e observados por cenário e os problemas
 encontrados. Os valores das propriedades ficam fora do relatório.
 
+O job `morphix` restaura o artefato da mesma execução para publicar o
+relatório junto com a prévia. Abra **Impacto → Analytics** na branch em
+revisão para conferir os dois cenários e localizar falhas por etapa.
+Se faltar o relatório, a comparação visual continua disponível.
+
 ## Integração
 
 O workflow executa a CLI do SDK e seleciona o Studio com `--studio-ref main`. Para atualizar o SDK e as anotações, ajuste as duas referências Git no `pubspec.yaml` para o mesmo commit publicado e resolva as dependências da raiz e do checkout.
