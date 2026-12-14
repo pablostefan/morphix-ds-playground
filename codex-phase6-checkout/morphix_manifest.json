@@ -588,8 +588,8 @@
   "build": {
     "branch": "codex/phase6-checkout",
     "branchSlug": "codex-phase6-checkout",
-    "sha": "d873608517a58820d56d022fdc6c20a9d8c20ecb",
-    "shortSha": "d873608517a5",
-    "builtAt": "2026-12-14T23:33:00Z"
+    "sha": "a9cba2479cff9f4d071536f353d31d557bd841f9",
+    "shortSha": "a9cba2479cff",
+    "builtAt": "2026-12-14T23:44:25Z"
   }
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T23:34:01.017Z",
+  "generatedAt": "2026-12-14T23:45:12.463Z",
   "baseBranch": "codex/test-latest-morphix",
   "baseSlug": "codex-test-latest-morphix",
   "baseSha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
   "headBranch": "codex/phase6-checkout",
   "headSlug": "codex-phase6-checkout",
-  "headSha": "d873608517a58820d56d022fdc6c20a9d8c20ecb",
+  "headSha": "a9cba2479cff9f4d071536f353d31d557bd841f9",
   "scope": "auto",
   "viewport": {
     "width": 600,
