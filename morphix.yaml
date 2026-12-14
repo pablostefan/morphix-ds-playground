@@ -31,3 +31,7 @@ a11y:
   enabled: true
   gate: warn
   scope: all
+
+impact_center:
+  enabled: true
+  storage: static
