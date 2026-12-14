@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "188d72c44a6503e118953d201290df2faa2fece5",
+  "sha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
   "analyzer": "14.7.0",
   "package": "morphix_ds_playground",
   "errors": 0,
@@ -368,7 +368,7 @@
       "kind": "file",
       "name": "lib/src/widgets/display/ds_badge.dart",
       "file": "lib/src/widgets/display/ds_badge.dart",
-      "hash": "f0f88fead24fbe2e"
+      "hash": "5bebe00576a354bd"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
@@ -376,7 +376,7 @@
       "name": "DsBadge",
       "file": "lib/src/widgets/display/ds_badge.dart",
       "component": "ds_badge",
-      "hash": "92be4f9e007d8553"
+      "hash": "43840b5bfcae0389"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone",

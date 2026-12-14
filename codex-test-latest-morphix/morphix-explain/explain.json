@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "188d72c44a6503e118953d201290df2faa2fece5",
+  "sha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
   "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "mode": "deterministic",
   "evidence": "graph",
@@ -315,8 +315,7 @@
       "affects": [
         "primary",
         "playground",
-        "icone",
-        "loading"
+        "icone"
       ],
       "note": "",
       "deterministic": {
@@ -353,14 +352,6 @@
             "percent": 16.38,
             "themes": [
               "light",
-              "dark"
-            ]
-          },
-          {
-            "id": "loading",
-            "name": "Loading",
-            "percent": 0.72,
-            "themes": [
               "dark"
             ]
           }
@@ -783,7 +774,7 @@
     "ds_badge": {
       "verdict": "intentional",
       "confidence": "high",
-      "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35",
+      "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35 (+5 more)",
       "reasons": [
         {
           "code": "literal_explains",
@@ -799,14 +790,44 @@
           "line": 35,
           "before": "DsRadius.pill",
           "after": "DsRadius.md"
+        },
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 45,
+          "before": "",
+          "after": "switch ("
+        },
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 45,
+          "before": "",
+          "after": ") {DsBadgeTone.neutral"
+        },
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 46,
+          "before": "",
+          "after": "> scheme.onSurfaceVariant"
+        },
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 47,
+          "before": "",
+          "after": "DsBadgeTone.error"
+        },
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 47,
+          "before": "DsBadgeTone.neutral ? scheme.onSurfaceVariant :",
+          "after": "> scheme.onErrorContainer, DsBadgeTone.success || DsBadgeTone.warning =>"
         }
       ],
       "affects": [
+        "error",
         "neutral",
         "playground",
         "success",
-        "warning",
-        "error"
+        "warning"
       ],
       "note": "",
       "deterministic": {
@@ -816,9 +837,18 @@
         "change": "modified",
         "visual": {
           "status": "changed",
-          "maxContentDiffPercent": 1.51
+          "maxContentDiffPercent": 5.03
         },
         "stories": [
+          {
+            "id": "error",
+            "name": "Error",
+            "percent": 5.03,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
           {
             "id": "neutral",
             "name": "Neutral",
@@ -850,14 +880,6 @@
             "themes": [
               "dark"
             ]
-          },
-          {
-            "id": "error",
-            "name": "Error",
-            "percent": 1.46,
-            "themes": [
-              "dark"
-            ]
           }
         ],
         "path": [],
@@ -877,6 +899,47 @@
             "name": "borderRadius",
             "before": "DsRadius.pill",
             "after": "DsRadius.md"
+          },
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 45,
+            "kind": "code",
+            "name": "color",
+            "before": "",
+            "after": "switch ("
+          },
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 45,
+            "kind": "code",
+            "name": "color",
+            "before": "",
+            "after": ") {DsBadgeTone.neutral"
+          },
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 46,
+            "kind": "code",
+            "name": "neutral",
+            "before": "",
+            "after": "> scheme.onSurfaceVariant"
+          },
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 47,
+            "kind": "code",
+            "name": "neutral",
+            "before": "",
+            "after": "DsBadgeTone.error"
+          },
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 47,
+            "baseLine": 45,
+            "kind": "code",
+            "name": "error",
+            "before": "DsBadgeTone.neutral ? scheme.onSurfaceVariant :",
+            "after": "> scheme.onErrorContainer, DsBadgeTone.success || DsBadgeTone.warning =>"
           }
         ]
       }

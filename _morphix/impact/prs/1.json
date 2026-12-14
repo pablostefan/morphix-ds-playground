@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "188d72c44a65",
+  "sha": "27f453a62eac",
   "baseSha": "6efc3c14eb47",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-  "updatedAt": "2026-12-14T20:36:32Z",
+  "updatedAt": "2026-12-14T21:08:14Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -26,7 +26,7 @@
     "internalImpacted": 3,
     "pagesImpacted": 3,
     "tokensChanged": 1,
-    "nonComponentFiles": 10,
+    "nonComponentFiles": 11,
     "visuallyChanged": 12,
     "a11yFindings": 8,
     "fuzzFindings": 0,
@@ -98,8 +98,8 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 1.51,
-      "explainHeadline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35",
+      "maxVisualDiffPercent": 5.03,
+      "explainHeadline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35 (+5 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
     },
     {
@@ -256,7 +256,8 @@
     "lib/src/tokens/ds_spacing.dart",
     "morphix.yaml",
     "pubspec.yaml",
-    "test/checkout_flow_test.dart"
+    "test/checkout_flow_test.dart",
+    "test/regressions/demo_103_test.dart"
   ],
   "externalImpact": null
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sha": "188d72c44a6503e118953d201290df2faa2fece5",
+  "sha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
   "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 12,
-      "changedStories": 33,
+      "changedStories": 32,
       "totalStories": 43,
       "maxPercent": 100.0
     },
@@ -190,7 +190,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 1.51
+        "maxContentDiffPercent": 5.03
       },
       "impact": {
         "role": "changed",
@@ -205,7 +205,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35",
+        "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35 (+5 more)",
         "reasons": [
           "literal_explains"
         ]
