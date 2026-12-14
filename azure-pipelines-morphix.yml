@@ -17,7 +17,7 @@ resources:
       endpoint: github-morphix
 
 pool:
-  vmImage: ubuntu-latest
+  name: Default
 
 steps:
   - template: templates/azure-pipelines/morphix.yml@morphix
