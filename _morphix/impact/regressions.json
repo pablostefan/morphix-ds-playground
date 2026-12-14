@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "regressions": [
+    {
+      "issueId": "DEMO-103",
+      "componentId": "ds_badge",
+      "scenario": "Contraste baixo no tema escuro",
+      "fixPr": "1",
+      "testPath": "test/regressions/demo_103_test.dart",
+      "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
+      "headSha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
+      "before": "failed",
+      "after": "passed"
+    }
+  ]
+}
