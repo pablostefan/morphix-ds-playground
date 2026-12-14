@@ -1,0 +1,25 @@
+trigger:
+  branches:
+    include:
+      - test/azure-pipelines
+
+pr:
+  branches:
+    include:
+      - test/azure-pipelines
+
+resources:
+  repositories:
+    - repository: morphix
+      type: github
+      name: pablostefan/morphix
+      ref: refs/heads/feat/azure-github-repo
+      endpoint: github-morphix
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+  - template: templates/azure-pipelines/morphix.yml@morphix
+    parameters:
+      azureSubscription: azure-morphix-storage
