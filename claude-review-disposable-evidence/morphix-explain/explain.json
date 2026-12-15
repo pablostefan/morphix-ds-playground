@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "86f7017073ef63715bec4c8ba73cb68e2b98d131",
+  "sha": "135a961d0c70fdf6ab0bf41ee91ccf668d48e26c",
   "baseSha": "a0aeab50b575476e0b8606af59e77a517067ee0a",
   "mode": "deterministic",
   "evidence": "graph",
@@ -8,12 +8,12 @@
     "ds_badge": {
       "verdict": "intentional",
       "confidence": "high",
-      "headline": "horizontal DsSpacing.sm → DsSpacing.md in ds_badge.dart:57 (+1 more)",
+      "headline": "sm DsSpacing.md → DsSpacing.lg in ds_badge.dart:57",
       "reasons": [
         {
           "code": "literal_explains",
           "effect": "intentional",
-          "text": "horizontal `DsSpacing.sm` → `DsSpacing.md` in `ds_badge.dart:57` explains the change",
+          "text": "sm `DsSpacing.md` → `DsSpacing.lg` in `ds_badge.dart:57` explains the change",
           "file": "lib/src/widgets/display/ds_badge.dart",
           "line": 57
         }
@@ -22,18 +22,11 @@
         {
           "file": "lib/src/widgets/display/ds_badge.dart",
           "line": 57,
-          "before": "DsSpacing.sm",
-          "after": "DsSpacing.md"
-        },
-        {
-          "file": "lib/src/widgets/display/ds_badge.dart",
-          "line": 57,
           "before": "DsSpacing.md",
           "after": "DsSpacing.lg"
         }
       ],
       "affects": [
-        "dense",
         "neutral",
         "playground",
         "success",
@@ -48,17 +41,9 @@
         "change": "modified",
         "visual": {
           "status": "changed",
-          "maxContentDiffPercent": 24.68
+          "maxContentDiffPercent": 19.52
         },
         "stories": [
-          {
-            "id": "dense",
-            "name": "Dense",
-            "percent": 24.68,
-            "themes": [
-              "dark"
-            ]
-          },
           {
             "id": "neutral",
             "name": "Neutral",
@@ -114,16 +99,7 @@
             "line": 57,
             "baseLine": 57,
             "kind": "token",
-            "name": "horizontal",
-            "before": "DsSpacing.sm",
-            "after": "DsSpacing.md"
-          },
-          {
-            "file": "lib/src/widgets/display/ds_badge.dart",
-            "line": 57,
-            "baseLine": 57,
-            "kind": "token",
-            "name": "md",
+            "name": "sm",
             "before": "DsSpacing.md",
             "after": "DsSpacing.lg"
           }

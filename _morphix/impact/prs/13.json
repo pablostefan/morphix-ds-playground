@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "86f7017073ef",
+  "sha": "135a961d0c70",
   "baseSha": "a0aeab50b575",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/13",
-  "updatedAt": "2026-12-15T01:44:51Z",
+  "updatedAt": "2026-12-15T01:57:53Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -40,8 +40,8 @@
       "change": "modified",
       "impactedCount": 2,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 24.68,
-      "explainHeadline": "horizontal DsSpacing.sm → DsSpacing.md in ds_badge.dart:57 (+1 more)",
+      "maxVisualDiffPercent": 19.52,
+      "explainHeadline": "sm DsSpacing.md → DsSpacing.lg in ds_badge.dart:57",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
     }
   ],

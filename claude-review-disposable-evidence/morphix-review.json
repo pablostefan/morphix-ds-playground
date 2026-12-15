@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "sha": "86f7017073ef63715bec4c8ba73cb68e2b98d131",
+  "sha": "135a961d0c70fdf6ab0bf41ee91ccf668d48e26c",
   "baseSha": "a0aeab50b575476e0b8606af59e77a517067ee0a",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 1,
-      "changedStories": 6,
+      "changedStories": 5,
       "totalStories": 36,
-      "maxPercent": 24.68
+      "maxPercent": 19.52
     },
     "impact": {
       "enabled": true,
@@ -56,7 +56,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 24.68
+        "maxContentDiffPercent": 19.52
       },
       "impact": {
         "role": "changed",
@@ -74,7 +74,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "horizontal DsSpacing.sm → DsSpacing.md in ds_badge.dart:57 (+1 more)",
+        "headline": "sm DsSpacing.md → DsSpacing.lg in ds_badge.dart:57",
         "reasons": [
           "literal_explains"
         ]
@@ -129,7 +129,7 @@
     "ds_button": {
       "visual": {
         "status": "unchanged",
-        "maxContentDiffPercent": 0.16
+        "maxContentDiffPercent": 0.1
       },
       "impact": null,
       "explain": null,

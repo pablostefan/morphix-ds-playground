@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:44:41.078Z",
+  "generatedAt": "2026-12-15T01:57:38.343Z",
   "baseBranch": "main",
   "baseSlug": "main",
   "baseSha": "a0aeab50b575476e0b8606af59e77a517067ee0a",
   "headBranch": "claude/review-disposable-evidence",
   "headSlug": "claude-review-disposable-evidence",
-  "headSha": "86f7017073ef63715bec4c8ba73cb68e2b98d131",
+  "headSha": "135a961d0c70fdf6ab0bf41ee91ccf668d48e26c",
   "scope": "auto",
   "viewport": {
     "width": 600,
@@ -23,9 +23,9 @@
     "totalComponents": 12,
     "changedComponents": 1,
     "totalStories": 36,
-    "changedStories": 6,
+    "changedStories": 5,
     "maxDiffPercent": 0.16,
-    "maxContentDiffPercent": 24.68
+    "maxContentDiffPercent": 19.52
   },
   "components": {
     "banner": {
@@ -483,8 +483,8 @@
     "ds_badge": {
       "status": "changed",
       "maxDiffPercent": 0.16,
-      "maxContentDiffPercent": 24.68,
-      "changedStories": 6,
+      "maxContentDiffPercent": 19.52,
+      "changedStories": 5,
       "totalStories": 6,
       "stories": {
         "neutral": {
@@ -792,16 +792,16 @@
           }
         },
         "dense": {
-          "status": "changed",
-          "diffPixels": 4896,
+          "status": "unchanged",
+          "diffPixels": 0,
           "totalPixels": 3648000,
-          "diffPercent": 0.134,
-          "contentDiffPercent": 24.68,
-          "contentAreaPixels": 19840,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 14720,
           "bbox": {
-            "x": 1076,
+            "x": 1108,
             "y": 720,
-            "width": 248,
+            "width": 184,
             "height": 80
           },
           "width": 2400,
@@ -816,11 +816,11 @@
               "totalPixels": 3648000,
               "diffPercent": 0,
               "contentDiffPercent": 0,
-              "contentAreaPixels": 19840,
+              "contentAreaPixels": 14720,
               "bbox": {
-                "x": 1076,
+                "x": 1108,
                 "y": 720,
-                "width": 248,
+                "width": 184,
                 "height": 80
               },
               "regions": [],
@@ -831,34 +831,19 @@
               "diffImage": "morphix-diff/ds_badge/dense/diff.png"
             },
             "dark": {
-              "status": "changed",
-              "diffPixels": 4896,
+              "status": "unchanged",
+              "diffPixels": 0,
               "totalPixels": 3648000,
-              "diffPercent": 0.134,
-              "contentDiffPercent": 24.68,
-              "contentAreaPixels": 19840,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 14720,
               "bbox": {
-                "x": 1076,
+                "x": 1108,
                 "y": 720,
-                "width": 248,
+                "width": 184,
                 "height": 80
               },
-              "regions": [
-                {
-                  "x": 1077,
-                  "y": 720,
-                  "width": 62,
-                  "height": 80,
-                  "pixels": 2448
-                },
-                {
-                  "x": 1261,
-                  "y": 720,
-                  "width": 62,
-                  "height": 80,
-                  "pixels": 2448
-                }
-              ],
+              "regions": [],
               "width": 2400,
               "height": 1520,
               "baseImage": "morphix-diff/ds_badge/dense/dark/base.png",
@@ -1216,8 +1201,8 @@
     },
     "ds_button": {
       "status": "unchanged",
-      "maxDiffPercent": 0.003,
-      "maxContentDiffPercent": 0.16,
+      "maxDiffPercent": 0.002,
+      "maxContentDiffPercent": 0.1,
       "changedStories": 0,
       "totalStories": 8,
       "stories": {
@@ -1379,10 +1364,10 @@
         },
         "loading": {
           "status": "unchanged",
-          "diffPixels": 109,
+          "diffPixels": 71,
           "totalPixels": 3648000,
-          "diffPercent": 0.003,
-          "contentDiffPercent": 0.16,
+          "diffPercent": 0.002,
+          "contentDiffPercent": 0.1,
           "contentAreaPixels": 68352,
           "bbox": {
             "x": 933,
@@ -1395,10 +1380,10 @@
           "variants": {
             "light": {
               "status": "unchanged",
-              "diffPixels": 109,
+              "diffPixels": 71,
               "totalPixels": 3648000,
-              "diffPercent": 0.003,
-              "contentDiffPercent": 0.16,
+              "diffPercent": 0.002,
+              "contentDiffPercent": 0.1,
               "contentAreaPixels": 68352,
               "bbox": {
                 "x": 933,
@@ -1408,11 +1393,18 @@
               },
               "regions": [
                 {
-                  "x": 1050,
-                  "y": 760,
-                  "width": 47,
-                  "height": 36,
-                  "pixels": 109
+                  "x": 1068,
+                  "y": 725,
+                  "width": 10,
+                  "height": 10,
+                  "pixels": 62
+                },
+                {
+                  "x": 1081,
+                  "y": 780,
+                  "width": 7,
+                  "height": 4,
+                  "pixels": 9
                 }
               ],
               "width": 2400,
@@ -1420,10 +1412,10 @@
             },
             "dark": {
               "status": "unchanged",
-              "diffPixels": 34,
+              "diffPixels": 0,
               "totalPixels": 3648000,
-              "diffPercent": 0.001,
-              "contentDiffPercent": 0.05,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
               "contentAreaPixels": 68352,
               "bbox": {
                 "x": 933,
@@ -1431,15 +1423,7 @@
                 "width": 534,
                 "height": 128
               },
-              "regions": [
-                {
-                  "x": 1029,
-                  "y": 726,
-                  "width": 47,
-                  "height": 20,
-                  "pixels": 34
-                }
-              ],
+              "regions": [],
               "width": 2400,
               "height": 1520
             }
