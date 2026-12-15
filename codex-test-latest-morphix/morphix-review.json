@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "sha": "76235e743ff60863951948a231bc734932dff358",
-  "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
+  "sha": "b53be0d14d95ffee3f395f01d9896e0dff07014d",
+  "baseSha": "a0aeab50b575476e0b8606af59e77a517067ee0a",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 12,
-      "changedStories": 33,
+      "changedStories": 34,
       "totalStories": 44,
       "maxPercent": 100.0
     },
     "impact": {
       "enabled": true,
-      "changed": 21,
+      "changed": 20,
       "dependents": 3,
       "global": false,
       "baseAvailable": true,
@@ -28,6 +28,18 @@
       "enabled": true,
       "mode": "deterministic",
       "components": 14
+    },
+    "fuzz": {
+      "enabled": true,
+      "components": 2,
+      "findings": 7,
+      "overflow": 7,
+      "layout": 0,
+      "exception": 0,
+      "storiesRun": 30,
+      "casesRun": 299,
+      "truncated": true,
+      "blocking": 0
     },
     "a11y": {
       "enabled": true,
@@ -125,6 +137,13 @@
         ]
       },
       "figma": null,
+      "fuzz": {
+        "findings": 1,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 226 pixels on the right. (ds_button.dart:56) · playground · narrow + large text · 320 px · 2x"
+      },
       "a11y": {
         "findings": 12,
         "newFindings": 12,
@@ -205,7 +224,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:35 (+5 more)",
+        "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:53 (+5 more)",
         "reasons": [
           "literal_explains"
         ]
@@ -267,7 +286,14 @@
           "structural_change"
         ]
       },
-      "figma": null
+      "figma": null,
+      "fuzz": {
+        "findings": 6,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 4204 pixels on the right. (ds_button.dart:56) · primary · stress · 320 px · 2x"
+      }
     },
     "ds_card": {
       "change": "modified",

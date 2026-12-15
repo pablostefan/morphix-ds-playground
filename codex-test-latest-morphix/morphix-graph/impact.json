@@ -4,13 +4,6 @@
   "maxDepth": 3,
   "changed": [
     {
-      "id": "package:checkout/checkout_page.dart#CheckoutPage",
-      "name": "CheckoutPage",
-      "kind": "widget",
-      "change": "added",
-      "file": "apps/checkout/lib/checkout_page.dart"
-    },
-    {
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#cardPreview",
       "name": "cardPreview",
       "kind": "story",
