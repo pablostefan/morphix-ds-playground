@@ -26,6 +26,8 @@ diff:
 
 graph:
   enabled: true
+  consumers:
+    - apps/checkout
 
 ai:
   enabled: true

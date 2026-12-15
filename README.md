@@ -28,7 +28,21 @@ O catálogo é gerado em `.dart_tool`, fora do Git. No catálogo, abra as catego
 
 O pacote Flutter em [apps/checkout](apps/checkout) simula uma equipe que importa o design system por caminho local. A [tela de checkout](apps/checkout/lib/checkout_page.dart) usa a API pública do pacote, sem anotações ou dependência direta do Morphix. O teste toca em “Finalizar compra” e verifica a confirmação.
 
-Com uma versão do Morphix que suporte `graph.consumers`, abra **Impacto → Grafo** e procure `CheckoutPage`. A tela usa `DsCard`, `DsButton` e `DsSpacing`. Em **Usos depreciados**, filtre por `apps/checkout`. Os usos de `DsButton.legacy` e `DsSpacing.medium` são intencionais. Para simular uma migração, troque-os por `DsButton` e `DsSpacing.md` e gere o grafo novamente.
+Abra **Impacto → Grafo** e procure `CheckoutPage`. A tela usa `DsCard`, `DsButton` e `DsSpacing`. Em **Usos depreciados**, filtre por `apps/checkout`. Os usos de `DsButton.legacy` e `DsSpacing.medium` são intencionais. Para simular uma migração, troque-os por `DsButton` e `DsSpacing.md` e gere o grafo novamente.
+
+### Regressão QA-CONSUMER-01
+
+Sem `graph.consumers`, o grafo analisava apenas a raiz e informava zero usos
+depreciados. Mantenha `apps/checkout` em `morphix.yaml` e `morphix-azure.yaml`
+e como membro do workspace Dart. O template do Azure só executa
+`flutter pub get` na raiz.
+
+Após atualizar o SDK ou os pipelines, execute `flutter pub get` na raiz e
+`flutter test test/graph_consumers_test.dart`. No `graph.json` gerado, confira
+`analyzedPackages` com `.` e `apps/checkout`, `skippedPackages` vazio e
+`errors` igual a zero. Com o exemplo atual, `CheckoutPage` deve aparecer com
+os dois usos depreciados acima. Confirme também no Studio e no MCP após
+a publicação.
 
 ## Analytics do checkout
 
