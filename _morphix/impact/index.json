@@ -1,9 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:11:20Z",
+  "generatedAt": "2026-12-15T01:11:45Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
+  "inventory": {
+    "sha": "a0aeab50b575",
+    "builtAt": "2026-12-15T01:11:38Z",
+    "components": 12,
+    "tokens": 2,
+    "pages": 0,
+    "consumers": 0
+  },
   "prs": [
     {
       "number": "1",

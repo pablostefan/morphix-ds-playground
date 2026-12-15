@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T01:11:38Z",
+  "branch": "main",
+  "sha": "a0aeab50b575",
+  "counts": {
+    "components": 12,
+    "tokens": 2,
+    "pages": 0,
+    "consumers": 0
+  },
+  "items": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "hasPreview": true,
+      "storyCount": 2,
+      "dependentsCount": 0
+    },
+    {
+      "id": "card",
+      "title": "Card",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "hasPreview": true,
+      "storyCount": 1,
+      "dependentsCount": 0
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "hasPreview": true,
+      "storyCount": 1,
+      "dependentsCount": 0
+    },
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 4,
+      "dependentsCount": 2,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar"
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 6,
+      "dependentsCount": 2,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Feedback",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 5,
+      "dependentsCount": 2,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Actions",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 8,
+      "dependentsCount": 2,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+    },
+    {
+      "id": "ds_card",
+      "title": "Ds Card",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 2,
+      "dependentsCount": 2,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard"
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Inputs",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 4,
+      "dependentsCount": 1,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField"
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "hasPreview": true,
+      "storyCount": 1,
+      "dependentsCount": 0
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Pages",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 1,
+      "dependentsCount": 0,
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Flows",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 1,
+      "dependentsCount": 0,
+      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
+    }
+  ],
+  "tokens": [
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "name": "DsRadius",
+      "package": "morphix_ds_playground",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "dependentsCount": 4
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "name": "DsSpacing",
+      "package": "morphix_ds_playground",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "dependentsCount": 6
+    }
+  ]
+}
