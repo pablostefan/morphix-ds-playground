@@ -8,7 +8,7 @@ import '../widgets/display/ds_card.dart';
 import '../widgets/feedback/ds_banner.dart';
 
 /// A realistic orders page composed from the playground design system.
-@Morphix(category: 'Pages')
+@MorphixPage(category: 'Pages')
 class OrderHistoryPage extends StatelessWidget {
   const OrderHistoryPage({super.key});
 
