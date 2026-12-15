@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:13:10Z",
+  "generatedAt": "2026-12-15T04:13:15Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -22,13 +22,6 @@
       "shortSha": "6deba59112bf",
       "builtAt": "2026-12-15T04:10:31Z",
       "componentCount": 14
-    },
-    {
-      "slug": "test-blank-pages-ab",
-      "branch": "test/blank-pages-ab",
-      "shortSha": "a5375bd98578",
-      "builtAt": "2026-12-15T04:09:12Z",
-      "componentCount": 12
     }
   ]
 }
