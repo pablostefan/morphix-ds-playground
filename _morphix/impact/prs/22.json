@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "number": "22",
+  "title": "Atualiza Morphix e amplia cobertura de limites visuais",
+  "branch": "codex/limits-baseline",
+  "branchSlug": "codex-limits-baseline",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "188b0aabefff",
+  "baseSha": "249f5e293a30",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/22",
+  "updatedAt": "2026-12-15T20:55:44Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 2,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    "morphix.yaml",
+    "pubspec.yaml"
+  ],
+  "externalImpact": null
+}

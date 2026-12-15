@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "comparison": "unavailable",
+  "settings": {
+    "width": 600,
+    "narrowWidth": 320,
+    "textScale": 2.0,
+    "longTextLength": 160,
+    "maxCases": 100,
+    "version": 1,
+    "kinds": [
+      "exception",
+      "layout",
+      "overflow"
+    ]
+  },
+  "done": true,
+  "truncated": false,
+  "storiesRun": 0,
+  "casesRun": 0,
+  "elapsedMs": 0,
+  "components": {}
+}
