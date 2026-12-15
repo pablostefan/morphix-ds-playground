@@ -1,3 +1,7 @@
+# Keep Azure feedback separate from the GitHub Actions gate.
+variables:
+  MORPHIX_SCOPE: azure
+
 trigger:
   branches:
     include:
