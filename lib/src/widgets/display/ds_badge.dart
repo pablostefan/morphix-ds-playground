@@ -26,9 +26,27 @@ class DsBadge extends StatelessWidget {
     DsBadgeTone.error => s.errorContainer,
   };
 
+  /// Estado falado por leitores de tela; o selo neutro não anuncia nada.
+  String? get _stateLabel => switch (tone) {
+    DsBadgeTone.neutral => null,
+    DsBadgeTone.success => 'Sucesso',
+    DsBadgeTone.warning => 'Atenção',
+    DsBadgeTone.error => 'Erro',
+  };
+
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final state = _stateLabel;
+    return Semantics(
+      container: true,
+      label: state == null ? label : '$state: $label',
+      excludeSemantics: true,
+      child: _buildBadge(context, scheme),
+    );
+  }
+
+  Widget _buildBadge(BuildContext context, ColorScheme scheme) {
     return DecoratedBox(
       decoration: BoxDecoration(
         color: _background(scheme),

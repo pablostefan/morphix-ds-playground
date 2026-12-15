@@ -65,3 +65,7 @@ O workflow executa a CLI do SDK e seleciona o Studio com `--studio-ref main`. Pa
 O Morphix interpreta um subconjunto dos parâmetros do `@Preview`: por exemplo, `theme`, `textScaleFactor` e `localizations` ainda não são aplicados. Consulte a documentação do Morphix para as limitações completas.
 
 Na versão fixada, valores padrão de propriedades que referenciam constantes próprias podem gerar código sem o import necessário. Por isso, o valor padrão de `DsCard.padding` está explícito no construtor; o token equivalente é `DsSpacing.md`.
+
+## Testes de regressão
+
+Cada defeito confirmado em `_morphix/impact/support.json` pode ter um teste isolado em `test/regressions/issue_<ID>_test.dart` (por exemplo `issue_DEMO-102_test.dart`). Após o merge da PR de correção, o workflow `morphix-regressions.yml` roda o verificador de `tools/regression/` no commit anterior ao merge (deve falhar numa expectativa) e no commit integrado (deve passar). Só então publica a evidência em `_morphix/impact/regressions.json`, na branch `gh-pages`. Erro de compilação ou de infraestrutura nunca vira evidência. A PR #1 é o ambiente permanente de testes do Morphix e não deve ser fechada nem integrada.

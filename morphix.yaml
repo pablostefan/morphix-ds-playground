@@ -23,8 +23,6 @@ diff:
 
 graph:
   enabled: true
-  consumers:
-    - apps/checkout
 
 ai:
   enabled: true
@@ -34,6 +32,15 @@ a11y:
   gate: warn
   scope: all
 
+fuzz:
+  enabled: true
+  gate: warn
+  scope: changed
+
 impact_center:
   enabled: true
   storage: static
+  cuts:
+    enabled: true
+    ref_patterns:
+      - "v*-rc.*"

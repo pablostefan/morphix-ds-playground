@@ -4,7 +4,10 @@ import '../tokens/ds_brand.dart';
 import '../tokens/ds_spacing.dart';
 
 /// Monta o [ThemeData] de uma [DsBrand] no brilho pedido.
-ThemeData buildDsTheme(DsBrand brand, {Brightness brightness = Brightness.light}) {
+ThemeData buildDsTheme(
+  DsBrand brand, {
+  Brightness brightness = Brightness.light,
+}) {
   final scheme = ColorScheme.fromSeed(
     seedColor: brand.seed,
     brightness: brightness,
