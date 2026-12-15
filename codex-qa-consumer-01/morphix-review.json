@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "sha": "f49d7d839aaf5b997d09f64fdd8d8f3ea730103d",
+  "baseSha": "8b648f01ba8d6212b410cc6782bdb5c6611263b8",
+  "axes": {
+    "visual": {
+      "enabled": true,
+      "changedComponents": 0,
+      "changedStories": 0,
+      "totalStories": 37,
+      "maxPercent": 1.15
+    },
+    "impact": {
+      "enabled": true,
+      "changed": 0,
+      "dependents": 0,
+      "global": false,
+      "baseAvailable": true,
+      "visuallyConfirmed": 0,
+      "visuallySame": 0,
+      "unverified": 0,
+      "unexpected": 0
+    },
+    "figma": {
+      "enabled": false
+    },
+    "explain": {
+      "enabled": true,
+      "mode": "deterministic",
+      "components": 0
+    },
+    "fuzz": {
+      "enabled": true,
+      "components": 0,
+      "findings": 0,
+      "overflow": 0,
+      "layout": 0,
+      "exception": 0,
+      "storiesRun": 0,
+      "casesRun": 0,
+      "truncated": false,
+      "blocking": 0
+    },
+    "a11y": {
+      "enabled": true,
+      "findings": 14,
+      "newFindings": 0,
+      "readingChanges": 0,
+      "components": 0,
+      "baseAvailable": true,
+      "blocking": 0
+    }
+  },
+  "components": {
+    "banner": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "checkout_flow": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "danger_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_avatar": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_badge": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_banner": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 1.15
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_notice": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    }
+  }
+}

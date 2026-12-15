@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "number": "21",
+  "title": "Inclui o checkout no grafo de impacto do playground",
+  "branch": "codex/qa-consumer-01",
+  "branchSlug": "codex-qa-consumer-01",
+  "baseBranch": "codex/test-latest-morphix",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "f49d7d839aaf",
+  "baseSha": "8b648f01ba8d",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/21",
+  "updatedAt": "2026-12-15T16:15:10Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 6,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    "README.md",
+    "apps/checkout/pubspec.yaml",
+    "morphix-azure.yaml",
+    "morphix.yaml",
+    "pubspec.yaml",
+    "test/graph_consumers_test.dart"
+  ],
+  "externalImpact": null
+}
