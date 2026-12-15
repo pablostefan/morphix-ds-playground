@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "135a2f9da0a3748d327cd6f6899e846e71cbe176",
+  "sha": "6deba59112bf58e5b0331b9ad8adbf07ef55feae",
   "baseSha": "eb76310ea5d16e45d7a9af0378411c88f32c36e6",
   "mode": "deterministic",
   "evidence": "graph",
@@ -315,7 +315,8 @@
       "affects": [
         "primary",
         "playground",
-        "icone"
+        "icone",
+        "loading"
       ],
       "note": "",
       "deterministic": {
@@ -350,6 +351,15 @@
             "id": "icone",
             "name": "Icone",
             "percent": 16.38,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "loading",
+            "name": "Loading",
+            "percent": 0.96,
             "themes": [
               "light",
               "dark"

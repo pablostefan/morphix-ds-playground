@@ -4,7 +4,7 @@
   "truncated": true,
   "storiesRun": 30,
   "casesRun": 299,
-  "elapsedMs": 3464,
+  "elapsedMs": 3121,
   "components": {
     "checkout_flow": {
       "stories": {
