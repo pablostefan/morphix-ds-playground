@@ -100,6 +100,12 @@
           "name": "Confirmação",
           "defaultDark": false,
           "kind": "example"
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -582,8 +588,8 @@
   "build": {
     "branch": "codex/test-latest-morphix",
     "branchSlug": "codex-test-latest-morphix",
-    "sha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
-    "shortSha": "27f453a62eac",
-    "builtAt": "2026-12-14T21:05:02Z"
+    "sha": "76235e743ff60863951948a231bc734932dff358",
+    "shortSha": "76235e743ff6",
+    "builtAt": "2026-12-15T00:38:15Z"
   }
 }

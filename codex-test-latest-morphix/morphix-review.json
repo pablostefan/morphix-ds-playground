@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "sha": "27f453a62eacd2a3f15a008c9d2022a408d442d1",
+  "sha": "76235e743ff60863951948a231bc734932dff358",
   "baseSha": "6efc3c14eb47c553b948345247b4b9645f3fcaca",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 12,
-      "changedStories": 32,
-      "totalStories": 43,
+      "changedStories": 33,
+      "totalStories": 44,
       "maxPercent": 100.0
     },
     "impact": {
@@ -31,8 +31,8 @@
     },
     "a11y": {
       "enabled": true,
-      "findings": 10,
-      "newFindings": 8,
+      "findings": 14,
+      "newFindings": 12,
       "readingChanges": 6,
       "components": 4,
       "baseAvailable": true,
@@ -126,8 +126,8 @@
       },
       "figma": null,
       "a11y": {
-        "findings": 8,
-        "newFindings": 8,
+        "findings": 12,
+        "newFindings": 12,
         "readingChanges": 0,
         "headline": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text."
       }

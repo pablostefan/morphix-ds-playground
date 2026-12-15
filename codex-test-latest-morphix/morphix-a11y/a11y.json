@@ -1294,6 +1294,270 @@
       "findings": []
     },
     {
+      "component": "checkout_flow",
+      "story": "playground",
+      "textScale": 1.0,
+      "reading": [
+        "1. Compra simulada · 1 de 4",
+        "2. 25",
+        "3. Carrinho",
+        "4. Mochila urbana\nR$ 89 por unidade",
+        "5. esmaecido, botão",
+        "6. 1",
+        "7. botão",
+        "8. Total: R$ 89",
+        "9. Escolher entrega, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 1 de 4",
+          "rect": [
+            20.0,
+            296.0,
+            350.0,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "25",
+          "rect": [
+            20.0,
+            324.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Carrinho",
+          "rect": [
+            20.0,
+            340.0,
+            350.0,
+            32.0
+          ]
+        },
+        {
+          "label": "Mochila urbana\nR$ 89 por unidade",
+          "rect": [
+            20.0,
+            384.0,
+            239.75,
+            60.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            259.75,
+            390.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "1",
+          "rect": [
+            307.75,
+            404.0,
+            14.25,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            322.0,
+            390.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            456.0,
+            350.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Escolher entrega",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            496.0,
+            350.0,
+            52.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            5
+          ]
+        },
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "component": "checkout_flow",
+      "story": "playground",
+      "textScale": 2.0,
+      "reading": [
+        "1. Compra simulada · 1 de 4",
+        "2. 25",
+        "3. Carrinho",
+        "4. Mochila urbana\nR$ 89 por unidade",
+        "5. esmaecido, botão",
+        "6. 1",
+        "7. botão",
+        "8. Total: R$ 89",
+        "9. Escolher entrega, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Compra simulada · 1 de 4",
+          "rect": [
+            20.0,
+            82.0,
+            350.0,
+            120.0
+          ]
+        },
+        {
+          "label": "",
+          "value": "25",
+          "rect": [
+            20.0,
+            210.0,
+            350.0,
+            4.0
+          ]
+        },
+        {
+          "label": "Carrinho",
+          "rect": [
+            20.0,
+            226.0,
+            350.0,
+            128.0
+          ]
+        },
+        {
+          "label": "Mochila urbana\nR$ 89 por unidade",
+          "rect": [
+            20.0,
+            366.0,
+            225.75,
+            200.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            245.75,
+            442.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "1",
+          "rect": [
+            293.75,
+            446.0,
+            28.25,
+            40.0
+          ]
+        },
+        {
+          "label": "",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            322.0,
+            442.0,
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Total: R$ 89",
+          "rect": [
+            20.0,
+            578.0,
+            350.0,
+            96.0
+          ]
+        },
+        {
+          "label": "Escolher entrega",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            20.0,
+            690.0,
+            350.0,
+            72.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            5
+          ]
+        },
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            7
+          ]
+        }
+      ]
+    },
+    {
       "component": "danger_button",
       "story": "acao_destrutiva",
       "textScale": 1.0,
@@ -1516,10 +1780,10 @@
         {
           "label": "Novo",
           "rect": [
-            16.0,
-            4.0,
-            50.0,
-            16.0
+            0.0,
+            0.0,
+            82.0,
+            24.0
           ]
         }
       ],
@@ -1536,10 +1800,10 @@
         {
           "label": "Novo",
           "rect": [
-            16.0,
-            4.0,
-            98.0,
-            32.0
+            0.0,
+            0.0,
+            130.0,
+            40.0
           ]
         }
       ],
@@ -1550,16 +1814,16 @@
       "story": "success",
       "textScale": 1.0,
       "reading": [
-        "1. Novo"
+        "1. Sucesso: Novo"
       ],
       "nodes": [
         {
-          "label": "Novo",
+          "label": "Sucesso: Novo",
           "rect": [
-            16.0,
-            4.0,
-            50.0,
-            16.0
+            0.0,
+            0.0,
+            82.0,
+            24.0
           ]
         }
       ],
@@ -1570,16 +1834,16 @@
       "story": "success",
       "textScale": 2.0,
       "reading": [
-        "1. Novo"
+        "1. Sucesso: Novo"
       ],
       "nodes": [
         {
-          "label": "Novo",
+          "label": "Sucesso: Novo",
           "rect": [
-            16.0,
-            4.0,
-            98.0,
-            32.0
+            0.0,
+            0.0,
+            130.0,
+            40.0
           ]
         }
       ],
@@ -1590,16 +1854,16 @@
       "story": "warning",
       "textScale": 1.0,
       "reading": [
-        "1. Novo"
+        "1. Atenção: Novo"
       ],
       "nodes": [
         {
-          "label": "Novo",
+          "label": "Atenção: Novo",
           "rect": [
-            16.0,
-            4.0,
-            50.0,
-            16.0
+            0.0,
+            0.0,
+            82.0,
+            24.0
           ]
         }
       ],
@@ -1610,16 +1874,16 @@
       "story": "warning",
       "textScale": 2.0,
       "reading": [
-        "1. Novo"
+        "1. Atenção: Novo"
       ],
       "nodes": [
         {
-          "label": "Novo",
+          "label": "Atenção: Novo",
           "rect": [
-            16.0,
-            4.0,
-            98.0,
-            32.0
+            0.0,
+            0.0,
+            130.0,
+            40.0
           ]
         }
       ],
@@ -1630,16 +1894,16 @@
       "story": "error",
       "textScale": 1.0,
       "reading": [
-        "1. Novo"
+        "1. Erro: Novo"
       ],
       "nodes": [
         {
-          "label": "Novo",
+          "label": "Erro: Novo",
           "rect": [
-            16.0,
-            4.0,
-            50.0,
-            16.0
+            0.0,
+            0.0,
+            82.0,
+            24.0
           ]
         }
       ],
@@ -1650,16 +1914,16 @@
       "story": "error",
       "textScale": 2.0,
       "reading": [
-        "1. Novo"
+        "1. Erro: Novo"
       ],
       "nodes": [
         {
-          "label": "Novo",
+          "label": "Erro: Novo",
           "rect": [
-            16.0,
-            4.0,
-            98.0,
-            32.0
+            0.0,
+            0.0,
+            130.0,
+            40.0
           ]
         }
       ],
@@ -1676,10 +1940,10 @@
         {
           "label": "Novo",
           "rect": [
-            8.0,
-            2.0,
-            50.0,
-            16.0
+            0.0,
+            0.0,
+            66.0,
+            20.0
           ]
         }
       ],
@@ -1696,10 +1960,10 @@
         {
           "label": "Novo",
           "rect": [
-            8.0,
-            2.0,
-            98.0,
-            32.0
+            0.0,
+            0.0,
+            114.0,
+            36.0
           ]
         }
       ],
@@ -1716,10 +1980,10 @@
         {
           "label": "Novo",
           "rect": [
-            16.0,
-            4.0,
-            50.0,
-            16.0
+            0.0,
+            0.0,
+            82.0,
+            24.0
           ]
         }
       ],
@@ -1736,10 +2000,10 @@
         {
           "label": "Novo",
           "rect": [
-            16.0,
-            4.0,
-            98.0,
-            32.0
+            0.0,
+            0.0,
+            130.0,
+            40.0
           ]
         }
       ],
@@ -2782,9 +3046,11 @@
         "2. AS",
         "3. Your recent orders, Ana",
         "4. Track your latest purchases in one place.",
-        "5. Order #MX-1048\nOn its way\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
-        "6. Track order, botão",
-        "7. Order #MX-1031\nDelivered\nDesk lamp · Delivered 3 December"
+        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+        "6. Atenção: On its way",
+        "7. Track order, botão",
+        "8. Order #MX-1031\nDesk lamp · Delivered 3 December",
+        "9. Sucesso: Delivered"
       ],
       "nodes": [
         {
@@ -2827,12 +3093,21 @@
           ]
         },
         {
-          "label": "Order #MX-1048\nOn its way\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+          "label": "Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
           "rect": [
             24.0,
             268.0,
             342.0,
             272.0
+          ]
+        },
+        {
+          "label": "Atenção: On its way",
+          "rect": [
+            44.0,
+            348.0,
+            157.0,
+            24.0
           ]
         },
         {
@@ -2851,12 +3126,21 @@
           ]
         },
         {
-          "label": "Order #MX-1031\nDelivered\nDesk lamp · Delivered 3 December",
+          "label": "Order #MX-1031\nDesk lamp · Delivered 3 December",
           "rect": [
             24.0,
             552.0,
             342.0,
             152.0
+          ]
+        },
+        {
+          "label": "Sucesso: Delivered",
+          "rect": [
+            44.0,
+            632.0,
+            144.5,
+            24.0
           ]
         }
       ],
@@ -2871,7 +3155,7 @@
         "2. AS",
         "3. Your recent orders, Ana",
         "4. Track your latest purchases in one place.",
-        "5. Order #MX-1048\nOn its way\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00"
+        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00"
       ],
       "nodes": [
         {
@@ -2914,7 +3198,7 @@
           ]
         },
         {
-          "label": "Order #MX-1048\nOn its way\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+          "label": "Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
           "rect": [
             24.0,
             640.0,
@@ -3109,11 +3393,11 @@
     }
   ],
   "summary": {
-    "stories": 86,
-    "findings": 10,
+    "stories": 88,
+    "findings": 14,
     "byKind": {
       "offscreen": 2,
-      "missing_label": 8
+      "missing_label": 12
     }
   }
 }

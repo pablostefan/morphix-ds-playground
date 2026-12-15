@@ -1,0 +1,1 @@
+{"schemaVersion":1,"passed":true,"scenarios":[{"id":"checkout.standard","expectedEvents":6,"observedEvents":6,"passed":true,"issues":[]},{"id":"checkout.express","expectedEvents":6,"observedEvents":6,"passed":true,"issues":[]}]}
