@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sha": "8b648f01ba8d6212b410cc6782bdb5c6611263b8",
+  "sha": "6ac18b3c4cc2dc5929733b4fb9a55c435e31507a",
   "baseSha": "249f5e293a30eee13c5b8e67b706f07e7daca331",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 12,
-      "changedStories": 34,
+      "changedStories": 33,
       "totalStories": 44,
       "maxPercent": 100.0
     },

@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "8b648f01ba8d",
+  "sha": "6ac18b3c4cc2",
   "baseSha": "249f5e293a30",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-  "updatedAt": "2026-12-15T06:01:26Z",
+  "updatedAt": "2026-12-15T19:00:24Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -26,7 +26,7 @@
     "internalImpacted": 3,
     "pagesImpacted": 3,
     "tokensChanged": 1,
-    "nonComponentFiles": 11,
+    "nonComponentFiles": 13,
     "visuallyChanged": 12,
     "a11yFindings": 12,
     "fuzzFindings": 7,
@@ -257,7 +257,9 @@
     "pubspec.yaml",
     "test/checkout_analytics_test.dart",
     "test/checkout_flow_test.dart",
-    "test/regressions/demo_103_test.dart"
+    "test/regressions/demo_103_test.dart",
+    "tool/governance.sh",
+    "tool/governance.yaml"
   ],
   "externalImpact": null
 }

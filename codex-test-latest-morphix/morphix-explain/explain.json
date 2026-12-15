@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "8b648f01ba8d6212b410cc6782bdb5c6611263b8",
+  "sha": "6ac18b3c4cc2dc5929733b4fb9a55c435e31507a",
   "baseSha": "249f5e293a30eee13c5b8e67b706f07e7daca331",
   "mode": "deterministic",
   "evidence": "graph",
@@ -208,8 +208,7 @@
       "affects": [
         "primary",
         "playground",
-        "icone",
-        "loading"
+        "icone"
       ],
       "note": "",
       "deterministic": {
@@ -247,14 +246,6 @@
             "themes": [
               "light",
               "dark"
-            ]
-          },
-          {
-            "id": "loading",
-            "name": "Loading",
-            "percent": 0.8,
-            "themes": [
-              "light"
             ]
           }
         ],
@@ -1297,7 +1288,7 @@
     }
   },
   "tokenCheck": {
-    "tokens": 8,
+    "tokens": 9,
     "owners": {
       "spacing": [
         "DsSpacing"
