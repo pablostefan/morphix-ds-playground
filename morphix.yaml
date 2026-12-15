@@ -36,6 +36,8 @@ fuzz:
   enabled: true
   gate: warn
   scope: changed
+  max_stories: 100
+  max_cases: 100
 
 impact_center:
   enabled: true
