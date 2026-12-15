@@ -19,8 +19,9 @@ class CheckoutPage extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const Text('Total de R\$ 129,90'),
-              const SizedBox(height: DsSpacing.md),
-              DsButton(label: 'Finalizar compra', onPressed: onConfirm),
+              // Usos intencionais para acompanhar a adoção da API atual.
+              const SizedBox(height: DsSpacing.medium),
+              DsButton.legacy(label: 'Finalizar compra', onPressed: onConfirm),
             ],
           ),
         ),

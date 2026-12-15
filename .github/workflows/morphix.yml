@@ -39,7 +39,7 @@ jobs:
         id: governance
         continue-on-error: true
         run: |
-          git fetch --no-tags --depth=1 origin refs/tags/v1.0.0-rc.2:refs/tags/v1.0.0-rc.2 refs/tags/v1.0.0-rc.3:refs/tags/v1.0.0-rc.3
+          git fetch --no-tags --depth=1 origin refs/tags/v1.0.0-rc.4:refs/tags/v1.0.0-rc.4 refs/tags/v1.0.0-rc.5:refs/tags/v1.0.0-rc.5
           bash tool/governance.sh
       - name: Upload governance history
         if: steps.governance.outcome == 'success'
@@ -108,7 +108,7 @@ jobs:
         with:
           name: morphix-analytics
           path: build/morphix
-      - run: dart run morphix ci run --config morphix.yaml --studio-ref codex/governance-studio
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref codex/governance-trends
         env:
           MORPHIX_PUBLISH_GOVERNANCE: ${{ steps.governance.outcome == 'success' }}
           MORPHIX_PUBLISH_ANALYTICS: ${{ steps.analytics.outcome == 'success' }}

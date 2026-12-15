@@ -1,5 +1,5 @@
 governance:
-  paths: [lib/src/pages, lib/src/widgets]
+  paths: [lib/src/pages, lib/src/widgets, apps/checkout/lib]
   components: [DsButton, DsCard, DsBadge, DsAvatar, DsBanner, DsNotice]
   equivalents:
     ElevatedButton: DsButton
