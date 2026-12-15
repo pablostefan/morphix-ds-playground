@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sha": "6deba59112bf58e5b0331b9ad8adbf07ef55feae",
-  "baseSha": "eb76310ea5d16e45d7a9af0378411c88f32c36e6",
+  "sha": "8b648f01ba8d6212b410cc6782bdb5c6611263b8",
+  "baseSha": "249f5e293a30eee13c5b8e67b706f07e7daca331",
   "axes": {
     "visual": {
       "enabled": true,
@@ -12,7 +12,7 @@
     },
     "impact": {
       "enabled": true,
-      "changed": 20,
+      "changed": 19,
       "dependents": 3,
       "global": false,
       "baseAvailable": true,
@@ -405,7 +405,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 21.19
+        "maxContentDiffPercent": 13.59
       },
       "impact": {
         "role": "changed",
@@ -420,7 +420,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+3 more)",
+        "headline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+1 more)",
         "reasons": [
           "literal_explains"
         ]
@@ -437,7 +437,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 16.08
+        "maxContentDiffPercent": 3.57
       },
       "impact": {
         "role": "changed",
@@ -452,7 +452,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74 (+1 more)",
+        "headline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74",
         "reasons": [
           "literal_explains"
         ]

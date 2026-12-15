@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "6deba59112bf",
-  "baseSha": "eb76310ea5d1",
+  "sha": "8b648f01ba8d",
+  "baseSha": "249f5e293a30",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-  "updatedAt": "2026-12-15T04:13:08Z",
+  "updatedAt": "2026-12-15T06:01:26Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -181,8 +181,8 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 21.19,
-      "explainHeadline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+3 more)",
+      "maxVisualDiffPercent": 13.59,
+      "explainHeadline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+1 more)",
       "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
     },
     {
@@ -193,8 +193,8 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 16.08,
-      "explainHeadline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74 (+1 more)",
+      "maxVisualDiffPercent": 3.57,
+      "explainHeadline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74",
       "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
     }
   ],

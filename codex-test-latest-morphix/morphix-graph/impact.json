@@ -83,14 +83,6 @@
       "component": "order_history_page"
     },
     {
-      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
-      "name": "SignupFlow",
-      "kind": "widget",
-      "change": "modified",
-      "file": "lib/src/pages/signup_flow.dart",
-      "component": "signup_flow"
-    },
-    {
       "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
       "name": "_SignupFlowState",
       "kind": "symbol",
@@ -235,6 +227,21 @@
       ],
       "via": [
         "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
+      "name": "SignupFlow",
+      "kind": "widget",
+      "component": "signup_flow",
+      "depth": 1,
+      "path": [
+        "SignupFlow",
+        "_SignupFlowState"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState"
       ],
       "uncertain": false
     }
