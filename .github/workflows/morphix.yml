@@ -86,7 +86,7 @@ jobs:
         with:
           name: morphix-analytics
           path: build/morphix
-      - run: dart run morphix ci run --config morphix.yaml --studio-ref main
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref claude/project-thread-8jeqkp
         env:
           MORPHIX_PUBLISH_ANALYTICS: ${{ steps.analytics.outcome == 'success' }}
           GITHUB_TOKEN: ${{ github.token }}
