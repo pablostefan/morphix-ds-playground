@@ -46,7 +46,7 @@ class OrderHistoryPage extends StatelessWidget {
                   children: [
                     DsBadge(label: 'On its way', tone: DsBadgeTone.warning),
                     SizedBox(width: 8),
-                    Text('Estimated delivery: 18 December'),
+                    Flexible(child: Text('Estimated delivery: 18 December')),
                   ],
                 ),
                 const SizedBox(height: 12),
