@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:45:52Z",
+  "generatedAt": "2026-12-15T04:07:59Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -7,13 +7,6 @@
       "branch": "main",
       "shortSha": "eb76310ea5d1",
       "builtAt": "2026-12-15T02:40:57Z",
-      "componentCount": 12
-    },
-    {
-      "slug": "ci-cleanup-pull-request",
-      "branch": "ci/cleanup-pull-request",
-      "shortSha": "af2d4bd16a80",
-      "builtAt": "2026-12-15T03:43:08Z",
       "componentCount": 12
     },
     {

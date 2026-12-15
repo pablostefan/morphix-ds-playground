@@ -6,13 +6,13 @@
   "branchSlug": "ci-cleanup-pull-request",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "af2d4bd16a80",
   "baseSha": "eb76310ea5d1",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/16",
-  "updatedAt": "2026-12-15T03:45:51Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-15T04:07:59Z",
+  "closedAt": "2026-12-15T04:07:59Z",
+  "previewAvailable": false,
   "risk": {
     "level": "low",
     "reasons": []
