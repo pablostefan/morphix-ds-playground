@@ -25,7 +25,7 @@ class OrderHistoryPage extends StatelessWidget {
         ],
       ),
       body: ListView(
-        padding: const EdgeInsets.all(24),
+        padding: const EdgeInsets.all(20),
         children: [
           Text(
             'Good afternoon, Ana',

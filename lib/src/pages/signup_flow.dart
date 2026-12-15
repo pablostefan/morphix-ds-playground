@@ -69,7 +69,7 @@ class _SignupFlowState extends State<SignupFlow> {
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
       Text('Your details', style: Theme.of(context).textTheme.headlineSmall),
-      const SizedBox(height: 16),
+      const SizedBox(height: 24),
       const DsBanner(
         message: 'Create an account to keep your orders in one place.',
         kind: DsBannerKind.info,
