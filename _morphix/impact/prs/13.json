@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "number": "13",
+  "title": "[Descartável] Validar retenção de evidências da revisão",
+  "branch": "claude/review-disposable-evidence",
+  "branchSlug": "claude-review-disposable-evidence",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "86f7017073ef",
+  "baseSha": "a0aeab50b575",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/13",
+  "updatedAt": "2026-12-15T01:44:51Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 1,
+    "internalImpacted": 2,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 0,
+    "visuallyChanged": 1,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 2,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 24.68,
+      "explainHeadline": "horizontal DsSpacing.sm → DsSpacing.md in ds_badge.dart:57 (+1 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
+    }
+  ],
+  "impacted": [
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_badge"
+      ],
+      "chain": [
+        "OrderHistoryPage",
+        "DsBadge"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_badge"
+      ],
+      "chain": [
+        "_SignupFlowState",
+        "DsBadge"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    }
+  ],
+  "globals": [],
+  "nonComponentFiles": [],
+  "externalImpact": null
+}

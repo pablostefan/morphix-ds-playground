@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "sha": "86f7017073ef63715bec4c8ba73cb68e2b98d131",
+  "baseSha": "a0aeab50b575476e0b8606af59e77a517067ee0a",
+  "mode": "deterministic",
+  "evidence": "graph",
+  "components": {
+    "ds_badge": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "horizontal DsSpacing.sm → DsSpacing.md in ds_badge.dart:57 (+1 more)",
+      "reasons": [
+        {
+          "code": "literal_explains",
+          "effect": "intentional",
+          "text": "horizontal `DsSpacing.sm` → `DsSpacing.md` in `ds_badge.dart:57` explains the change",
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 57
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 57,
+          "before": "DsSpacing.sm",
+          "after": "DsSpacing.md"
+        },
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 57,
+          "before": "DsSpacing.md",
+          "after": "DsSpacing.lg"
+        }
+      ],
+      "affects": [
+        "dense",
+        "neutral",
+        "playground",
+        "success",
+        "warning",
+        "error"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 24.68
+        },
+        "stories": [
+          {
+            "id": "dense",
+            "name": "Dense",
+            "percent": 24.68,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "neutral",
+            "name": "Neutral",
+            "percent": 19.52,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "playground",
+            "name": "Playground",
+            "percent": 19.52,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "success",
+            "name": "Success",
+            "percent": 19.46,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "warning",
+            "name": "Warning",
+            "percent": 19.46,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "error",
+            "name": "Error",
+            "percent": 19.46,
+            "themes": [
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/widgets/display/ds_badge.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 57,
+            "baseLine": 57,
+            "kind": "token",
+            "name": "horizontal",
+            "before": "DsSpacing.sm",
+            "after": "DsSpacing.md"
+          },
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 57,
+            "baseLine": 57,
+            "kind": "token",
+            "name": "md",
+            "before": "DsSpacing.md",
+            "after": "DsSpacing.lg"
+          }
+        ]
+      }
+    },
+    "order_history_page": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "OrderHistoryPage",
+          "DsBadge"
+        ],
+        "files": [],
+        "literals": []
+      }
+    },
+    "signup_flow": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "_SignupFlowState",
+          "DsBadge"
+        ],
+        "files": [],
+        "literals": []
+      }
+    }
+  },
+  "tokenCheck": {
+    "tokens": 8,
+    "owners": {
+      "spacing": [
+        "DsSpacing"
+      ],
+      "radius": [
+        "DsRadius"
+      ]
+    },
+    "findings": []
+  }
+}
