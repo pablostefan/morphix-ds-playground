@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "baseAvailable": true,
+  "maxDepth": 3,
+  "changed": [
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "name": "DsBanner",
+      "kind": "widget",
+      "change": "modified",
+      "file": "lib/src/widgets/feedback/ds_banner.dart",
+      "component": "ds_banner"
+    }
+  ],
+  "dependents": [
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview",
+      "name": "bannerPreview",
+      "kind": "story",
+      "component": "banner",
+      "depth": 1,
+      "path": [
+        "bannerPreview",
+        "DsBanner"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "name": "OrderHistoryPage",
+      "kind": "widget",
+      "component": "order_history_page",
+      "depth": 1,
+      "path": [
+        "OrderHistoryPage",
+        "DsBanner"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "name": "_SignupFlowState",
+      "kind": "symbol",
+      "component": "signup_flow",
+      "depth": 1,
+      "path": [
+        "_SignupFlowState",
+        "DsBanner"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
+      "name": "SignupFlow",
+      "kind": "widget",
+      "component": "signup_flow",
+      "depth": 2,
+      "path": [
+        "SignupFlow",
+        "_SignupFlowState",
+        "DsBanner"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+      ],
+      "uncertain": false
+    }
+  ],
+  "globals": [],
+  "components": {
+    "banner": {
+      "role": "dependent",
+      "via": [
+        "ds_banner"
+      ],
+      "path": [
+        "bannerPreview",
+        "DsBanner"
+      ],
+      "depth": 1
+    },
+    "ds_banner": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "DsBanner"
+      ],
+      "depth": 0
+    },
+    "order_history_page": {
+      "role": "dependent",
+      "via": [
+        "ds_banner"
+      ],
+      "path": [
+        "OrderHistoryPage",
+        "DsBanner"
+      ],
+      "depth": 1
+    },
+    "signup_flow": {
+      "role": "dependent",
+      "via": [
+        "ds_banner"
+      ],
+      "path": [
+        "_SignupFlowState",
+        "DsBanner"
+      ],
+      "depth": 1
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T21:06:31Z",
+  "generatedAt": "2026-12-15T21:12:12Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,30 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "23",
+      "title": "[Teste descartável] Limites visuais do DsBanner — não integrar",
+      "branch": "codex/limits-banner-test",
+      "branchSlug": "codex-limits-banner-test",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "3ea183cc96bf",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/23",
+      "updatedAt": "2026-12-15T21:12:10Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "high",
+      "changedCount": 1,
+      "impactedCount": 3,
+      "pagesImpacted": 2,
+      "visuallyChanged": 0,
+      "globalChange": false,
+      "componentNames": [
+        "ds_banner",
+        "Ds Banner"
+      ]
+    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",

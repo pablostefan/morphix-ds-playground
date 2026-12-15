@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "number": "23",
+  "title": "[Teste descartável] Limites visuais do DsBanner — não integrar",
+  "branch": "codex/limits-banner-test",
+  "branchSlug": "codex-limits-banner-test",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "3ea183cc96bf",
+  "baseSha": "15e21a12a523",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/23",
+  "updatedAt": "2026-12-15T21:12:10Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "blocking_fuzz"
+    ]
+  },
+  "summary": {
+    "changedComponents": 1,
+    "internalImpacted": 3,
+    "pagesImpacted": 2,
+    "tokensChanged": 0,
+    "nonComponentFiles": 1,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 5,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "modified",
+      "impactedCount": 3,
+      "visualStatus": "same",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change; code: added if (message.length > 80) Text(message) else in ds_banner.dart:46",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+    }
+  ],
+  "impacted": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_banner"
+      ],
+      "chain": [
+        "bannerPreview",
+        "DsBanner"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "ds_banner"
+      ],
+      "chain": [
+        "OrderHistoryPage",
+        "DsBanner"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "ds_banner"
+      ],
+      "chain": [
+        "_SignupFlowState",
+        "DsBanner"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    }
+  ],
+  "globals": [],
+  "nonComponentFiles": [
+    "morphix.yaml"
+  ],
+  "externalImpact": null
+}

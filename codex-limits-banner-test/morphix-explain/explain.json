@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "sha": "3ea183cc96bf542cbcd9491af76fdcfb16c057a4",
+  "baseSha": "15e21a12a5236173d4e7ecfbd67ca20cb78a7e06",
+  "mode": "deterministic",
+  "evidence": "graph",
+  "components": {
+    "banner": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "bannerPreview",
+          "DsBanner"
+        ],
+        "files": [],
+        "literals": []
+      }
+    },
+    "ds_banner": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change; code: added if (message.length > 80) Text(message) else in ds_banner.dart:46",
+      "reasons": [
+        {
+          "code": "code_no_pixels",
+          "effect": "info",
+          "text": "its code changed but no captured story changed: a story for the new behavior may be missing"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/widgets/feedback/ds_banner.dart",
+          "line": 46,
+          "before": "",
+          "after": "if (message.length > 80) Text(message) else"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "code_only",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/widgets/feedback/ds_banner.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/widgets/feedback/ds_banner.dart",
+            "line": 46,
+            "kind": "code",
+            "before": "",
+            "after": "if (message.length > 80) Text(message) else"
+          }
+        ]
+      }
+    },
+    "order_history_page": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "OrderHistoryPage",
+          "DsBanner"
+        ],
+        "files": [],
+        "literals": []
+      }
+    },
+    "signup_flow": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "_SignupFlowState",
+          "DsBanner"
+        ],
+        "files": [],
+        "literals": []
+      }
+    }
+  },
+  "tokenCheck": {
+    "tokens": 8,
+    "owners": {
+      "spacing": [
+        "DsSpacing"
+      ],
+      "radius": [
+        "DsRadius"
+      ]
+    },
+    "findings": []
+  }
+}
