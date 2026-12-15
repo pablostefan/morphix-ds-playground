@@ -52,6 +52,64 @@
       ]
     },
     {
+      "id": "checkout_flow",
+      "title": "Checkout Flow",
+      "description": "Simulated checkout. No payment or order is sent.",
+      "category": "Flows",
+      "tags": [
+        "morphix:flow"
+      ],
+      "sourcePaths": [
+        "lib/src/pages/checkout_flow.dart"
+      ],
+      "previewFiles": [
+        "lib/src/morphix/stories.dart"
+      ],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
+      "stories": [
+        {
+          "id": "navegar",
+          "name": "Navegar",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "carrinho",
+          "name": "Carrinho",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "entrega",
+          "name": "Entrega",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "revis_o",
+          "name": "Revisão",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "confirma_o",
+          "name": "Confirmação",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
+        }
+      ]
+    },
+    {
       "id": "danger_button",
       "title": "Danger Button",
       "description": "",
@@ -374,6 +432,34 @@
       ]
     },
     {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "description": "A compact notice for helpful information.",
+      "category": "Feedback",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/feedback/ds_notice.dart"
+      ],
+      "previewFiles": [],
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Entrega gratuita para voce!"
+          }
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
+        }
+      ]
+    },
+    {
       "id": "ds_text_field",
       "title": "Ds Text Field",
       "description": "Campo de texto com rotulo e mensagem de erro.",
@@ -458,6 +544,11 @@
         "lib/src/pages/order_history_page.dart"
       ],
       "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
       "stories": [
         {
           "id": "default",
@@ -472,11 +563,18 @@
       "title": "Signup Flow",
       "description": "A small registration flow with editable details, review, and completion.",
       "category": "Flows",
-      "tags": [],
+      "tags": [
+        "morphix:flow"
+      ],
       "sourcePaths": [
         "lib/src/pages/signup_flow.dart"
       ],
       "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
       "stories": [
         {
           "id": "default",
@@ -490,8 +588,8 @@
   "build": {
     "branch": "test/phase5-final-validation",
     "branchSlug": "test-phase5-final-validation",
-    "sha": "56dd1b913aa77486c618f574978f0e8fdbf74dd7",
-    "shortSha": "56dd1b913aa7",
-    "builtAt": "2026-12-15T02:58:03Z"
+    "sha": "c302f83e75a765ec9473fe60e0595ae70a61a1cb",
+    "shortSha": "c302f83e75a7",
+    "builtAt": "2026-12-15T03:14:10Z"
   }
 }
