@@ -458,6 +458,11 @@
         "lib/src/pages/order_history_page.dart"
       ],
       "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
       "stories": [
         {
           "id": "default",
@@ -472,11 +477,18 @@
       "title": "Signup Flow",
       "description": "A small registration flow with editable details, review, and completion.",
       "category": "Flows",
-      "tags": [],
+      "tags": [
+        "morphix:flow"
+      ],
       "sourcePaths": [
         "lib/src/pages/signup_flow.dart"
       ],
       "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
       "stories": [
         {
           "id": "default",
@@ -490,8 +502,8 @@
   "build": {
     "branch": "main",
     "branchSlug": "main",
-    "sha": "85d44e2f6560caba517ed7dfa1fa56fb580b1000",
-    "shortSha": "85d44e2f6560",
-    "builtAt": "2026-12-15T04:14:41Z"
+    "sha": "249f5e293a30eee13c5b8e67b706f07e7daca331",
+    "shortSha": "249f5e293a30",
+    "builtAt": "2026-12-15T04:40:48Z"
   }
 }
