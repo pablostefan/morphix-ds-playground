@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "sha": "56dd1b913aa77486c618f574978f0e8fdbf74dd7",
+  "baseSha": "eb76310ea5d16e45d7a9af0378411c88f32c36e6",
+  "axes": {
+    "visual": {
+      "enabled": true,
+      "changedComponents": 1,
+      "changedStories": 6,
+      "totalStories": 36,
+      "maxPercent": 6.6
+    },
+    "impact": {
+      "enabled": true,
+      "changed": 3,
+      "dependents": 0,
+      "global": false,
+      "baseAvailable": true,
+      "visuallyConfirmed": 1,
+      "visuallySame": 2,
+      "unverified": 0,
+      "unexpected": 0
+    },
+    "figma": {
+      "enabled": false
+    },
+    "explain": {
+      "enabled": true,
+      "mode": "deterministic",
+      "components": 3
+    },
+    "fuzz": {
+      "enabled": true,
+      "components": 2,
+      "findings": 4,
+      "overflow": 4,
+      "layout": 0,
+      "exception": 0,
+      "storiesRun": 8,
+      "casesRun": 70,
+      "truncated": false,
+      "blocking": 0
+    },
+    "a11y": {
+      "enabled": true,
+      "findings": 2,
+      "newFindings": 0,
+      "readingChanges": 0,
+      "components": 0,
+      "baseAvailable": true,
+      "blocking": 0
+    }
+  },
+  "components": {
+    "ds_badge": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 6.6
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsBadge"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "added + 2 in ds_badge.dart:57",
+        "reasons": [
+          "structural_change"
+        ]
+      },
+      "figma": null
+    },
+    "order_history_page": {
+      "change": "modified",
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "OrderHistoryPage"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "same"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: padding EdgeInsets.all(24) → EdgeInsets.all(20) in order_history_page.dart:28",
+        "reasons": [
+          "code_no_pixels"
+        ]
+      },
+      "figma": null,
+      "fuzz": {
+        "findings": 3,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 91 pixels on the right. (order_history_page.dart:45) · default · default · 600 px"
+      }
+    },
+    "signup_flow": {
+      "change": "modified",
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "_SignupFlowState"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "same"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: height 16 → 24 in signup_flow.dart:72",
+        "reasons": [
+          "code_no_pixels"
+        ]
+      },
+      "figma": null,
+      "fuzz": {
+        "findings": 1,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 2.8 pixels on the right. (ds_button.dart:49) · default · narrow + large text · 320 px · 2x"
+      }
+    },
+    "banner": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "danger_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_avatar": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_banner": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0.64
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_text_field": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "icon_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    }
+  }
+}

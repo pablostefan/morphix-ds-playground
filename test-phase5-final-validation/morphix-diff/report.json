@@ -1,0 +1,2160 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T03:00:10.324Z",
+  "baseBranch": "main",
+  "baseSlug": "main",
+  "baseSha": "eb76310ea5d16e45d7a9af0378411c88f32c36e6",
+  "headBranch": "test/phase5-final-validation",
+  "headSlug": "test-phase5-final-validation",
+  "headSha": "56dd1b913aa77486c618f574978f0e8fdbf74dd7",
+  "scope": "auto",
+  "viewport": {
+    "width": 600,
+    "height": 380
+  },
+  "scale": 4,
+  "theme": "light",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "textScale": 1,
+  "summary": {
+    "totalComponents": 12,
+    "changedComponents": 1,
+    "totalStories": 36,
+    "changedStories": 6,
+    "maxDiffPercent": 0.034,
+    "maxContentDiffPercent": 6.6
+  },
+  "components": {
+    "banner": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 2,
+      "stories": {
+        "claro": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 355840,
+          "bbox": {
+            "x": 505,
+            "y": 632,
+            "width": 1390,
+            "height": 256
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 355840,
+              "bbox": {
+                "x": 505,
+                "y": 632,
+                "width": 1390,
+                "height": 256
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 355840,
+              "bbox": {
+                "x": 505,
+                "y": 632,
+                "width": 1390,
+                "height": 256
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "escuro": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 355840,
+          "bbox": {
+            "x": 505,
+            "y": 632,
+            "width": 1390,
+            "height": 256
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 355840,
+              "bbox": {
+                "x": 505,
+                "y": 632,
+                "width": 1390,
+                "height": 256
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 355840,
+              "bbox": {
+                "x": 505,
+                "y": 632,
+                "width": 1390,
+                "height": 256
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "card": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 1,
+      "stories": {
+        "cartao": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 669820,
+          "bbox": {
+            "x": 574,
+            "y": 495,
+            "width": 1252,
+            "height": 535
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 669820,
+              "bbox": {
+                "x": 574,
+                "y": 495,
+                "width": 1252,
+                "height": 535
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 658944,
+              "bbox": {
+                "x": 576,
+                "y": 496,
+                "width": 1248,
+                "height": 528
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "danger_button": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 1,
+      "stories": {
+        "acao_destrutiva": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 66304,
+          "bbox": {
+            "x": 941,
+            "y": 696,
+            "width": 518,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 66304,
+              "bbox": {
+                "x": 941,
+                "y": 696,
+                "width": 518,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 66304,
+              "bbox": {
+                "x": 941,
+                "y": 696,
+                "width": 518,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "ds_avatar": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 4,
+      "stories": {
+        "small": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 9216,
+          "bbox": {
+            "x": 1152,
+            "y": 712,
+            "width": 96,
+            "height": 96
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 9216,
+              "bbox": {
+                "x": 1152,
+                "y": 712,
+                "width": 96,
+                "height": 96
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 9216,
+              "bbox": {
+                "x": 1152,
+                "y": 712,
+                "width": 96,
+                "height": 96
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "medium": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 25600,
+          "bbox": {
+            "x": 1120,
+            "y": 680,
+            "width": 160,
+            "height": 160
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25600,
+              "bbox": {
+                "x": 1120,
+                "y": 680,
+                "width": 160,
+                "height": 160
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25600,
+              "bbox": {
+                "x": 1120,
+                "y": 680,
+                "width": 160,
+                "height": 160
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "large": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 65536,
+          "bbox": {
+            "x": 1072,
+            "y": 632,
+            "width": 256,
+            "height": 256
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 65536,
+              "bbox": {
+                "x": 1072,
+                "y": 632,
+                "width": 256,
+                "height": 256
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 65536,
+              "bbox": {
+                "x": 1072,
+                "y": 632,
+                "width": 256,
+                "height": 256
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "playground": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 25600,
+          "bbox": {
+            "x": 1120,
+            "y": 680,
+            "width": 160,
+            "height": 160
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25600,
+              "bbox": {
+                "x": 1120,
+                "y": 680,
+                "width": 160,
+                "height": 160
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25600,
+              "bbox": {
+                "x": 1120,
+                "y": 680,
+                "width": 160,
+                "height": 160
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "ds_badge": {
+      "status": "changed",
+      "maxDiffPercent": 0.034,
+      "maxContentDiffPercent": 6.6,
+      "changedStories": 6,
+      "totalStories": 6,
+      "stories": {
+        "neutral": {
+          "status": "changed",
+          "diffPixels": 1240,
+          "totalPixels": 3648000,
+          "diffPercent": 0.034,
+          "contentDiffPercent": 4.89,
+          "contentAreaPixels": 25344,
+          "bbox": {
+            "x": 1068,
+            "y": 712,
+            "width": 264,
+            "height": 96
+          },
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/ds_badge/neutral/base.png",
+          "headImage": "morphix-diff/ds_badge/neutral/head.png",
+          "diffImage": "morphix-diff/ds_badge/neutral/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/neutral/base.png",
+              "headImage": "morphix-diff/ds_badge/neutral/head.png",
+              "diffImage": "morphix-diff/ds_badge/neutral/diff.png"
+            },
+            "dark": {
+              "status": "changed",
+              "diffPixels": 1240,
+              "totalPixels": 3648000,
+              "diffPercent": 0.034,
+              "contentDiffPercent": 4.89,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [
+                {
+                  "x": 1069,
+                  "y": 713,
+                  "width": 42,
+                  "height": 94,
+                  "pixels": 620
+                },
+                {
+                  "x": 1289,
+                  "y": 713,
+                  "width": 42,
+                  "height": 94,
+                  "pixels": 620
+                }
+              ],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/neutral/dark/base.png",
+              "headImage": "morphix-diff/ds_badge/neutral/dark/head.png",
+              "diffImage": "morphix-diff/ds_badge/neutral/dark/diff.png"
+            }
+          }
+        },
+        "success": {
+          "status": "changed",
+          "diffPixels": 1228,
+          "totalPixels": 3648000,
+          "diffPercent": 0.034,
+          "contentDiffPercent": 4.85,
+          "contentAreaPixels": 25344,
+          "bbox": {
+            "x": 1068,
+            "y": 712,
+            "width": 264,
+            "height": 96
+          },
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/ds_badge/success/base.png",
+          "headImage": "morphix-diff/ds_badge/success/head.png",
+          "diffImage": "morphix-diff/ds_badge/success/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/success/base.png",
+              "headImage": "morphix-diff/ds_badge/success/head.png",
+              "diffImage": "morphix-diff/ds_badge/success/diff.png"
+            },
+            "dark": {
+              "status": "changed",
+              "diffPixels": 1228,
+              "totalPixels": 3648000,
+              "diffPercent": 0.034,
+              "contentDiffPercent": 4.85,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [
+                {
+                  "x": 1069,
+                  "y": 713,
+                  "width": 41,
+                  "height": 94,
+                  "pixels": 614
+                },
+                {
+                  "x": 1290,
+                  "y": 713,
+                  "width": 41,
+                  "height": 94,
+                  "pixels": 614
+                }
+              ],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/success/dark/base.png",
+              "headImage": "morphix-diff/ds_badge/success/dark/head.png",
+              "diffImage": "morphix-diff/ds_badge/success/dark/diff.png"
+            }
+          }
+        },
+        "warning": {
+          "status": "changed",
+          "diffPixels": 1228,
+          "totalPixels": 3648000,
+          "diffPercent": 0.034,
+          "contentDiffPercent": 4.85,
+          "contentAreaPixels": 25344,
+          "bbox": {
+            "x": 1068,
+            "y": 712,
+            "width": 264,
+            "height": 96
+          },
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/ds_badge/warning/base.png",
+          "headImage": "morphix-diff/ds_badge/warning/head.png",
+          "diffImage": "morphix-diff/ds_badge/warning/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/warning/base.png",
+              "headImage": "morphix-diff/ds_badge/warning/head.png",
+              "diffImage": "morphix-diff/ds_badge/warning/diff.png"
+            },
+            "dark": {
+              "status": "changed",
+              "diffPixels": 1228,
+              "totalPixels": 3648000,
+              "diffPercent": 0.034,
+              "contentDiffPercent": 4.85,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [
+                {
+                  "x": 1069,
+                  "y": 713,
+                  "width": 41,
+                  "height": 94,
+                  "pixels": 614
+                },
+                {
+                  "x": 1290,
+                  "y": 713,
+                  "width": 41,
+                  "height": 94,
+                  "pixels": 614
+                }
+              ],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/warning/dark/base.png",
+              "headImage": "morphix-diff/ds_badge/warning/dark/head.png",
+              "diffImage": "morphix-diff/ds_badge/warning/dark/diff.png"
+            }
+          }
+        },
+        "error": {
+          "status": "changed",
+          "diffPixels": 1228,
+          "totalPixels": 3648000,
+          "diffPercent": 0.034,
+          "contentDiffPercent": 4.85,
+          "contentAreaPixels": 25344,
+          "bbox": {
+            "x": 1068,
+            "y": 712,
+            "width": 264,
+            "height": 96
+          },
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/ds_badge/error/base.png",
+          "headImage": "morphix-diff/ds_badge/error/head.png",
+          "diffImage": "morphix-diff/ds_badge/error/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/error/base.png",
+              "headImage": "morphix-diff/ds_badge/error/head.png",
+              "diffImage": "morphix-diff/ds_badge/error/diff.png"
+            },
+            "dark": {
+              "status": "changed",
+              "diffPixels": 1228,
+              "totalPixels": 3648000,
+              "diffPercent": 0.034,
+              "contentDiffPercent": 4.85,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [
+                {
+                  "x": 1069,
+                  "y": 713,
+                  "width": 41,
+                  "height": 94,
+                  "pixels": 614
+                },
+                {
+                  "x": 1290,
+                  "y": 713,
+                  "width": 41,
+                  "height": 94,
+                  "pixels": 614
+                }
+              ],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/error/dark/base.png",
+              "headImage": "morphix-diff/ds_badge/error/dark/head.png",
+              "diffImage": "morphix-diff/ds_badge/error/dark/diff.png"
+            }
+          }
+        },
+        "dense": {
+          "status": "changed",
+          "diffPixels": 1056,
+          "totalPixels": 3648000,
+          "diffPercent": 0.029,
+          "contentDiffPercent": 6.6,
+          "contentAreaPixels": 16000,
+          "bbox": {
+            "x": 1100,
+            "y": 720,
+            "width": 200,
+            "height": 80
+          },
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/ds_badge/dense/base.png",
+          "headImage": "morphix-diff/ds_badge/dense/head.png",
+          "diffImage": "morphix-diff/ds_badge/dense/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 16000,
+              "bbox": {
+                "x": 1100,
+                "y": 720,
+                "width": 200,
+                "height": 80
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/dense/base.png",
+              "headImage": "morphix-diff/ds_badge/dense/head.png",
+              "diffImage": "morphix-diff/ds_badge/dense/diff.png"
+            },
+            "dark": {
+              "status": "changed",
+              "diffPixels": 1056,
+              "totalPixels": 3648000,
+              "diffPercent": 0.029,
+              "contentDiffPercent": 6.6,
+              "contentAreaPixels": 16000,
+              "bbox": {
+                "x": 1100,
+                "y": 720,
+                "width": 200,
+                "height": 80
+              },
+              "regions": [
+                {
+                  "x": 1101,
+                  "y": 721,
+                  "width": 35,
+                  "height": 78,
+                  "pixels": 528
+                },
+                {
+                  "x": 1264,
+                  "y": 721,
+                  "width": 35,
+                  "height": 78,
+                  "pixels": 528
+                }
+              ],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/dense/dark/base.png",
+              "headImage": "morphix-diff/ds_badge/dense/dark/head.png",
+              "diffImage": "morphix-diff/ds_badge/dense/dark/diff.png"
+            }
+          }
+        },
+        "playground": {
+          "status": "changed",
+          "diffPixels": 1240,
+          "totalPixels": 3648000,
+          "diffPercent": 0.034,
+          "contentDiffPercent": 4.89,
+          "contentAreaPixels": 25344,
+          "bbox": {
+            "x": 1068,
+            "y": 712,
+            "width": 264,
+            "height": 96
+          },
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/ds_badge/playground/base.png",
+          "headImage": "morphix-diff/ds_badge/playground/head.png",
+          "diffImage": "morphix-diff/ds_badge/playground/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/playground/base.png",
+              "headImage": "morphix-diff/ds_badge/playground/head.png",
+              "diffImage": "morphix-diff/ds_badge/playground/diff.png"
+            },
+            "dark": {
+              "status": "changed",
+              "diffPixels": 1240,
+              "totalPixels": 3648000,
+              "diffPercent": 0.034,
+              "contentDiffPercent": 4.89,
+              "contentAreaPixels": 25344,
+              "bbox": {
+                "x": 1068,
+                "y": 712,
+                "width": 264,
+                "height": 96
+              },
+              "regions": [
+                {
+                  "x": 1069,
+                  "y": 713,
+                  "width": 42,
+                  "height": 94,
+                  "pixels": 620
+                },
+                {
+                  "x": 1289,
+                  "y": 713,
+                  "width": 42,
+                  "height": 94,
+                  "pixels": 620
+                }
+              ],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/ds_badge/playground/dark/base.png",
+              "headImage": "morphix-diff/ds_badge/playground/dark/head.png",
+              "diffImage": "morphix-diff/ds_badge/playground/dark/diff.png"
+            }
+          }
+        }
+      }
+    },
+    "ds_banner": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 5,
+      "stories": {
+        "info": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 206976,
+          "bbox": {
+            "x": 738,
+            "y": 648,
+            "width": 924,
+            "height": 224
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "success": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 206976,
+          "bbox": {
+            "x": 738,
+            "y": 648,
+            "width": 924,
+            "height": 224
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "error": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 206976,
+          "bbox": {
+            "x": 738,
+            "y": 648,
+            "width": 924,
+            "height": 224
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "disabled": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 206976,
+          "bbox": {
+            "x": 738,
+            "y": 648,
+            "width": 924,
+            "height": 224
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "playground": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 206976,
+          "bbox": {
+            "x": 738,
+            "y": 648,
+            "width": 924,
+            "height": 224
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 206976,
+              "bbox": {
+                "x": 738,
+                "y": 648,
+                "width": 924,
+                "height": 224
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "ds_button": {
+      "status": "unchanged",
+      "maxDiffPercent": 0.012,
+      "maxContentDiffPercent": 0.64,
+      "changedStories": 0,
+      "totalStories": 8,
+      "stories": {
+        "primary": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 56064,
+          "bbox": {
+            "x": 981,
+            "y": 696,
+            "width": 438,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "secondary": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 56064,
+          "bbox": {
+            "x": 981,
+            "y": 696,
+            "width": 438,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "danger": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 56064,
+          "bbox": {
+            "x": 981,
+            "y": 696,
+            "width": 438,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "loading": {
+          "status": "unchanged",
+          "diffPixels": 437,
+          "totalPixels": 3648000,
+          "diffPercent": 0.012,
+          "contentDiffPercent": 0.64,
+          "contentAreaPixels": 68352,
+          "bbox": {
+            "x": 933,
+            "y": 696,
+            "width": 534,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 437,
+              "totalPixels": 3648000,
+              "diffPercent": 0.012,
+              "contentDiffPercent": 0.64,
+              "contentAreaPixels": 68352,
+              "bbox": {
+                "x": 933,
+                "y": 696,
+                "width": 534,
+                "height": 128
+              },
+              "regions": [
+                {
+                  "x": 1034,
+                  "y": 750,
+                  "width": 63,
+                  "height": 46,
+                  "pixels": 437
+                }
+              ],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 260,
+              "totalPixels": 3648000,
+              "diffPercent": 0.007,
+              "contentDiffPercent": 0.38,
+              "contentAreaPixels": 68352,
+              "bbox": {
+                "x": 933,
+                "y": 696,
+                "width": 534,
+                "height": 128
+              },
+              "regions": [
+                {
+                  "x": 1046,
+                  "y": 737,
+                  "width": 51,
+                  "height": 57,
+                  "pixels": 260
+                }
+              ],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "disabled": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 56064,
+          "bbox": {
+            "x": 981,
+            "y": 696,
+            "width": 438,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "icone": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 57856,
+          "bbox": {
+            "x": 974,
+            "y": 696,
+            "width": 452,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 57856,
+              "bbox": {
+                "x": 974,
+                "y": 696,
+                "width": 452,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 57856,
+              "bbox": {
+                "x": 974,
+                "y": 696,
+                "width": 452,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "danger_factory": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 46336,
+          "bbox": {
+            "x": 1019,
+            "y": 696,
+            "width": 362,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 46336,
+              "bbox": {
+                "x": 1019,
+                "y": 696,
+                "width": 362,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 46336,
+              "bbox": {
+                "x": 1019,
+                "y": 696,
+                "width": 362,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "playground": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 56064,
+          "bbox": {
+            "x": 981,
+            "y": 696,
+            "width": 438,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 56064,
+              "bbox": {
+                "x": 981,
+                "y": 696,
+                "width": 438,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "ds_card": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 2,
+      "stories": {
+        "default": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 90552,
+          "bbox": {
+            "x": 1068,
+            "y": 591,
+            "width": 264,
+            "height": 343
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 90552,
+              "bbox": {
+                "x": 1068,
+                "y": 591,
+                "width": 264,
+                "height": 343
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 86688,
+              "bbox": {
+                "x": 1071,
+                "y": 592,
+                "width": 258,
+                "height": 336
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "playground": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 90552,
+          "bbox": {
+            "x": 1068,
+            "y": 591,
+            "width": 264,
+            "height": 343
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 90552,
+              "bbox": {
+                "x": 1068,
+                "y": 591,
+                "width": 264,
+                "height": 343
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 86688,
+              "bbox": {
+                "x": 1071,
+                "y": 592,
+                "width": 258,
+                "height": 336
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "ds_text_field": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 4,
+      "stories": {
+        "default": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 215040,
+          "bbox": {
+            "x": 640,
+            "y": 664,
+            "width": 1120,
+            "height": 192
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "obscure": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 215040,
+          "bbox": {
+            "x": 640,
+            "y": 664,
+            "width": 1120,
+            "height": 192
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "disabled": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 215040,
+          "bbox": {
+            "x": 640,
+            "y": 664,
+            "width": 1120,
+            "height": 192
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        },
+        "playground": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 215040,
+          "bbox": {
+            "x": 640,
+            "y": 664,
+            "width": 1120,
+            "height": 192
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 215040,
+              "bbox": {
+                "x": 640,
+                "y": 664,
+                "width": 1120,
+                "height": 192
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "icon_button": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 1,
+      "stories": {
+        "botao_com_icone": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 57856,
+          "bbox": {
+            "x": 974,
+            "y": 696,
+            "width": 452,
+            "height": 128
+          },
+          "width": 2400,
+          "height": 1520,
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 57856,
+              "bbox": {
+                "x": 974,
+                "y": 696,
+                "width": 452,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 57856,
+              "bbox": {
+                "x": 974,
+                "y": 696,
+                "width": 452,
+                "height": 128
+              },
+              "regions": [],
+              "width": 2400,
+              "height": 1520
+            }
+          }
+        }
+      }
+    },
+    "order_history_page": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 1,
+      "stories": {
+        "default": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 0,
+          "bbox": null,
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/order_history_page/default/base.png",
+          "headImage": "morphix-diff/order_history_page/default/head.png",
+          "diffImage": "morphix-diff/order_history_page/default/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 0,
+              "bbox": null,
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/order_history_page/default/base.png",
+              "headImage": "morphix-diff/order_history_page/default/head.png",
+              "diffImage": "morphix-diff/order_history_page/default/diff.png"
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 0,
+              "bbox": null,
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/order_history_page/default/dark/base.png",
+              "headImage": "morphix-diff/order_history_page/default/dark/head.png",
+              "diffImage": "morphix-diff/order_history_page/default/dark/diff.png"
+            }
+          }
+        }
+      }
+    },
+    "signup_flow": {
+      "status": "unchanged",
+      "maxDiffPercent": 0,
+      "maxContentDiffPercent": 0,
+      "changedStories": 0,
+      "totalStories": 1,
+      "stories": {
+        "default": {
+          "status": "unchanged",
+          "diffPixels": 0,
+          "totalPixels": 3648000,
+          "diffPercent": 0,
+          "contentDiffPercent": 0,
+          "contentAreaPixels": 0,
+          "bbox": null,
+          "width": 2400,
+          "height": 1520,
+          "baseImage": "morphix-diff/signup_flow/default/base.png",
+          "headImage": "morphix-diff/signup_flow/default/head.png",
+          "diffImage": "morphix-diff/signup_flow/default/diff.png",
+          "variants": {
+            "light": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 0,
+              "bbox": null,
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/signup_flow/default/base.png",
+              "headImage": "morphix-diff/signup_flow/default/head.png",
+              "diffImage": "morphix-diff/signup_flow/default/diff.png"
+            },
+            "dark": {
+              "status": "unchanged",
+              "diffPixels": 0,
+              "totalPixels": 3648000,
+              "diffPercent": 0,
+              "contentDiffPercent": 0,
+              "contentAreaPixels": 0,
+              "bbox": null,
+              "regions": [],
+              "width": 2400,
+              "height": 1520,
+              "baseImage": "morphix-diff/signup_flow/default/dark/base.png",
+              "headImage": "morphix-diff/signup_flow/default/dark/head.png",
+              "diffImage": "morphix-diff/signup_flow/default/dark/diff.png"
+            }
+          }
+        }
+      }
+    }
+  }
+}

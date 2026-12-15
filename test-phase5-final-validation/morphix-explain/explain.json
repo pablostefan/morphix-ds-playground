@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "sha": "56dd1b913aa77486c618f574978f0e8fdbf74dd7",
+  "baseSha": "eb76310ea5d16e45d7a9af0378411c88f32c36e6",
+  "mode": "deterministic",
+  "evidence": "graph",
+  "components": {
+    "ds_badge": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "added + 2 in ds_badge.dart:57",
+      "reasons": [
+        {
+          "code": "structural_change",
+          "effect": "info",
+          "text": "the code changed in ways no single value describes; compare Base and Head"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 57,
+          "before": "",
+          "after": "+ 2"
+        }
+      ],
+      "affects": [
+        "dense",
+        "neutral",
+        "playground",
+        "success",
+        "warning",
+        "error"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 6.6
+        },
+        "stories": [
+          {
+            "id": "dense",
+            "name": "Dense",
+            "percent": 6.6,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "neutral",
+            "name": "Neutral",
+            "percent": 4.89,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "playground",
+            "name": "Playground",
+            "percent": 4.89,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "success",
+            "name": "Success",
+            "percent": 4.85,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "warning",
+            "name": "Warning",
+            "percent": 4.85,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "error",
+            "name": "Error",
+            "percent": 4.85,
+            "themes": [
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/widgets/display/ds_badge.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 57,
+            "kind": "code",
+            "name": "horizontal",
+            "before": "",
+            "after": "+ 2"
+          }
+        ]
+      }
+    },
+    "order_history_page": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change; code: padding EdgeInsets.all(24) → EdgeInsets.all(20) in order_history_page.dart:28",
+      "reasons": [
+        {
+          "code": "code_no_pixels",
+          "effect": "info",
+          "text": "its code changed but no captured story changed: a story for the new behavior may be missing"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/pages/order_history_page.dart",
+          "line": 28,
+          "before": "EdgeInsets.all(24)",
+          "after": "EdgeInsets.all(20)"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "code_only",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/pages/order_history_page.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/pages/order_history_page.dart",
+            "line": 28,
+            "baseLine": 28,
+            "kind": "code",
+            "name": "padding",
+            "before": "EdgeInsets.all(24)",
+            "after": "EdgeInsets.all(20)"
+          }
+        ]
+      }
+    },
+    "signup_flow": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change; code: height 16 → 24 in signup_flow.dart:72",
+      "reasons": [
+        {
+          "code": "code_no_pixels",
+          "effect": "info",
+          "text": "its code changed but no captured story changed: a story for the new behavior may be missing"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 72,
+          "before": "16",
+          "after": "24"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "code_only",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/pages/signup_flow.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 72,
+            "baseLine": 72,
+            "kind": "number",
+            "name": "height",
+            "before": "16",
+            "after": "24"
+          }
+        ]
+      }
+    }
+  },
+  "tokenCheck": {
+    "tokens": 8,
+    "owners": {
+      "spacing": [
+        "DsSpacing"
+      ],
+      "radius": [
+        "DsRadius"
+      ]
+    },
+    "findings": [
+      {
+        "file": "lib/src/pages/order_history_page.dart",
+        "line": 28,
+        "category": "spacing",
+        "value": "20",
+        "label": "padding: 20",
+        "status": "off_scale",
+        "nearest": {
+          "ref": "DsSpacing.md",
+          "value": "16",
+          "distance": 4.0
+        },
+        "components": [
+          "order_history_page"
+        ],
+        "message": "`padding: 20` is not in DsSpacing; nearest token: `DsSpacing.md` (16)"
+      },
+      {
+        "file": "lib/src/pages/signup_flow.dart",
+        "line": 72,
+        "category": "spacing",
+        "value": "24",
+        "label": "SizedBox(height: 24)",
+        "status": "matches_token",
+        "nearest": {
+          "ref": "DsSpacing.lg",
+          "value": "24",
+          "distance": 0.0
+        },
+        "components": [
+          "signup_flow"
+        ],
+        "message": "`SizedBox(height: 24)` hardcodes `DsSpacing.lg` (24); use the token"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "baseAvailable": true,
+  "maxDepth": 3,
+  "changed": [
+    {
+      "id": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "name": "OrderHistoryPage",
+      "kind": "widget",
+      "change": "modified",
+      "file": "lib/src/pages/order_history_page.dart",
+      "component": "order_history_page"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "name": "_SignupFlowState",
+      "kind": "symbol",
+      "change": "modified",
+      "file": "lib/src/pages/signup_flow.dart",
+      "component": "signup_flow"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "name": "DsBadge",
+      "kind": "widget",
+      "change": "modified",
+      "file": "lib/src/widgets/display/ds_badge.dart",
+      "component": "ds_badge"
+    }
+  ],
+  "dependents": [
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
+      "name": "SignupFlow",
+      "kind": "widget",
+      "component": "signup_flow",
+      "depth": 1,
+      "path": [
+        "SignupFlow",
+        "_SignupFlowState"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState"
+      ],
+      "uncertain": false
+    }
+  ],
+  "globals": [],
+  "components": {
+    "ds_badge": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "DsBadge"
+      ],
+      "depth": 0
+    },
+    "order_history_page": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "OrderHistoryPage"
+      ],
+      "depth": 0
+    },
+    "signup_flow": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "_SignupFlowState"
+      ],
+      "depth": 0
+    }
+  }
+}

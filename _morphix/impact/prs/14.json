@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "number": "14",
+  "title": "[Descartável] Validação final da fase 5",
+  "branch": "test/phase5-final-validation",
+  "branchSlug": "test-phase5-final-validation",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "56dd1b913aa7",
+  "baseSha": "eb76310ea5d1",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/14",
+  "updatedAt": "2026-12-15T03:00:22Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 3,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 0,
+    "visuallyChanged": 1,
+    "a11yFindings": 0,
+    "fuzzFindings": 4,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 6.6,
+      "explainHeadline": "added + 2 in ds_badge.dart:57",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "component",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "same",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change; code: padding EdgeInsets.all(24) → EdgeInsets.all(20) in order_history_page.dart:28",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "component",
+      "category": "Flows",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "same",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change; code: height 16 → 24 in signup_flow.dart:72",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
+    }
+  ],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [],
+  "externalImpact": null
+}
