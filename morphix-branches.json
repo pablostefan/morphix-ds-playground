@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:07:53Z",
+  "generatedAt": "2026-12-15T01:11:20Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -7,13 +7,6 @@
       "branch": "main",
       "shortSha": "1f91a79fc7c1",
       "builtAt": "2026-12-14T23:23:00Z",
-      "componentCount": 12
-    },
-    {
-      "slug": "claude-enable-all-axes",
-      "branch": "claude/enable-all-axes",
-      "shortSha": "e050873297d4",
-      "builtAt": "2026-12-15T01:03:51Z",
       "componentCount": 12
     },
     {

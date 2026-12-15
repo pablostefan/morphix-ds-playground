@@ -1,30 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:07:53Z",
+  "generatedAt": "2026-12-15T01:11:20Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
   "prs": [
-    {
-      "number": "11",
-      "title": "chore: ativar Impact Center e fuzz no ambiente de teste",
-      "branch": "claude/enable-all-axes",
-      "branchSlug": "claude-enable-all-axes",
-      "baseBranch": "main",
-      "author": "pablostefan",
-      "state": "open",
-      "sha": "e050873297d4",
-      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/11",
-      "updatedAt": "2026-12-15T01:07:52Z",
-      "closedAt": null,
-      "previewAvailable": true,
-      "risk": "low",
-      "changedCount": 0,
-      "impactedCount": 0,
-      "pagesImpacted": 0,
-      "visuallyChanged": 0,
-      "globalChange": false
-    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",
@@ -74,6 +54,26 @@
         "signup_flow",
         "Signup Flow"
       ]
+    },
+    {
+      "number": "11",
+      "title": "chore: ativar Impact Center e fuzz no ambiente de teste",
+      "branch": "claude/enable-all-axes",
+      "branchSlug": "claude-enable-all-axes",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "merged",
+      "sha": "e050873297d4",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/11",
+      "updatedAt": "2026-12-15T01:11:20Z",
+      "closedAt": "2026-12-15T01:11:20Z",
+      "previewAvailable": false,
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "pagesImpacted": 0,
+      "visuallyChanged": 0,
+      "globalChange": false
     },
     {
       "number": "10",

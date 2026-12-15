@@ -6,13 +6,13 @@
   "branchSlug": "claude-enable-all-axes",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "e050873297d4",
   "baseSha": "1f91a79fc7c1",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/11",
-  "updatedAt": "2026-12-15T01:07:52Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-15T01:11:20Z",
+  "closedAt": "2026-12-15T01:11:20Z",
+  "previewAvailable": false,
   "risk": {
     "level": "low",
     "reasons": []
