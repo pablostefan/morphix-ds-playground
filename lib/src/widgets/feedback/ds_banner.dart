@@ -43,7 +43,10 @@ class DsBanner extends StatelessWidget {
           children: [
             Icon(icon),
             const SizedBox(width: DsSpacing.sm),
-            Flexible(child: Text(message)),
+            if (message.length > 80)
+              Text(message)
+            else
+              Flexible(child: Text(message)),
             if (actionLabel != null) ...[
               const SizedBox(width: DsSpacing.md),
               TextButton(onPressed: onAction, child: Text(actionLabel!)),

@@ -34,7 +34,7 @@ a11y:
 
 fuzz:
   enabled: true
-  gate: warn
+  gate: block
   scope: changed
   max_stories: 100
   max_cases: 100
