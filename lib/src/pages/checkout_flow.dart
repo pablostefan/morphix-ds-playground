@@ -174,8 +174,9 @@ class _CheckoutFlowState extends State<CheckoutFlow> {
                   Text('$quantity × Mochila urbana'),
                   Text(delivery),
                   if (step == _Step.receipt)
-                    const Text(
-                      'Simulação concluída. Nenhuma cobrança foi feita.',
+                    const Padding(
+                      padding: EdgeInsets.only(top: 12),
+                      child: Text('Simulação concluída. Nenhuma cobrança foi feita.'),
                     ),
                 ],
                 const SizedBox(height: 12),
