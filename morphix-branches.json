@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:00:24Z",
+  "generatedAt": "2026-12-15T03:01:54Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -15,6 +15,13 @@
       "shortSha": "135a2f9da0a3",
       "builtAt": "2026-12-15T02:48:07Z",
       "componentCount": 14
+    },
+    {
+      "slug": "test-phase5-control",
+      "branch": "test/phase5-control",
+      "shortSha": "0a27750397c5",
+      "builtAt": "2026-12-15T02:58:52Z",
+      "componentCount": 12
     },
     {
       "slug": "test-phase5-final-validation",

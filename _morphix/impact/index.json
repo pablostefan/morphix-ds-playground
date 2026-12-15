@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:00:24Z",
+  "generatedAt": "2026-12-15T03:01:54Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,30 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "15",
+      "title": "[Descartável] Controle de isolamento da limpeza (fase 5)",
+      "branch": "test/phase5-control",
+      "branchSlug": "test-phase5-control",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "0a27750397c5",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/15",
+      "updatedAt": "2026-12-15T03:01:52Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "medium",
+      "changedCount": 1,
+      "impactedCount": 2,
+      "pagesImpacted": 0,
+      "visuallyChanged": 1,
+      "globalChange": false,
+      "componentNames": [
+        "ds_badge",
+        "Ds Badge"
+      ]
+    },
     {
       "number": "14",
       "title": "[Descartável] Validação final da fase 5",

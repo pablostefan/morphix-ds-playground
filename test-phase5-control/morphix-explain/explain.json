@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "sha": "0a27750397c5dd328b257c6f26acc6a285987a70",
+  "baseSha": "eb76310ea5d16e45d7a9af0378411c88f32c36e6",
+  "mode": "deterministic",
+  "evidence": "graph",
+  "components": {
+    "ds_badge": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "added + 4 in ds_badge.dart:57",
+      "reasons": [
+        {
+          "code": "structural_change",
+          "effect": "info",
+          "text": "the code changed in ways no single value describes; compare Base and Head"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/widgets/display/ds_badge.dart",
+          "line": 57,
+          "before": "",
+          "after": "+ 4"
+        }
+      ],
+      "affects": [
+        "dense",
+        "neutral",
+        "playground",
+        "success",
+        "warning",
+        "error"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 13.52
+        },
+        "stories": [
+          {
+            "id": "dense",
+            "name": "Dense",
+            "percent": 13.52,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "neutral",
+            "name": "Neutral",
+            "percent": 10.33,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "playground",
+            "name": "Playground",
+            "percent": 10.33,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "success",
+            "name": "Success",
+            "percent": 10.25,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "warning",
+            "name": "Warning",
+            "percent": 10.25,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "error",
+            "name": "Error",
+            "percent": 10.25,
+            "themes": [
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/widgets/display/ds_badge.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/widgets/display/ds_badge.dart",
+            "line": 57,
+            "kind": "code",
+            "name": "horizontal",
+            "before": "",
+            "after": "+ 4"
+          }
+        ]
+      }
+    },
+    "order_history_page": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "OrderHistoryPage",
+          "DsBadge"
+        ],
+        "files": [],
+        "literals": []
+      }
+    },
+    "signup_flow": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "_SignupFlowState",
+          "DsBadge"
+        ],
+        "files": [],
+        "literals": []
+      }
+    }
+  },
+  "tokenCheck": {
+    "tokens": 8,
+    "owners": {
+      "spacing": [
+        "DsSpacing"
+      ],
+      "radius": [
+        "DsRadius"
+      ]
+    },
+    "findings": []
+  }
+}

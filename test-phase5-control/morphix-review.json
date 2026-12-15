@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "sha": "0a27750397c5dd328b257c6f26acc6a285987a70",
+  "baseSha": "eb76310ea5d16e45d7a9af0378411c88f32c36e6",
+  "axes": {
+    "visual": {
+      "enabled": true,
+      "changedComponents": 1,
+      "changedStories": 6,
+      "totalStories": 36,
+      "maxPercent": 13.52
+    },
+    "impact": {
+      "enabled": true,
+      "changed": 1,
+      "dependents": 2,
+      "global": false,
+      "baseAvailable": true,
+      "visuallyConfirmed": 1,
+      "visuallySame": 2,
+      "unverified": 0,
+      "unexpected": 0
+    },
+    "figma": {
+      "enabled": false
+    },
+    "explain": {
+      "enabled": true,
+      "mode": "deterministic",
+      "components": 3
+    },
+    "fuzz": {
+      "enabled": true,
+      "components": 0,
+      "findings": 0,
+      "overflow": 0,
+      "layout": 0,
+      "exception": 0,
+      "storiesRun": 6,
+      "casesRun": 62,
+      "truncated": false,
+      "blocking": 0
+    },
+    "a11y": {
+      "enabled": true,
+      "findings": 2,
+      "newFindings": 0,
+      "readingChanges": 0,
+      "components": 0,
+      "baseAvailable": true,
+      "blocking": 0
+    }
+  },
+  "components": {
+    "ds_badge": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 13.52
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsBadge"
+        ],
+        "depth": 0,
+        "dependents": [
+          "order_history_page",
+          "signup_flow"
+        ],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "added + 4 in ds_badge.dart:57",
+        "reasons": [
+          "structural_change"
+        ]
+      },
+      "figma": null
+    },
+    "banner": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "danger_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_avatar": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_banner": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 1.35
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "ds_text_field": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "icon_button": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": null,
+      "figma": null
+    },
+    "order_history_page": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "ds_badge"
+        ],
+        "path": [
+          "OrderHistoryPage",
+          "DsBadge"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
+      "figma": null
+    },
+    "signup_flow": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "ds_badge"
+        ],
+        "path": [
+          "_SignupFlowState",
+          "DsBadge"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
+      "figma": null
+    }
+  }
+}
