@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T04:08:38Z",
+  "generatedAt": "2026-12-15T04:11:34Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,26 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "18",
+      "title": "chore: atualizar o Morphix fixado para e6d74e8",
+      "branch": "chore/morphix-e6d74e8",
+      "branchSlug": "chore-morphix-e6d74e8",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "18c790e1a4c4",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/18",
+      "updatedAt": "2026-12-15T04:11:32Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "pagesImpacted": 0,
+      "visuallyChanged": 0,
+      "globalChange": false
+    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",
