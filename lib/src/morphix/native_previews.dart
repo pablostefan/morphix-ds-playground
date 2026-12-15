@@ -25,4 +25,4 @@ Widget bannerPreview() => const DsBanner(
 
 @Preview(name: 'Cartao', group: 'Native previews', size: Size(320, 140))
 Widget cardPreview() =>
-    const DsCard(title: 'Plano Pro', child: Text('R\$ 29 por mes'));
+    const DsCard(title: 'Plano Plus', child: Text('R\$ 29 por mes'));

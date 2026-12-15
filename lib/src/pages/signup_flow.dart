@@ -9,7 +9,7 @@ import '../widgets/feedback/ds_banner.dart';
 import '../widgets/inputs/ds_text_field.dart';
 
 /// A small registration flow with editable details, review, and completion.
-@Morphix(category: 'Flows')
+@MorphixPage(category: 'Flows', tags: ['morphix:flow'])
 class SignupFlow extends StatefulWidget {
   const SignupFlow({super.key});
 
@@ -71,7 +71,7 @@ class _SignupFlowState extends State<SignupFlow> {
       Text('Your details', style: Theme.of(context).textTheme.headlineSmall),
       const SizedBox(height: 24),
       const DsBanner(
-        message: 'Create an account to keep your orders in one place.',
+        message: 'Join us to track your orders and manage your account.',
         kind: DsBannerKind.info,
       ),
       const SizedBox(height: 20),

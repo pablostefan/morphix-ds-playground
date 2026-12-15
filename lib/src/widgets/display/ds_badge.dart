@@ -50,7 +50,7 @@ class DsBadge extends StatelessWidget {
     return DecoratedBox(
       decoration: BoxDecoration(
         color: _background(scheme),
-        borderRadius: BorderRadius.circular(DsRadius.pill),
+        borderRadius: BorderRadius.circular(DsRadius.md),
       ),
       child: Padding(
         padding: EdgeInsets.symmetric(
@@ -60,9 +60,12 @@ class DsBadge extends StatelessWidget {
         child: Text(
           label,
           style: Theme.of(context).textTheme.labelMedium?.copyWith(
-            color: tone == DsBadgeTone.neutral
-                ? scheme.onSurfaceVariant
-                : const Color(0xFF1B1B1F),
+            color: switch (tone) {
+              DsBadgeTone.neutral => scheme.onSurfaceVariant,
+              DsBadgeTone.error => scheme.onErrorContainer,
+              DsBadgeTone.success ||
+              DsBadgeTone.warning => const Color(0xFF1B1B1F),
+            },
           ),
         ),
       ),

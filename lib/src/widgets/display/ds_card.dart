@@ -23,6 +23,8 @@ class DsCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     return Card(
+      elevation: 2,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       child: Padding(
         padding: padding,
         child: Column(
@@ -31,9 +33,8 @@ class DsCard extends StatelessWidget {
           children: [
             Text(
               title,
-              style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                color: accent ?? scheme.primary,
-              ),
+              style: Theme.of(context).textTheme.titleMedium
+                  ?.copyWith(color: accent ?? scheme.primary),
             ),
             const SizedBox(height: DsSpacing.sm),
             child,

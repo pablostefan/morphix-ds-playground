@@ -8,7 +8,7 @@ import '../widgets/display/ds_card.dart';
 import '../widgets/feedback/ds_banner.dart';
 
 /// A realistic orders page composed from the playground design system.
-@Morphix(category: 'Pages')
+@MorphixPage(category: 'Pages')
 class OrderHistoryPage extends StatelessWidget {
   const OrderHistoryPage({super.key});
 
@@ -28,12 +28,12 @@ class OrderHistoryPage extends StatelessWidget {
         padding: const EdgeInsets.all(20),
         children: [
           Text(
-            'Good afternoon, Ana',
+            'Your recent orders, Ana',
             style: Theme.of(context).textTheme.headlineSmall,
           ),
           const SizedBox(height: 8),
           const DsBanner(
-            message: 'Your order history is up to date.',
+            message: 'Track your latest purchases in one place.',
             kind: DsBannerKind.info,
           ),
           const SizedBox(height: 24),
@@ -46,7 +46,7 @@ class OrderHistoryPage extends StatelessWidget {
                   children: [
                     DsBadge(label: 'On its way', tone: DsBadgeTone.warning),
                     SizedBox(width: 8),
-                    Text('Estimated delivery: 18 December'),
+                    Flexible(child: Text('Estimated delivery: 18 December')),
                   ],
                 ),
                 const SizedBox(height: 12),

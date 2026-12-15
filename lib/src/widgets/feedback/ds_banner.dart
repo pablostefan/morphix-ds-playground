@@ -41,7 +41,7 @@ class DsBanner extends StatelessWidget {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(icon),
+            Icon(icon, color: scheme.primary, size: 28),
             const SizedBox(width: DsSpacing.sm),
             Flexible(child: Text(message)),
             if (actionLabel != null) ...[

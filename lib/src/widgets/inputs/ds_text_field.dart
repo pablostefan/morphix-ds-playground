@@ -30,6 +30,7 @@ class DsTextField extends StatelessWidget {
         obscureText: obscure,
         onChanged: onChanged,
         decoration: InputDecoration(
+          border: const OutlineInputBorder(),
           labelText: label,
           hintText: hint,
           errorText: errorText,
