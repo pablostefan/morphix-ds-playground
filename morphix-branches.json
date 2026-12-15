@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:35:56Z",
+  "generatedAt": "2026-12-15T04:39:57Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -15,13 +15,6 @@
       "shortSha": "6deba59112bf",
       "builtAt": "2026-12-15T04:10:31Z",
       "componentCount": 14
-    },
-    {
-      "slug": "fix-page-annotations",
-      "branch": "fix/page-annotations",
-      "shortSha": "5907c4ab49ed",
-      "builtAt": "2026-12-15T04:32:57Z",
-      "componentCount": 12
     }
   ]
 }
