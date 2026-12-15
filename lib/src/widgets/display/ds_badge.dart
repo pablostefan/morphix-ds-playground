@@ -54,7 +54,7 @@ class DsBadge extends StatelessWidget {
       ),
       child: Padding(
         padding: EdgeInsets.symmetric(
-          horizontal: dense ? DsSpacing.md : DsSpacing.lg,
+          horizontal: dense ? DsSpacing.sm : DsSpacing.lg,
           vertical: dense ? DsSpacing.xs / 2 : DsSpacing.xs,
         ),
         child: Text(
