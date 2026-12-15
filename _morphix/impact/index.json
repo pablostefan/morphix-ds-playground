@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:57:55Z",
+  "generatedAt": "2026-12-15T02:01:49Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,30 +13,6 @@
     "consumers": 0
   },
   "prs": [
-    {
-      "number": "13",
-      "title": "[Descartável] Validar retenção de evidências da revisão",
-      "branch": "claude/review-disposable-evidence",
-      "branchSlug": "claude-review-disposable-evidence",
-      "baseBranch": "main",
-      "author": "pablostefan",
-      "state": "open",
-      "sha": "135a961d0c70",
-      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/13",
-      "updatedAt": "2026-12-15T01:57:53Z",
-      "closedAt": null,
-      "previewAvailable": true,
-      "risk": "medium",
-      "changedCount": 1,
-      "impactedCount": 2,
-      "pagesImpacted": 0,
-      "visuallyChanged": 1,
-      "globalChange": false,
-      "componentNames": [
-        "ds_badge",
-        "Ds Badge"
-      ]
-    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",
@@ -106,6 +82,30 @@
       "pagesImpacted": 0,
       "visuallyChanged": 0,
       "globalChange": false
+    },
+    {
+      "number": "13",
+      "title": "[Descartável] Validar retenção de evidências da revisão",
+      "branch": "claude/review-disposable-evidence",
+      "branchSlug": "claude-review-disposable-evidence",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "closed",
+      "sha": "135a961d0c70",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/13",
+      "updatedAt": "2026-12-15T02:01:49Z",
+      "closedAt": "2026-12-15T02:01:49Z",
+      "previewAvailable": false,
+      "risk": "medium",
+      "changedCount": 1,
+      "impactedCount": 2,
+      "pagesImpacted": 0,
+      "visuallyChanged": 1,
+      "globalChange": false,
+      "componentNames": [
+        "ds_badge",
+        "Ds Badge"
+      ]
     },
     {
       "number": "11",

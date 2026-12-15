@@ -6,13 +6,13 @@
   "branchSlug": "claude-review-disposable-evidence",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "closed",
   "sha": "135a961d0c70",
   "baseSha": "a0aeab50b575",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/13",
-  "updatedAt": "2026-12-15T01:57:53Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-15T02:01:49Z",
+  "closedAt": "2026-12-15T02:01:49Z",
+  "previewAvailable": false,
   "risk": {
     "level": "medium",
     "reasons": [

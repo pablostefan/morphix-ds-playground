@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:57:55Z",
+  "generatedAt": "2026-12-15T02:01:49Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -14,13 +14,6 @@
       "branch": "claude/project-thread-fhzg6n",
       "shortSha": "bc22c4e24c7a",
       "builtAt": "2026-12-15T01:36:08Z",
-      "componentCount": 12
-    },
-    {
-      "slug": "claude-review-disposable-evidence",
-      "branch": "claude/review-disposable-evidence",
-      "shortSha": "135a961d0c70",
-      "builtAt": "2026-12-15T01:55:08Z",
       "componentCount": 12
     },
     {
