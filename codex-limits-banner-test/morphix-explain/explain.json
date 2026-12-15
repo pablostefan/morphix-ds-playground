@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "3ea183cc96bf542cbcd9491af76fdcfb16c057a4",
+  "sha": "ba904a85e6081bc6cb3ebe2b5c3196da0f35e6e4",
   "baseSha": "15e21a12a5236173d4e7ecfbd67ca20cb78a7e06",
   "mode": "deterministic",
   "evidence": "graph",
@@ -39,7 +39,7 @@
     "ds_banner": {
       "verdict": "unknown",
       "confidence": "high",
-      "headline": "No visual change; code: added if (message.length > 80) Text(message) else in ds_banner.dart:46",
+      "headline": "No visual change; code: softWrap added: true in ds_banner.dart:46",
       "reasons": [
         {
           "code": "code_no_pixels",
@@ -52,7 +52,7 @@
           "file": "lib/src/widgets/feedback/ds_banner.dart",
           "line": 46,
           "before": "",
-          "after": "if (message.length > 80) Text(message) else"
+          "after": "true"
         }
       ],
       "affects": [],
@@ -79,9 +79,10 @@
           {
             "file": "lib/src/widgets/feedback/ds_banner.dart",
             "line": 46,
-            "kind": "code",
+            "kind": "prop_added",
+            "name": "softWrap",
             "before": "",
-            "after": "if (message.length > 80) Text(message) else"
+            "after": "true"
           }
         ]
       }

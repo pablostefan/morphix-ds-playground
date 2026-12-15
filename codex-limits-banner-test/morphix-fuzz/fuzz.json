@@ -18,114 +18,34 @@
   "truncated": false,
   "storiesRun": 5,
   "casesRun": 51,
-  "elapsedMs": 1454,
+  "elapsedMs": 1174,
   "components": {
     "ds_banner": {
       "stories": {
         "info": {
           "cases": 10,
           "invalid": 0,
-          "findings": [
-            {
-              "kind": "overflow",
-              "status": "new",
-              "message": "A RenderFlex overflowed by 4236 pixels on the right.",
-              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/feedback/ds_banner.dart:41",
-              "cases": 3,
-              "example": {
-                "label": "stress",
-                "width": 320.0,
-                "textScale": 2.0,
-                "knobs": {
-                  "message": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
-                }
-              }
-            }
-          ]
+          "findings": []
         },
         "success": {
           "cases": 11,
           "invalid": 0,
-          "findings": [
-            {
-              "kind": "overflow",
-              "status": "new",
-              "message": "A RenderFlex overflowed by 4236 pixels on the right.",
-              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/feedback/ds_banner.dart:41",
-              "cases": 3,
-              "example": {
-                "label": "stress",
-                "width": 320.0,
-                "textScale": 2.0,
-                "knobs": {
-                  "message": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
-                }
-              }
-            }
-          ]
+          "findings": []
         },
         "error": {
           "cases": 10,
           "invalid": 0,
-          "findings": [
-            {
-              "kind": "overflow",
-              "status": "new",
-              "message": "A RenderFlex overflowed by 4236 pixels on the right.",
-              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/feedback/ds_banner.dart:41",
-              "cases": 3,
-              "example": {
-                "label": "stress",
-                "width": 320.0,
-                "textScale": 2.0,
-                "knobs": {
-                  "message": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
-                }
-              }
-            }
-          ]
+          "findings": []
         },
         "disabled": {
           "cases": 10,
           "invalid": 0,
-          "findings": [
-            {
-              "kind": "overflow",
-              "status": "new",
-              "message": "A RenderFlex overflowed by 4236 pixels on the right.",
-              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/feedback/ds_banner.dart:41",
-              "cases": 3,
-              "example": {
-                "label": "stress",
-                "width": 320.0,
-                "textScale": 2.0,
-                "knobs": {
-                  "message": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
-                }
-              }
-            }
-          ]
+          "findings": []
         },
         "playground": {
           "cases": 10,
           "invalid": 0,
-          "findings": [
-            {
-              "kind": "overflow",
-              "status": "new",
-              "message": "A RenderFlex overflowed by 4236 pixels on the right.",
-              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/feedback/ds_banner.dart:41",
-              "cases": 3,
-              "example": {
-                "label": "stress",
-                "width": 320.0,
-                "textScale": 2.0,
-                "knobs": {
-                  "message": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
-                }
-              }
-            }
-          ]
+          "findings": []
         }
       }
     }

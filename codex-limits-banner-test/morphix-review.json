@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "3ea183cc96bf542cbcd9491af76fdcfb16c057a4",
+  "sha": "ba904a85e6081bc6cb3ebe2b5c3196da0f35e6e4",
   "baseSha": "15e21a12a5236173d4e7ecfbd67ca20cb78a7e06",
   "axes": {
     "visual": {
@@ -31,17 +31,17 @@
     },
     "fuzz": {
       "enabled": true,
-      "components": 1,
-      "findings": 5,
-      "overflow": 5,
+      "components": 0,
+      "findings": 0,
+      "overflow": 0,
       "layout": 0,
       "exception": 0,
       "comparison": "available",
-      "newFindings": 5,
+      "newFindings": 0,
       "storiesRun": 5,
       "casesRun": 51,
       "truncated": false,
-      "blocking": 5
+      "blocking": 0
     },
     "a11y": {
       "enabled": true,
@@ -77,19 +77,12 @@
       "explain": {
         "verdict": "unknown",
         "confidence": "high",
-        "headline": "No visual change; code: added if (message.length > 80) Text(message) else in ds_banner.dart:46",
+        "headline": "No visual change; code: softWrap added: true in ds_banner.dart:46",
         "reasons": [
           "code_no_pixels"
         ]
       },
-      "figma": null,
-      "fuzz": {
-        "findings": 5,
-        "kinds": [
-          "overflow"
-        ],
-        "headline": "A RenderFlex overflowed by 4236 pixels on the right. (ds_banner.dart:41) · info · stress · 320 px · 2x"
-      }
+      "figma": null
     },
     "banner": {
       "visual": {

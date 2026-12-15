@@ -7,16 +7,16 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "3ea183cc96bf",
+  "sha": "ba904a85e608",
   "baseSha": "15e21a12a523",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/23",
-  "updatedAt": "2026-12-15T21:12:10Z",
+  "updatedAt": "2026-12-15T21:59:56Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
-    "level": "high",
+    "level": "medium",
     "reasons": [
-      "blocking_fuzz"
+      "changed_components"
     ]
   },
   "summary": {
@@ -24,10 +24,10 @@
     "internalImpacted": 3,
     "pagesImpacted": 2,
     "tokensChanged": 0,
-    "nonComponentFiles": 1,
+    "nonComponentFiles": 3,
     "visuallyChanged": 0,
     "a11yFindings": 0,
-    "fuzzFindings": 5,
+    "fuzzFindings": 0,
     "globalChange": false
   },
   "changedComponents": [
@@ -40,7 +40,7 @@
       "impactedCount": 3,
       "visualStatus": "same",
       "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change; code: added if (message.length > 80) Text(message) else in ds_banner.dart:46",
+      "explainHeadline": "No visual change; code: softWrap added: true in ds_banner.dart:46",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
     }
   ],
@@ -93,7 +93,9 @@
   ],
   "globals": [],
   "nonComponentFiles": [
-    "morphix.yaml"
+    "azure-pipelines-morphix.yml",
+    "morphix.yaml",
+    "pubspec.yaml"
   ],
   "externalImpact": null
 }
