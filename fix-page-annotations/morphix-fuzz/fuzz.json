@@ -4,7 +4,7 @@
   "truncated": false,
   "storiesRun": 2,
   "casesRun": 8,
-  "elapsedMs": 756,
+  "elapsedMs": 995,
   "components": {
     "order_history_page": {
       "stories": {
@@ -14,20 +14,8 @@
           "findings": [
             {
               "kind": "overflow",
-              "message": "A RenderFlex overflowed by 95 pixels on the right.",
+              "message": "A RenderFlex overflowed by 53 pixels on the right.",
               "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/pages/order_history_page.dart:45",
-              "cases": 4,
-              "example": {
-                "label": "default",
-                "width": 600.0,
-                "textScale": 1.0,
-                "knobs": {}
-              }
-            },
-            {
-              "kind": "overflow",
-              "message": "A RenderFlex overflowed by 127 pixels on the right.",
-              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
               "cases": 1,
               "example": {
                 "label": "narrow + large text",
@@ -38,8 +26,8 @@
             },
             {
               "kind": "overflow",
-              "message": "A RenderFlex overflowed by 33 pixels on the right.",
-              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/pages/order_history_page.dart:66",
+              "message": "A RenderFlex overflowed by 127 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
               "cases": 1,
               "example": {
                 "label": "narrow + large text",

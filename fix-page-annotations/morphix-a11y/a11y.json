@@ -1634,14 +1634,14 @@
             24.0,
             248.0,
             342.0,
-            212.0
+            268.0
           ]
         },
         {
           "label": "Atenção: On its way",
           "rect": [
             44.0,
-            300.0,
+            328.0,
             157.0,
             24.0
           ]
@@ -1656,7 +1656,7 @@
           ],
           "rect": [
             44.0,
-            392.0,
+            448.0,
             229.10000610351562,
             48.0
           ]
@@ -1665,7 +1665,7 @@
           "label": "Order #MX-1031\nDesk lamp · Delivered 3 December",
           "rect": [
             24.0,
-            472.0,
+            528.0,
             342.0,
             152.0
           ]
@@ -1674,7 +1674,7 @@
           "label": "Sucesso: Delivered",
           "rect": [
             44.0,
-            552.0,
+            608.0,
             144.5,
             24.0
           ]
@@ -1691,10 +1691,7 @@
         "2. AS",
         "3. Good afternoon, Ana",
         "4. Your order history is up to date.",
-        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
-        "6. Atenção: On its way",
-        "7. Track order, botão",
-        "8. Order #MX-1031\nDesk lamp · Delivered 3 December"
+        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00"
       ],
       "nodes": [
         {
@@ -1743,39 +1740,6 @@
             536.0,
             342.0,
             308.0
-          ]
-        },
-        {
-          "label": "Atenção: On its way",
-          "rect": [
-            44.0,
-            660.0,
-            277.0,
-            40.0
-          ]
-        },
-        {
-          "label": "Track order",
-          "flags": [
-            "button"
-          ],
-          "actions": [
-            "tap"
-          ],
-          "rect": [
-            44.0,
-            888.0,
-            302.0,
-            48.0
-          ]
-        },
-        {
-          "label": "Order #MX-1031\nDesk lamp · Delivered 3 December",
-          "rect": [
-            24.0,
-            968.0,
-            342.0,
-            126.0
           ]
         }
       ],

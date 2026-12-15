@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "1d4ccd6e4d16ccdf972140160ef348a80dff3948",
+  "sha": "5907c4ab49edfa9f5aad7fc789fd5ed0601b535b",
   "baseSha": "85d44e2f6560caba517ed7dfa1fa56fb580b1000",
   "axes": {
     "visual": {
@@ -8,7 +8,7 @@
       "changedComponents": 2,
       "changedStories": 2,
       "totalStories": 36,
-      "maxPercent": 18.02
+      "maxPercent": 18.37
     },
     "impact": {
       "enabled": true,
@@ -32,8 +32,8 @@
     "fuzz": {
       "enabled": true,
       "components": 2,
-      "findings": 4,
-      "overflow": 4,
+      "findings": 3,
+      "overflow": 3,
       "layout": 0,
       "exception": 0,
       "storiesRun": 2,
@@ -45,8 +45,8 @@
       "enabled": true,
       "findings": 2,
       "newFindings": 0,
-      "readingChanges": 0,
-      "components": 0,
+      "readingChanges": 1,
+      "components": 1,
       "baseAvailable": true,
       "blocking": 0
     }
@@ -56,7 +56,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 18.02
+        "maxContentDiffPercent": 18.37
       },
       "impact": {
         "role": "changed",
@@ -71,18 +71,24 @@
       "explain": {
         "verdict": "unknown",
         "confidence": "high",
-        "headline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11",
+        "headline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11 (+1 more)",
         "reasons": [
           "structural_change"
         ]
       },
       "figma": null,
       "fuzz": {
-        "findings": 3,
+        "findings": 2,
         "kinds": [
           "overflow"
         ],
-        "headline": "A RenderFlex overflowed by 95 pixels on the right. (order_history_page.dart:45) · default · default · 600 px"
+        "headline": "A RenderFlex overflowed by 53 pixels on the right. (order_history_page.dart:45) · default · narrow + large text · 320 px · 2x"
+      },
+      "a11y": {
+        "findings": 0,
+        "newFindings": 0,
+        "readingChanges": 1,
+        "headline": "Reading changed: Atenção: On its way"
       }
     },
     "signup_flow": {
@@ -175,7 +181,7 @@
     "ds_button": {
       "visual": {
         "status": "unchanged",
-        "maxContentDiffPercent": 0.97
+        "maxContentDiffPercent": 0.1
       },
       "impact": null,
       "explain": null,

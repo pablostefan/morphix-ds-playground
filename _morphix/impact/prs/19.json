@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "1d4ccd6e4d16",
+  "sha": "5907c4ab49ed",
   "baseSha": "85d44e2f6560",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/19",
-  "updatedAt": "2026-12-15T04:17:32Z",
+  "updatedAt": "2026-12-15T04:35:54Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -28,7 +28,7 @@
     "nonComponentFiles": 0,
     "visuallyChanged": 2,
     "a11yFindings": 0,
-    "fuzzFindings": 4,
+    "fuzzFindings": 3,
     "globalChange": false
   },
   "changedComponents": [
@@ -40,8 +40,8 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 18.02,
-      "explainHeadline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11",
+      "maxVisualDiffPercent": 18.37,
+      "explainHeadline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11 (+1 more)",
       "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
     },
     {

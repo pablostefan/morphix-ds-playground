@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "1d4ccd6e4d16ccdf972140160ef348a80dff3948",
+  "sha": "5907c4ab49edfa9f5aad7fc789fd5ed0601b535b",
   "baseSha": "85d44e2f6560caba517ed7dfa1fa56fb580b1000",
   "mode": "deterministic",
   "evidence": "graph",
@@ -8,7 +8,7 @@
     "order_history_page": {
       "verdict": "unknown",
       "confidence": "high",
-      "headline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11",
+      "headline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11 (+1 more)",
       "reasons": [
         {
           "code": "structural_change",
@@ -22,6 +22,12 @@
           "line": 11,
           "before": "Morphix(category: 'Pages')",
           "after": "MorphixPage(category: 'Pages')"
+        },
+        {
+          "file": "lib/src/pages/order_history_page.dart",
+          "line": 49,
+          "before": "",
+          "after": "Flexible(child:"
         }
       ],
       "affects": [
@@ -35,13 +41,13 @@
         "change": "modified",
         "visual": {
           "status": "changed",
-          "maxContentDiffPercent": 18.02
+          "maxContentDiffPercent": 18.37
         },
         "stories": [
           {
             "id": "default",
             "name": "Default",
-            "percent": 18.02,
+            "percent": 18.37,
             "themes": [
               "light",
               "dark"
@@ -64,6 +70,13 @@
             "kind": "code",
             "before": "Morphix(category: 'Pages')",
             "after": "MorphixPage(category: 'Pages')"
+          },
+          {
+            "file": "lib/src/pages/order_history_page.dart",
+            "line": 49,
+            "kind": "code",
+            "before": "",
+            "after": "Flexible(child:"
           }
         ]
       }

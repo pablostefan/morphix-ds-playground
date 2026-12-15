@@ -502,8 +502,8 @@
   "build": {
     "branch": "fix/page-annotations",
     "branchSlug": "fix-page-annotations",
-    "sha": "1d4ccd6e4d16ccdf972140160ef348a80dff3948",
-    "shortSha": "1d4ccd6e4d16",
-    "builtAt": "2026-12-15T04:15:09Z"
+    "sha": "5907c4ab49edfa9f5aad7fc789fd5ed0601b535b",
+    "shortSha": "5907c4ab49ed",
+    "builtAt": "2026-12-15T04:32:57Z"
   }
 }
