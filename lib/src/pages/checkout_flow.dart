@@ -6,16 +6,40 @@ import '../widgets/actions/ds_button.dart';
 /// Simulated checkout. No payment or order is sent.
 @MorphixPage(category: 'Flows', tags: ['morphix:flow'], auto: false)
 class CheckoutFlow extends StatefulWidget {
-  const CheckoutFlow({super.key}) : _initialStep = _Step.cart;
+  const CheckoutFlow({super.key, this.expressDelivery = true, this.onEvent})
+    : _initialStep = _Step.cart;
 
-  const CheckoutFlow.cart({super.key}) : _initialStep = _Step.cart;
+  const CheckoutFlow.cart({
+    super.key,
+    this.expressDelivery = true,
+    this.onEvent,
+  }) : _initialStep = _Step.cart;
 
-  const CheckoutFlow.delivery({super.key}) : _initialStep = _Step.delivery;
+  const CheckoutFlow.delivery({
+    super.key,
+    this.expressDelivery = true,
+    this.onEvent,
+  }) : _initialStep = _Step.delivery;
 
-  const CheckoutFlow.review({super.key}) : _initialStep = _Step.review;
+  const CheckoutFlow.review({
+    super.key,
+    this.expressDelivery = true,
+    this.onEvent,
+  }) : _initialStep = _Step.review;
 
-  const CheckoutFlow.confirmation({super.key}) : _initialStep = _Step.receipt;
+  const CheckoutFlow.confirmation({
+    super.key,
+    this.expressDelivery = true,
+    this.onEvent,
+  }) : _initialStep = _Step.receipt;
 
+  final bool expressDelivery;
+  final void Function(
+    String step,
+    String event, {
+    Map<String, Object?> properties,
+  })?
+  onEvent;
   final _Step _initialStep;
 
   @override
@@ -33,6 +57,58 @@ class _CheckoutFlowState extends State<CheckoutFlow> {
   void initState() {
     super.initState();
     step = widget._initialStep;
+    _recordView();
+  }
+
+  int get fee => express ? 15 : 0;
+  int get total => 89 * quantity + fee;
+
+  @override
+  void didUpdateWidget(CheckoutFlow oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (step != _Step.receipt && !widget.expressDelivery) express = false;
+  }
+
+  void _recordView() {
+    widget.onEvent?.call(
+      step.name,
+      'view',
+      properties: switch (step) {
+        _Step.cart => {'quantity': quantity},
+        _Step.delivery => {'expressAvailable': widget.expressDelivery},
+        _Step.review || _Step.receipt => {'total': total},
+      },
+    );
+  }
+
+  void _navigate(_Step next) {
+    setState(() {
+      if (step == _Step.receipt) {
+        quantity = 1;
+        express = false;
+      }
+      step = next;
+    });
+    _recordView();
+  }
+
+  void _advance() {
+    if (step == _Step.delivery) {
+      widget.onEvent?.call(
+        'delivery',
+        'select',
+        properties: {'express': express, 'fee': fee},
+      );
+    } else if (step == _Step.review) {
+      widget.onEvent?.call(
+        'review',
+        'submit',
+        properties: {'quantity': quantity, 'express': express, 'total': total},
+      );
+    }
+    _navigate(
+      step == _Step.receipt ? _Step.cart : _Step.values[step.index + 1],
+    );
   }
 
   @override
@@ -40,7 +116,6 @@ class _CheckoutFlowState extends State<CheckoutFlow> {
     final delivery = express
         ? 'Expressa · 1 dia útil · R\$ 15'
         : 'Padrão · 5 dias úteis · grátis';
-    final total = 89 * quantity + (express ? 15 : 0);
     final (title, action) = switch (step) {
       _Step.cart => ('Carrinho', 'Escolher entrega'),
       _Step.delivery => ('Entrega', 'Revisar pedido'),
@@ -85,6 +160,8 @@ class _CheckoutFlowState extends State<CheckoutFlow> {
                       ),
                     ],
                   )
+                else if (step == _Step.delivery && !widget.expressDelivery)
+                  Text(delivery)
                 else if (step == _Step.delivery)
                   SwitchListTile(
                     contentPadding: EdgeInsets.zero,
@@ -107,22 +184,10 @@ class _CheckoutFlowState extends State<CheckoutFlow> {
                   style: Theme.of(context).textTheme.titleMedium,
                 ),
                 const SizedBox(height: 16),
-                DsButton(
-                  label: action,
-                  onPressed: () => setState(() {
-                    if (step == _Step.receipt) {
-                      quantity = 1;
-                      express = false;
-                      step = _Step.cart;
-                    } else {
-                      step = _Step.values[step.index + 1];
-                    }
-                  }),
-                ),
+                DsButton(label: action, onPressed: _advance),
                 if (step == _Step.delivery || step == _Step.review)
                   TextButton(
-                    onPressed: () =>
-                        setState(() => step = _Step.values[step.index - 1]),
+                    onPressed: () => _navigate(_Step.values[step.index - 1]),
                     child: const Text('Voltar'),
                   ),
               ],

@@ -30,6 +30,34 @@ O pacote Flutter em [apps/checkout](apps/checkout) simula uma equipe que importa
 
 Com uma versão do Morphix que suporte `graph.consumers`, abra **Impacto → Grafo** e procure `CheckoutPage`. A tela usa `DsCard`, `DsButton` e `DsSpacing`. Em **Usos depreciados**, filtre por `apps/checkout`. Os usos de `DsButton.legacy` e `DsSpacing.medium` são intencionais. Para simular uma migração, troque-os por `DsButton` e `DsSpacing.md` e gere o grafo novamente.
 
+## Analytics do checkout
+
+Execute `flutter test test/checkout_analytics_test.dart` na raiz. Com
+`expressDelivery` desligada, o checkout oferece apenas entrega padrão (R$ 89).
+Com a opção disponível, o teste seleciona a expressa (R$ 104). Alterar a
+configuração após a confirmação preserva o total do recibo.
+
+O teste confere as quatro visualizações (`cart`, `delivery`, `review` e
+`receipt`), a escolha de entrega (`delivery/select`) e a confirmação
+(`review/submit`). O coletor funciona em memória, sem enviar dados.
+Os seis eventos valem para uma compra sem voltar ou reiniciar. Revisitar
+uma tela gera outra visualização legítima.
+
+O job `checks` salva o relatório no artefato `morphix-analytics`, inclusive
+quando uma asserção falha. Para reproduzir localmente, rode a suíte completa:
+
+```bash
+MORPHIX_ANALYTICS_REPORT=build/morphix/analytics.json flutter test
+```
+
+O JSON mostra eventos esperados e observados por cenário e os problemas
+encontrados. Os valores das propriedades ficam fora do relatório.
+
+O job `morphix` restaura o artefato da mesma execução para publicar o
+relatório junto com a prévia. Abra **Impacto → Analytics** na branch em
+revisão para conferir os dois cenários e localizar falhas por etapa.
+Se faltar o relatório, a comparação visual continua disponível.
+
 ## Integração
 
 O workflow executa a CLI do SDK e seleciona o Studio com `--studio-ref main`. Para atualizar o SDK e as anotações, ajuste as duas referências Git no `pubspec.yaml` para o mesmo commit publicado e resolva as dependências da raiz e do checkout.
