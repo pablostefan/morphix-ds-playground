@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:11:45Z",
+  "generatedAt": "2026-12-15T01:38:10Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,26 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "12",
+      "title": "ci: limpeza automática das evidências de revisão do Morphix",
+      "branch": "claude/project-thread-fhzg6n",
+      "branchSlug": "claude-project-thread-fhzg6n",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "bc22c4e24c7a",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/12",
+      "updatedAt": "2026-12-15T01:38:09Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "pagesImpacted": 0,
+      "visuallyChanged": 0,
+      "globalChange": false
+    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "number": "12",
+  "title": "ci: limpeza automática das evidências de revisão do Morphix",
+  "branch": "claude/project-thread-fhzg6n",
+  "branchSlug": "claude-project-thread-fhzg6n",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "bc22c4e24c7a",
+  "baseSha": "a0aeab50b575",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/12",
+  "updatedAt": "2026-12-15T01:38:09Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 1,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    ".github/workflows/morphix-review-cleanup.yml"
+  ],
+  "externalImpact": null
+}
