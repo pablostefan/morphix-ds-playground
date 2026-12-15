@@ -6,13 +6,13 @@
   "branchSlug": "codex-phase6-checkout",
   "baseBranch": "codex/test-latest-morphix",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "a9cba2479cff",
   "baseSha": "27f453a62eac",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/10",
-  "updatedAt": "2026-12-14T23:45:22Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-15T00:36:15Z",
+  "closedAt": "2026-12-15T00:36:15Z",
+  "previewAvailable": false,
   "risk": {
     "level": "medium",
     "reasons": [
