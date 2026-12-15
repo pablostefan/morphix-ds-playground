@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "number": "11",
+  "title": "chore: ativar Impact Center e fuzz no ambiente de teste",
+  "branch": "claude/enable-all-axes",
+  "branchSlug": "claude-enable-all-axes",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "e050873297d4",
+  "baseSha": "1f91a79fc7c1",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/11",
+  "updatedAt": "2026-12-15T01:07:52Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 2,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    "morphix.yaml",
+    "pubspec.yaml"
+  ],
+  "externalImpact": null
+}
