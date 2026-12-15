@@ -6,13 +6,13 @@
   "branchSlug": "test-phase5-final-validation",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "closed",
   "sha": "fb1bf949f3fe",
   "baseSha": "eb76310ea5d1",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/14",
-  "updatedAt": "2026-12-15T03:35:58Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-15T03:38:00Z",
+  "closedAt": "2026-12-15T03:38:00Z",
+  "previewAvailable": false,
   "risk": {
     "level": "medium",
     "reasons": [
