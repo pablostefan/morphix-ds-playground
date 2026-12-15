@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T04:15:02Z",
+  "generatedAt": "2026-12-15T04:17:34Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,32 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "19",
+      "title": "fix: anotar páginas e fluxos com @MorphixPage",
+      "branch": "fix/page-annotations",
+      "branchSlug": "fix-page-annotations",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "1d4ccd6e4d16",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/19",
+      "updatedAt": "2026-12-15T04:17:32Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "medium",
+      "changedCount": 2,
+      "impactedCount": 0,
+      "pagesImpacted": 2,
+      "visuallyChanged": 2,
+      "globalChange": false,
+      "componentNames": [
+        "order_history_page",
+        "Order History Page",
+        "signup_flow",
+        "Signup Flow"
+      ]
+    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",

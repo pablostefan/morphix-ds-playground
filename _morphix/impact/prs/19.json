@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "number": "19",
+  "title": "fix: anotar páginas e fluxos com @MorphixPage",
+  "branch": "fix/page-annotations",
+  "branchSlug": "fix-page-annotations",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "1d4ccd6e4d16",
+  "baseSha": "85d44e2f6560",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/19",
+  "updatedAt": "2026-12-15T04:17:32Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 2,
+    "internalImpacted": 0,
+    "pagesImpacted": 2,
+    "tokensChanged": 0,
+    "nonComponentFiles": 0,
+    "visuallyChanged": 2,
+    "a11yFindings": 0,
+    "fuzzFindings": 4,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 18.02,
+      "explainHeadline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "category": "Flows",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 15.67,
+      "explainHeadline": "Morphix(category: 'Flows') → MorphixPage(category: 'Flows', tags: ['morphix:flow']) in signup_flow.dart:12",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
+    }
+  ],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [],
+  "externalImpact": null
+}
