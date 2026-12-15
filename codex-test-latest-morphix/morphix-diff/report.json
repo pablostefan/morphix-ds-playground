@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T19:00:10.244Z",
+  "generatedAt": "2026-12-15T19:24:51.279Z",
   "baseBranch": "main",
   "baseSlug": "main",
   "baseSha": "249f5e293a30eee13c5b8e67b706f07e7daca331",
   "headBranch": "codex/test-latest-morphix",
   "headSlug": "codex-test-latest-morphix",
-  "headSha": "6ac18b3c4cc2dc5929733b4fb9a55c435e31507a",
+  "headSha": "5bc14797c92d0c371f427bebfcd558a16584deb2",
   "scope": "auto",
   "viewport": {
     "width": 600,
@@ -23,7 +23,7 @@
     "totalComponents": 14,
     "changedComponents": 12,
     "totalStories": 44,
-    "changedStories": 33,
+    "changedStories": 34,
     "maxDiffPercent": 100,
     "maxContentDiffPercent": 100
   },
@@ -1742,7 +1742,7 @@
       "status": "changed",
       "maxDiffPercent": 0.313,
       "maxContentDiffPercent": 16.71,
-      "changedStories": 3,
+      "changedStories": 4,
       "totalStories": 8,
       "stories": {
         "primary": {
@@ -1945,11 +1945,11 @@
           }
         },
         "loading": {
-          "status": "unchanged",
-          "diffPixels": 201,
+          "status": "changed",
+          "diffPixels": 1027,
           "totalPixels": 3648000,
-          "diffPercent": 0.006,
-          "contentDiffPercent": 0.25,
+          "diffPercent": 0.028,
+          "contentDiffPercent": 1.26,
           "contentAreaPixels": 81504,
           "bbox": {
             "x": 917,
@@ -1964,11 +1964,11 @@
           "diffImage": "morphix-diff/ds_button/loading/diff.png",
           "variants": {
             "light": {
-              "status": "unchanged",
-              "diffPixels": 201,
+              "status": "changed",
+              "diffPixels": 508,
               "totalPixels": 3648000,
-              "diffPercent": 0.006,
-              "contentDiffPercent": 0.25,
+              "diffPercent": 0.014,
+              "contentDiffPercent": 0.62,
               "contentAreaPixels": 81504,
               "bbox": {
                 "x": 917,
@@ -1978,11 +1978,11 @@
               },
               "regions": [
                 {
-                  "x": 1050,
-                  "y": 755,
-                  "width": 47,
-                  "height": 41,
-                  "pixels": 201
+                  "x": 1025,
+                  "y": 748,
+                  "width": 72,
+                  "height": 47,
+                  "pixels": 508
                 }
               ],
               "width": 2400,
@@ -1992,11 +1992,11 @@
               "diffImage": "morphix-diff/ds_button/loading/diff.png"
             },
             "dark": {
-              "status": "unchanged",
-              "diffPixels": 82,
+              "status": "changed",
+              "diffPixels": 1027,
               "totalPixels": 3648000,
-              "diffPercent": 0.002,
-              "contentDiffPercent": 0.1,
+              "diffPercent": 0.028,
+              "contentDiffPercent": 1.26,
               "contentAreaPixels": 81504,
               "bbox": {
                 "x": 917,
@@ -2006,11 +2006,11 @@
               },
               "regions": [
                 {
-                  "x": 1030,
-                  "y": 726,
-                  "width": 50,
-                  "height": 20,
-                  "pixels": 82
+                  "x": 1025,
+                  "y": 724,
+                  "width": 72,
+                  "height": 72,
+                  "pixels": 1027
                 }
               ],
               "width": 2400,
