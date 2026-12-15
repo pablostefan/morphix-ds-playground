@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "number": "17",
+  "title": "[Descartável] A/B das páginas em branco e limpeza pela main",
+  "branch": "test/blank-pages-ab",
+  "branchSlug": "test-blank-pages-ab",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "a5375bd98578",
+  "baseSha": "5cb94367aa70",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/17",
+  "updatedAt": "2026-12-15T04:12:05Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 1,
+    "internalImpacted": 0,
+    "pagesImpacted": 1,
+    "tokensChanged": 0,
+    "nonComponentFiles": 0,
+    "visuallyChanged": 1,
+    "a11yFindings": 0,
+    "fuzzFindings": 3,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 18.02,
+      "explainHeadline": "Morphix(category: 'Pages') → MorphixPage(category: 'Pages') in order_history_page.dart:11",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    }
+  ],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [],
+  "externalImpact": null
+}
