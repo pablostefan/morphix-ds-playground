@@ -1,0 +1,6 @@
+governance:
+  paths: [lib/src/pages, lib/src/widgets]
+  components: [DsButton, DsCard, DsBadge, DsAvatar, DsBanner, DsNotice]
+  equivalents:
+    ElevatedButton: DsButton
+    Card: DsCard

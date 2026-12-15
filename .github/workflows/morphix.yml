@@ -35,6 +35,20 @@ jobs:
       - run: flutter pub get
         working-directory: apps/checkout
       - run: flutter analyze --no-fatal-infos
+      - name: Compare governance across tagged releases
+        id: governance
+        continue-on-error: true
+        run: |
+          git fetch --no-tags --depth=1 origin refs/tags/v1.0.0-rc.2:refs/tags/v1.0.0-rc.2 refs/tags/v1.0.0-rc.3:refs/tags/v1.0.0-rc.3
+          bash tool/governance.sh
+      - name: Upload governance history
+        if: steps.governance.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: morphix-governance
+          path: build/morphix/governance-history.json
+          if-no-files-found: error
       - name: Test design system and checkout analytics
         id: tests
         run: flutter test
@@ -78,6 +92,14 @@ jobs:
       - run: flutter pub get
       - run: flutter pub get
         working-directory: apps/checkout
+      - name: Restore governance for the preview
+        id: governance
+        if: needs.checks.result == 'success' || needs.checks.result == 'failure'
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: morphix-governance
+          path: build/morphix
       - name: Restore analytics for the preview
         id: analytics
         if: needs.checks.result == 'success' || needs.checks.result == 'failure'
@@ -86,8 +108,9 @@ jobs:
         with:
           name: morphix-analytics
           path: build/morphix
-      - run: dart run morphix ci run --config morphix.yaml --studio-ref main
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref codex/governance-studio
         env:
+          MORPHIX_PUBLISH_GOVERNANCE: ${{ steps.governance.outcome == 'success' }}
           MORPHIX_PUBLISH_ANALYTICS: ${{ steps.analytics.outcome == 'success' }}
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}
