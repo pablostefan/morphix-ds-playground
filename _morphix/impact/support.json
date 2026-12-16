@@ -12,8 +12,7 @@
       "componentId": "ds_badge",
       "scenario": "Contraste baixo no tema escuro",
       "status": "confirmed",
-      "fixPr": "1",
-      "cutId": "v1-0-0-rc-3"
+      "fixPr": "1"
     },
     {
       "id": "DEMO-102",
