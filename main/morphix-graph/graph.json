@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "9a4b3f4931e69f35cac8034d0e90bfd648718609",
+  "sha": "7220b6563ba52042377b60ee395c2c080f83afb9",
   "analyzer": "14.8.0",
   "package": "morphix_ds_playground",
   "errors": 0,
@@ -33,7 +33,7 @@
       "kind": "file",
       "name": "lib/morphix_ds_playground.dart",
       "file": "lib/morphix_ds_playground.dart",
-      "hash": "5a13a560b98c6b3b"
+      "hash": "9753abc5ad6791ad"
     },
     {
       "id": "package:morphix_ds_playground/src/morphix/native_previews.dart",
@@ -173,6 +173,50 @@
       "file": "lib/src/morphix/themes.dart",
       "hash": "7f3a3420ec80853b",
       "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/delivery_points_page.dart",
+      "kind": "file",
+      "name": "lib/src/pages/delivery_points_page.dart",
+      "file": "lib/src/pages/delivery_points_page.dart",
+      "hash": "d02da397982d7acd"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsApi",
+      "kind": "symbol",
+      "name": "DeliveryPointsApi",
+      "file": "lib/src/pages/delivery_points_page.dart",
+      "hash": "7110277519e13576"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsPage",
+      "kind": "widget",
+      "name": "DeliveryPointsPage",
+      "file": "lib/src/pages/delivery_points_page.dart",
+      "component": "delivery_points_page",
+      "hash": "0f69451c83724745"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_DeliveryPointsPageState",
+      "kind": "symbol",
+      "name": "_DeliveryPointsPageState",
+      "file": "lib/src/pages/delivery_points_page.dart",
+      "component": "delivery_points_page",
+      "hash": "edecffdf00054658"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_PointsScope",
+      "kind": "widget",
+      "name": "_PointsScope",
+      "file": "lib/src/pages/delivery_points_page.dart",
+      "hash": "2b47753f1e21dd6b"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#providePoints",
+      "kind": "symbol",
+      "name": "providePoints",
+      "file": "lib/src/pages/delivery_points_page.dart",
+      "hash": "7a76f5b36debb304"
     },
     {
       "id": "package:morphix_ds_playground/src/pages/order_history_page.dart",
@@ -726,6 +770,54 @@
     {
       "from": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
       "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsPage",
+      "to": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_DeliveryPointsPageState",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_DeliveryPointsPageState",
+      "to": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsApi",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_DeliveryPointsPageState",
+      "to": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsPage",
+      "kind": "extends",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_DeliveryPointsPageState",
+      "to": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_PointsScope",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_DeliveryPointsPageState",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_PointsScope",
+      "to": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsApi",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#providePoints",
+      "to": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsApi",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#providePoints",
+      "to": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#_PointsScope",
       "kind": "uses",
       "uncertain": false
     },

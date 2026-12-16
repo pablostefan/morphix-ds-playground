@@ -74,6 +74,48 @@
       ]
     },
     {
+      "id": "delivery_points_page",
+      "title": "Delivery Points Page",
+      "description": "",
+      "category": "Pages",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/pages/delivery_points_page.dart"
+      ],
+      "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
+      "stories": [
+        {
+          "id": "ok",
+          "name": "Ok",
+          "defaultDark": false,
+          "kind": "variant"
+        },
+        {
+          "id": "empty",
+          "name": "Vazio",
+          "defaultDark": false,
+          "kind": "variant"
+        },
+        {
+          "id": "error",
+          "name": "Erro",
+          "defaultDark": false,
+          "kind": "variant"
+        },
+        {
+          "id": "loading",
+          "name": "Carregando",
+          "defaultDark": false,
+          "kind": "variant"
+        }
+      ]
+    },
+    {
       "id": "ds_avatar",
       "title": "Ds Avatar",
       "description": "Avatar com iniciais, ou imagem quando image e informada.",
@@ -598,8 +640,8 @@
   "build": {
     "branch": "main",
     "branchSlug": "main",
-    "sha": "9a4b3f4931e69f35cac8034d0e90bfd648718609",
-    "shortSha": "9a4b3f4931e6",
-    "builtAt": "2026-12-16T02:18:58Z"
+    "sha": "7220b6563ba52042377b60ee395c2c080f83afb9",
+    "shortSha": "7220b6563ba5",
+    "builtAt": "2026-12-16T03:30:02Z"
   }
 }

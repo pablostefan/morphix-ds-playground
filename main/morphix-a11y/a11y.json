@@ -227,6 +227,310 @@
       "findings": []
     },
     {
+      "component": "delivery_points_page",
+      "story": "ok",
+      "textScale": 1.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Pickup point 1\nExemplo",
+        "3. Pickup point 2\nExemplo",
+        "4. Pickup point 3\nExemplo"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            352.0,
+            28.0
+          ]
+        },
+        {
+          "label": "Pickup point 1\nExemplo",
+          "rect": [
+            16.0,
+            72.0,
+            358.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Pickup point 2\nExemplo",
+          "rect": [
+            16.0,
+            164.0,
+            358.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Pickup point 3\nExemplo",
+          "rect": [
+            16.0,
+            256.0,
+            358.0,
+            92.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "ok",
+      "textScale": 2.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Pickup point 1\nExemplo",
+        "3. Pickup point 2\nExemplo",
+        "4. Pickup point 3\nExemplo"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            358.0,
+            37.0
+          ]
+        },
+        {
+          "label": "Pickup point 1\nExemplo",
+          "rect": [
+            16.0,
+            72.0,
+            358.0,
+            184.0
+          ]
+        },
+        {
+          "label": "Pickup point 2\nExemplo",
+          "rect": [
+            16.0,
+            256.0,
+            358.0,
+            184.0
+          ]
+        },
+        {
+          "label": "Pickup point 3\nExemplo",
+          "rect": [
+            16.0,
+            440.0,
+            358.0,
+            184.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "empty",
+      "textScale": 1.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. No pickup locations nearby."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            352.0,
+            28.0
+          ]
+        },
+        {
+          "label": "No pickup locations nearby.",
+          "rect": [
+            2.625,
+            440.0,
+            384.75,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "empty",
+      "textScale": 2.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. No pickup locations nearby."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            358.0,
+            37.0
+          ]
+        },
+        {
+          "label": "No pickup locations nearby.",
+          "rect": [
+            0.0,
+            390.0,
+            390.0,
+            120.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "error",
+      "textScale": 1.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Could not load pickup locations."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            352.0,
+            28.0
+          ]
+        },
+        {
+          "label": "Could not load pickup locations.",
+          "rect": [
+            0.0,
+            430.0,
+            390.0,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "error",
+      "textScale": 2.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Could not load pickup locations."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            358.0,
+            37.0
+          ]
+        },
+        {
+          "label": "Could not load pickup locations.",
+          "rect": [
+            0.0,
+            390.0,
+            390.0,
+            120.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "loading",
+      "textScale": 1.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Searching nearby…"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            352.0,
+            28.0
+          ]
+        },
+        {
+          "label": "Searching nearby…",
+          "rect": [
+            73.875,
+            440.0,
+            242.25,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "loading",
+      "textScale": 2.0,
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Searching nearby…"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            358.0,
+            37.0
+          ]
+        },
+        {
+          "label": "Searching nearby…",
+          "rect": [
+            0.0,
+            410.0,
+            390.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
       "component": "ds_avatar",
       "story": "small",
       "textScale": 1.0,
@@ -2490,7 +2794,7 @@
     }
   ],
   "summary": {
-    "stories": 86,
+    "stories": 94,
     "findings": 2,
     "byKind": {
       "offscreen": 2
