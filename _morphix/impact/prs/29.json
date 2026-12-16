@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "number": "29",
+  "title": "Atualiza Morphix para navegação do catálogo e prévias de páginas",
+  "branch": "codex/catalog-navigation",
+  "branchSlug": "codex-catalog-navigation",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "2552ba9631a6",
+  "baseSha": "606afee5faf5",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/29",
+  "updatedAt": "2026-12-16T02:13:50Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 1,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    "pubspec.yaml"
+  ],
+  "externalImpact": null
+}
