@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T00:34:41Z",
+  "generatedAt": "2026-12-16T00:37:16Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,38 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "26",
+      "title": "Ajustar o raio médio compartilhado de 10 para 12",
+      "branch": "codex/rc79-case-3",
+      "branchSlug": "codex-rc79-case-3",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "7906eb39b654",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/26",
+      "updatedAt": "2026-12-16T00:37:15Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "high",
+      "changedCount": 5,
+      "impactedCount": 9,
+      "pagesImpacted": 2,
+      "visuallyChanged": 5,
+      "globalChange": true,
+      "componentNames": [
+        "banner",
+        "Banner",
+        "ds_banner",
+        "Ds Banner",
+        "ds_button",
+        "Ds Button",
+        "order_history_page",
+        "Order History Page",
+        "signup_flow",
+        "Signup Flow"
+      ]
+    },
     {
       "number": "23",
       "title": "[Teste descartável] Limites visuais do DsBanner — não integrar",

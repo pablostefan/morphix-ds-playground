@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "number": "26",
+  "title": "Ajustar o raio médio compartilhado de 10 para 12",
+  "branch": "codex/rc79-case-3",
+  "branchSlug": "codex-rc79-case-3",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "7906eb39b654",
+  "baseSha": "63c07b463dc1",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/26",
+  "updatedAt": "2026-12-16T00:37:15Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "global_change"
+    ]
+  },
+  "summary": {
+    "changedComponents": 5,
+    "internalImpacted": 9,
+    "pagesImpacted": 2,
+    "tokensChanged": 1,
+    "nonComponentFiles": 1,
+    "visuallyChanged": 5,
+    "a11yFindings": 0,
+    "fuzzFindings": 11,
+    "globalChange": true
+  },
+  "changedComponents": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.1,
+      "explainHeadline": "md 10 → 12 in ds_spacing.dart:13"
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.17,
+      "explainHeadline": "md 10 → 12 in ds_spacing.dart:13",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "category": "Actions",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 1.26,
+      "explainHeadline": "md 10 → 12 in ds_spacing.dart:13",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.03,
+      "explainHeadline": "md 10 → 12 in ds_spacing.dart:13",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "category": "Flows",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.07,
+      "explainHeadline": "md 10 → 12 in ds_spacing.dart:13",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
+    }
+  ],
+  "impacted": [
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "DsBadge",
+        "DsRadius"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "DsBanner",
+        "DsRadius"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "widget",
+      "depth": 2,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "bannerPreview",
+        "DsBanner",
+        "DsRadius"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "depth": 2,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "OrderHistoryPage",
+        "DsBadge",
+        "DsRadius"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "depth": 2,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "_SignupFlowState",
+        "DsBadge",
+        "DsRadius"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    }
+  ],
+  "globals": [
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "name": "buildDsTheme",
+      "reason": "dependent",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "icon_button",
+        "order_history_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsRadius"
+      ]
+    }
+  ],
+  "nonComponentFiles": [
+    "lib/src/tokens/ds_spacing.dart"
+  ],
+  "externalImpact": null
+}
