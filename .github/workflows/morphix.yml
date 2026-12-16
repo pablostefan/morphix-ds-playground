@@ -36,6 +36,14 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
+      - name: Test generated page with injected mocks
+        run: |
+          dart run morphix generate
+          mkdir -p .dart_tool/morphix/catalog/test
+          cp tools/delivery_points_test.dart.template .dart_tool/morphix/catalog/test/delivery_points_test.dart
+          cd .dart_tool/morphix/catalog
+          flutter pub get
+          flutter test --no-pub test/delivery_points_test.dart
 
   morphix:
     if: >-

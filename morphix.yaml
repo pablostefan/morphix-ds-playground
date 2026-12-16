@@ -46,3 +46,10 @@ impact_center:
     enabled: true
     ref_patterns:
       - "v*-rc.*"
+  notifications:
+    dry_run: true
+    teams:
+      enabled: true
+      webhook_env: MORPHIX_TEAMS_WEBHOOK
+      on_pr: high_risk
+      on_cut: true
