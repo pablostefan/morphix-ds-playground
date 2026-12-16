@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:25:32Z",
+  "generatedAt": "2026-12-16T03:29:05Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -8,13 +8,6 @@
       "shortSha": "9a4b3f4931e6",
       "builtAt": "2026-12-16T02:18:58Z",
       "componentCount": 14
-    },
-    {
-      "slug": "codex-pilot-delivery",
-      "branch": "codex/pilot-delivery",
-      "shortSha": "7c51dfebba51",
-      "builtAt": "2026-12-16T03:24:53Z",
-      "componentCount": 15
     },
     {
       "slug": "codex-test-latest-morphix",

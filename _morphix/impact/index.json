@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T03:25:32Z",
+  "generatedAt": "2026-12-16T03:29:04Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,30 +13,6 @@
     "consumers": 0
   },
   "prs": [
-    {
-      "number": "31",
-      "title": "Valida prévias com injeção automática e simula avisos no Teams",
-      "branch": "codex/pilot-delivery",
-      "branchSlug": "codex-pilot-delivery",
-      "baseBranch": "main",
-      "author": "pablostefan",
-      "state": "open",
-      "sha": "7c51dfebba51",
-      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/31",
-      "updatedAt": "2026-12-16T03:25:30Z",
-      "closedAt": null,
-      "previewAvailable": true,
-      "risk": "medium",
-      "changedCount": 1,
-      "impactedCount": 0,
-      "pagesImpacted": 1,
-      "visuallyChanged": 1,
-      "globalChange": false,
-      "componentNames": [
-        "delivery_points_page",
-        "Delivery Points Page"
-      ]
-    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",
@@ -87,6 +63,30 @@
         "Parcel Tracking Page",
         "signup_flow",
         "Signup Flow"
+      ]
+    },
+    {
+      "number": "31",
+      "title": "Valida prévias com injeção automática e simula avisos no Teams",
+      "branch": "codex/pilot-delivery",
+      "branchSlug": "codex-pilot-delivery",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "merged",
+      "sha": "7c51dfebba51",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/31",
+      "updatedAt": "2026-12-16T03:29:04Z",
+      "closedAt": "2026-12-16T03:29:04Z",
+      "previewAvailable": false,
+      "risk": "medium",
+      "changedCount": 1,
+      "impactedCount": 0,
+      "pagesImpacted": 1,
+      "visuallyChanged": 1,
+      "globalChange": false,
+      "componentNames": [
+        "delivery_points_page",
+        "Delivery Points Page"
       ]
     },
     {

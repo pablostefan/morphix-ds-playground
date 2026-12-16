@@ -6,13 +6,13 @@
   "branchSlug": "codex-pilot-delivery",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "7c51dfebba51",
   "baseSha": "9a4b3f4931e6",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/31",
-  "updatedAt": "2026-12-16T03:25:30Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-16T03:29:04Z",
+  "closedAt": "2026-12-16T03:29:04Z",
+  "previewAvailable": false,
   "risk": {
     "level": "medium",
     "reasons": [
