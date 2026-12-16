@@ -2,9 +2,9 @@
 
 Design system externo para experimentar o [Morphix](https://github.com/pablostefan/morphix) com componentes, páginas e fluxos reais.
 
-- Seis componentes: botão, badge, avatar, cartão, banner e campo de texto.
-- Temas Aurora e Ember, claros e escuros.
-- Página de histórico de pedidos e fluxo interativo de cadastro.
+- Componentes de botão, badge, avatar, cartão, banner, aviso e campo de texto.
+- Temas Aurora, Ember e Tide, claros e escuros, com densidade ajustável no exemplo de aviso.
+- Páginas de histórico e rastreamento fictício e fluxo interativo de cadastro.
 - Exemplos de `@Morphix`, `@Story`, `@MorphixTheme` e da anotação nativa Flutter `@Preview` em `lib/src/morphix/native_previews.dart`.
 
 A [prévia publicada](https://pablostefan.github.io/morphix-ds-playground/) é atualizada pelo pipeline do Morphix. Pull requests também geram prévias e comparação visual.
@@ -22,6 +22,8 @@ dart run morphix serve
 ```
 
 O catálogo é gerado em `.dart_tool`, fora do Git. No catálogo, abra as categorias de páginas e fluxos para experimentar os exemplos.
+
+O [plano de evolução](docs/PLAYGROUND_EVOLUTION.md) registra os próximos cenários e limitações verificadas.
 
 ## Integração
 
