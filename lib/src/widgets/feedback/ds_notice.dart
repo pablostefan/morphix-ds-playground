@@ -4,7 +4,7 @@ import 'package:morphix_annotations/morphix_annotations.dart';
 import '../../theme/ds_tokens.dart';
 
 part 'ds_notice_style.dart';
-part 'ds_notice_variant.inc';
+part 'ds_notice_variant.dart';
 
 /// Uma mensagem curta para acompanhar uma tarefa.
 @Morphix(args: {'message': 'Tudo pronto para continuar.'}, category: 'Feedback')
