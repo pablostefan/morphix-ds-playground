@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:25:46Z",
+  "generatedAt": "2026-12-16T00:33:29Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -22,13 +22,6 @@
       "shortSha": "f49d7d839aaf",
       "builtAt": "2026-12-15T16:11:58Z",
       "componentCount": 14
-    },
-    {
-      "slug": "codex-rc79-case-2",
-      "branch": "codex/rc79-case-2",
-      "shortSha": "4c430d74daa2",
-      "builtAt": "2026-12-16T00:22:45Z",
-      "componentCount": 12
     },
     {
       "slug": "codex-test-latest-morphix",
