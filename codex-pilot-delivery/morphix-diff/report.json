@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T03:25:17.598Z",
+  "baseBranch": "main",
+  "baseSlug": "main",
+  "baseSha": "9a4b3f4931e69f35cac8034d0e90bfd648718609",
+  "headBranch": "codex/pilot-delivery",
+  "headSlug": "codex-pilot-delivery",
+  "headSha": "7c51dfebba517055d6b3968887e46848d15615d5",
+  "scope": "auto",
+  "viewport": {
+    "width": 600,
+    "height": 380
+  },
+  "scale": 4,
+  "theme": "light",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "textScale": 1,
+  "summary": {
+    "totalComponents": 1,
+    "changedComponents": 1,
+    "totalStories": 4,
+    "changedStories": 4,
+    "maxDiffPercent": 100,
+    "maxContentDiffPercent": 100
+  },
+  "components": {
+    "delivery_points_page": {
+      "status": "added",
+      "maxDiffPercent": 100,
+      "maxContentDiffPercent": 100,
+      "changedStories": 4,
+      "totalStories": 4,
+      "stories": {
+        "ok": {
+          "status": "added",
+          "width": 1560,
+          "height": 3376,
+          "totalPixels": 5266560,
+          "diffPixels": 5266560,
+          "contentAreaPixels": 5266560,
+          "diffPercent": 100,
+          "contentDiffPercent": 100,
+          "bbox": null,
+          "headImage": "morphix-diff/delivery_points_page/ok/head.png",
+          "variants": {
+            "light": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/ok/head.png"
+            },
+            "dark": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/ok/dark/head.png"
+            }
+          }
+        },
+        "empty": {
+          "status": "added",
+          "width": 1560,
+          "height": 3376,
+          "totalPixels": 5266560,
+          "diffPixels": 5266560,
+          "contentAreaPixels": 5266560,
+          "diffPercent": 100,
+          "contentDiffPercent": 100,
+          "bbox": null,
+          "headImage": "morphix-diff/delivery_points_page/empty/head.png",
+          "variants": {
+            "light": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/empty/head.png"
+            },
+            "dark": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/empty/dark/head.png"
+            }
+          }
+        },
+        "error": {
+          "status": "added",
+          "width": 1560,
+          "height": 3376,
+          "totalPixels": 5266560,
+          "diffPixels": 5266560,
+          "contentAreaPixels": 5266560,
+          "diffPercent": 100,
+          "contentDiffPercent": 100,
+          "bbox": null,
+          "headImage": "morphix-diff/delivery_points_page/error/head.png",
+          "variants": {
+            "light": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/error/head.png"
+            },
+            "dark": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/error/dark/head.png"
+            }
+          }
+        },
+        "loading": {
+          "status": "added",
+          "width": 1560,
+          "height": 3376,
+          "totalPixels": 5266560,
+          "diffPixels": 5266560,
+          "contentAreaPixels": 5266560,
+          "diffPercent": 100,
+          "contentDiffPercent": 100,
+          "bbox": null,
+          "headImage": "morphix-diff/delivery_points_page/loading/head.png",
+          "variants": {
+            "light": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/loading/head.png"
+            },
+            "dark": {
+              "status": "added",
+              "width": 1560,
+              "height": 3376,
+              "totalPixels": 5266560,
+              "diffPixels": 5266560,
+              "contentAreaPixels": 5266560,
+              "diffPercent": 100,
+              "contentDiffPercent": 100,
+              "bbox": null,
+              "headImage": "morphix-diff/delivery_points_page/loading/dark/head.png"
+            }
+          }
+        }
+      }
+    }
+  }
+}

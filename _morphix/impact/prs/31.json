@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "number": "31",
+  "title": "Valida prévias com injeção automática e simula avisos no Teams",
+  "branch": "codex/pilot-delivery",
+  "branchSlug": "codex-pilot-delivery",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "7c51dfebba51",
+  "baseSha": "9a4b3f4931e6",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/31",
+  "updatedAt": "2026-12-16T03:25:30Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 1,
+    "internalImpacted": 0,
+    "pagesImpacted": 1,
+    "tokensChanged": 0,
+    "nonComponentFiles": 6,
+    "visuallyChanged": 1,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "delivery_points_page",
+      "title": "Delivery Points Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "added",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "New component",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/delivery_points_page.dart#DeliveryPointsPage"
+    }
+  ],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    ".github/workflows/morphix.yml",
+    "docs/PLAYGROUND_EVOLUTION.md",
+    "lib/morphix_ds_playground.dart",
+    "morphix.yaml",
+    "pubspec.yaml",
+    "tools/delivery_points_test.dart.template"
+  ],
+  "externalImpact": null
+}

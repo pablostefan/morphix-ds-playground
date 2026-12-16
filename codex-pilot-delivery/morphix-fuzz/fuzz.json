@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "comparison": "available",
+  "settings": {
+    "width": 600,
+    "narrowWidth": 320,
+    "textScale": 2.0,
+    "longTextLength": 160,
+    "maxCases": 100,
+    "version": 1,
+    "kinds": [
+      "exception",
+      "layout",
+      "overflow"
+    ]
+  },
+  "done": true,
+  "truncated": false,
+  "storiesRun": 4,
+  "casesRun": 16,
+  "elapsedMs": 550,
+  "components": {
+    "delivery_points_page": {
+      "stories": {
+        "ok": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "empty": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "error": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "loading": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    }
+  }
+}
