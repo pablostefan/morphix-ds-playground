@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "fuzz": {
+    "comparison": "unavailable",
+    "storiesRun": 36,
+    "casesRun": 314,
+    "findings": [
+      {
+        "component": "ds_button",
+        "story": "primary",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "ds_button",
+        "story": "secondary",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "ds_button",
+        "story": "danger",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "ds_button",
+        "story": "loading",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "ds_button",
+        "story": "disabled",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "ds_button",
+        "story": "playground",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "banner",
+        "story": "claro",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "banner",
+        "story": "escuro",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "card",
+        "story": "cartao",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "danger_button",
+        "story": "acao_destrutiva",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "order_history_page",
+        "story": "default",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "order_history_page",
+        "story": "default",
+        "kind": "overflow",
+        "status": "unknown"
+      },
+      {
+        "component": "signup_flow",
+        "story": "default",
+        "kind": "overflow",
+        "status": "unknown"
+      }
+    ]
+  },
+  "generatedAt": "2026-12-16T00:23:02Z",
+  "from": {
+    "id": "v1-0-0-rc-3",
+    "label": "v1.0.0-rc.3",
+    "ref": "v1.0.0-rc.3",
+    "sha": "3c2360b97c12"
+  },
+  "to": {
+    "id": "v1-1-0-rc-1",
+    "label": "v1.1.0-rc.1",
+    "ref": "v1.1.0-rc.1",
+    "sha": "1b209839deac85d7b212d7364eb7d8dbec8faab4"
+  },
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "removed_components"
+    ]
+  },
+  "summary": {
+    "commitsCount": 14,
+    "prsCount": 10,
+    "authorsCount": 2,
+    "componentsAdded": 0,
+    "componentsModified": 12,
+    "componentsRemoved": 1,
+    "tokensChanged": 1,
+    "internalImpacted": 0,
+    "pagesImpacted": 2,
+    "globalChange": false
+  },
+  "prs": [
+    {
+      "number": "24",
+      "title": "Publicar relatórios de RC no playground com o Morphix da PR #79",
+      "author": "pablostefan",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/24"
+    },
+    {
+      "number": "22",
+      "title": "Atualiza Morphix e amplia cobertura de limites visuais",
+      "author": "pablostefan",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/22"
+    },
+    {
+      "number": "19",
+      "title": "fix: anotar páginas e fluxos com @MorphixPage",
+      "author": "pablostefan",
+      "risk": "medium",
+      "changedCount": 2,
+      "impactedCount": 0,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/19"
+    },
+    {
+      "number": "18",
+      "title": "chore: atualizar o Morphix fixado para e6d74e8",
+      "author": "pablostefan",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/18"
+    },
+    {
+      "number": "16",
+      "title": "ci: limpeza das evidências com pull_request",
+      "author": "pablostefan",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/16"
+    },
+    {
+      "number": "12",
+      "title": "ci: limpeza automática das evidências de revisão do Morphix",
+      "author": "pablostefan",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/12"
+    },
+    {
+      "number": "11",
+      "title": "chore: ativar Impact Center e fuzz no ambiente de teste",
+      "author": "pablostefan",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/11"
+    },
+    {
+      "number": "9",
+      "title": "[Descartável] fix(badge): anunciar o estado de alerta (DEMO-102) (#9)",
+      "author": "Pablo Stefan Gomes Pereira",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0
+    },
+    {
+      "number": "8",
+      "title": "ci: verificar regressões automaticamente após o merge (#8)",
+      "author": "Pablo Stefan Gomes Pereira",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0
+    },
+    {
+      "number": "4",
+      "title": "Merge pull request #4 from pablostefan/test/azure-pipelines",
+      "author": "Pablo Stefan Gomes Pereira",
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0
+    }
+  ],
+  "components": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "card",
+      "title": "Card",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "ds_card",
+      "title": "Ds Card",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "component",
+      "change": "removed",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": []
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": [
+        "19"
+      ]
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": [
+        "19"
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "name": "DsRadius",
+      "change": "modified",
+      "impactedCount": 0
+    }
+  ],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFilesCount": 15,
+  "historyAvailable": true,
+  "a11y": {
+    "scope": "target",
+    "stories": 72,
+    "failedStories": 0,
+    "findings": 2,
+    "byKind": {
+      "offscreen": 2
+    },
+    "details": [
+      {
+        "component": "banner",
+        "story": "claro",
+        "textScale": 2.0,
+        "failed": false,
+        "findings": [
+          {
+            "kind": "offscreen",
+            "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
+            "positions": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "component": "banner",
+        "story": "escuro",
+        "textScale": 2.0,
+        "failed": false,
+        "findings": [
+          {
+            "kind": "offscreen",
+            "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
+            "positions": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

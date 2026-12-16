@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "fuzz": {
+    "complete": true,
+    "settingsKey": "8bc5f83a85a9b6f0e092a3c8c518e3a33d3665c3ce15135bf4faf929d076f334",
+    "storiesRun": 36,
+    "casesRun": 314,
+    "stories": [
+      {
+        "component": "ds_avatar",
+        "story": "small",
+        "cases": 9,
+        "coverageKey": "e1356c3c1a132e738e0afbccf95628e46271ddc89a5100d48469c53a95cae8cb",
+        "findings": []
+      },
+      {
+        "component": "ds_avatar",
+        "story": "medium",
+        "cases": 10,
+        "coverageKey": "b7653e8d94a2514492ad0a4a2508267bf4778a5a8f4c7d530641d00693a49d37",
+        "findings": []
+      },
+      {
+        "component": "ds_avatar",
+        "story": "large",
+        "cases": 9,
+        "coverageKey": "27e27688353d3e85957f2bf10aafa21516a82560d3352345ab2200bbf018e0b6",
+        "findings": []
+      },
+      {
+        "component": "ds_avatar",
+        "story": "playground",
+        "cases": 10,
+        "coverageKey": "b7653e8d94a2514492ad0a4a2508267bf4778a5a8f4c7d530641d00693a49d37",
+        "findings": []
+      },
+      {
+        "component": "ds_badge",
+        "story": "neutral",
+        "cases": 10,
+        "coverageKey": "7aceb2e3a13806e63b67eaa57f5fc46953598dfbbd211cec34506ce301895fff",
+        "findings": []
+      },
+      {
+        "component": "ds_badge",
+        "story": "success",
+        "cases": 11,
+        "coverageKey": "c2618540ca719fb0cd65ab8addcade5cbe82058eeac97e416f701c8d20cb5212",
+        "findings": []
+      },
+      {
+        "component": "ds_badge",
+        "story": "warning",
+        "cases": 11,
+        "coverageKey": "c2618540ca719fb0cd65ab8addcade5cbe82058eeac97e416f701c8d20cb5212",
+        "findings": []
+      },
+      {
+        "component": "ds_badge",
+        "story": "error",
+        "cases": 10,
+        "coverageKey": "fc17762ad7693061a5eda98f6dd92f80b12eaa8a4ad7dfdb2e75785672bae3ca",
+        "findings": []
+      },
+      {
+        "component": "ds_badge",
+        "story": "dense",
+        "cases": 10,
+        "coverageKey": "0d2c8271e28e85e77a3cb3b059c93e9cb4ec3c646ac4b636ca350d2262efeefe",
+        "findings": []
+      },
+      {
+        "component": "ds_badge",
+        "story": "playground",
+        "cases": 10,
+        "coverageKey": "7aceb2e3a13806e63b67eaa57f5fc46953598dfbbd211cec34506ce301895fff",
+        "findings": []
+      },
+      {
+        "component": "ds_banner",
+        "story": "info",
+        "cases": 10,
+        "coverageKey": "fb0f3f9d932432676e42aea69115f5b51cc214a44118e41c093d795c87f01e6f",
+        "findings": []
+      },
+      {
+        "component": "ds_banner",
+        "story": "success",
+        "cases": 11,
+        "coverageKey": "0eebd22f7d3e17813ab15172df15e4311b43654a1e0afe8e37455baf2508373f",
+        "findings": []
+      },
+      {
+        "component": "ds_banner",
+        "story": "error",
+        "cases": 10,
+        "coverageKey": "3e8079d0e699a4e3ffb216bc0790ee6d846e69f19558e32fa8c1aa0df50c2197",
+        "findings": []
+      },
+      {
+        "component": "ds_banner",
+        "story": "disabled",
+        "cases": 10,
+        "coverageKey": "eccc409ef7e90120ceb794c71413458b8a70e5f8df4f5d592dd9cc09b6d6ca83",
+        "findings": []
+      },
+      {
+        "component": "ds_banner",
+        "story": "playground",
+        "cases": 10,
+        "coverageKey": "fb0f3f9d932432676e42aea69115f5b51cc214a44118e41c093d795c87f01e6f",
+        "findings": []
+      },
+      {
+        "component": "ds_button",
+        "story": "primary",
+        "cases": 11,
+        "coverageKey": "ec28ac850cead892e3b3e2068302ea77c9257b7251598a2ecdbefd04e0d41050",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "ds_button",
+        "story": "secondary",
+        "cases": 12,
+        "coverageKey": "09521f3aba0cecb45c02700abb887b8d3a2047f6784a61d1f5840d4af1ddaf51",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "ds_button",
+        "story": "danger",
+        "cases": 11,
+        "coverageKey": "30358d74cced1130c7d83b632c562623df5495eba2045eb37b1ca26a8365210e",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "ds_button",
+        "story": "loading",
+        "cases": 11,
+        "coverageKey": "66d459d44a8130b492e9568bf7547cd1a354416044ded4091202dc5f9b68a558",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "ds_button",
+        "story": "disabled",
+        "cases": 11,
+        "coverageKey": "dd75acc9d93e3aead4ada9d1e38c1a3f38b160caaa36b829ecbeed1db631ed02",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "ds_button",
+        "story": "playground",
+        "cases": 11,
+        "coverageKey": "ec28ac850cead892e3b3e2068302ea77c9257b7251598a2ecdbefd04e0d41050",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "ds_card",
+        "story": "default",
+        "cases": 8,
+        "coverageKey": "5413954827e8aac3f4bf90ac1059e771f3e4c3b4cfa52b4d43a2e02caac49626",
+        "findings": []
+      },
+      {
+        "component": "ds_card",
+        "story": "playground",
+        "cases": 8,
+        "coverageKey": "5413954827e8aac3f4bf90ac1059e771f3e4c3b4cfa52b4d43a2e02caac49626",
+        "findings": []
+      },
+      {
+        "component": "ds_text_field",
+        "story": "default",
+        "cases": 11,
+        "coverageKey": "2abb505b8997f0ee0d40d87813b8767e57d1cc3ad4e9583deff60e5b057a720f",
+        "findings": []
+      },
+      {
+        "component": "ds_text_field",
+        "story": "obscure",
+        "cases": 11,
+        "coverageKey": "735ac94966b0513b9ad1c47ea6b474cb876f1ec8e4a1205a78d2f47654ae220f",
+        "findings": []
+      },
+      {
+        "component": "ds_text_field",
+        "story": "disabled",
+        "cases": 11,
+        "coverageKey": "33ef2b09fd34b5edbc6490955e857ee4f2eec345ba6aae0e1e6666f1b28fde92",
+        "findings": []
+      },
+      {
+        "component": "ds_text_field",
+        "story": "playground",
+        "cases": 11,
+        "coverageKey": "2abb505b8997f0ee0d40d87813b8767e57d1cc3ad4e9583deff60e5b057a720f",
+        "findings": []
+      },
+      {
+        "component": "banner",
+        "story": "claro",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": [
+          {
+            "key": "6cddeba9786155eded574f33dc9186e069c4f2dc4578173ea6855f101adc1ce7",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "banner",
+        "story": "escuro",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": [
+          {
+            "key": "6cddeba9786155eded574f33dc9186e069c4f2dc4578173ea6855f101adc1ce7",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "card",
+        "story": "cartao",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": [
+          {
+            "key": "55420c2864fd78c6f4c60a4e512f6af46dee078214b93a782d053fc006a3f411",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "danger_button",
+        "story": "acao_destrutiva",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "ds_button",
+        "story": "icone",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": []
+      },
+      {
+        "component": "ds_button",
+        "story": "danger_factory",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": []
+      },
+      {
+        "component": "icon_button",
+        "story": "botao_com_icone",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": []
+      },
+      {
+        "component": "order_history_page",
+        "story": "default",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": [
+          {
+            "key": "f2cef511a4e28fc2b3daeece82480d6bb8e8418eada211c05c060c2a27e4f6f7",
+            "kind": "overflow"
+          },
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      },
+      {
+        "component": "signup_flow",
+        "story": "default",
+        "cases": 4,
+        "coverageKey": "5165cb431683e2cb9de24e581385eab669c26a89b5d1cc76a14623fe83e66c0f",
+        "findings": [
+          {
+            "key": "4b986058bd0e28c05c90edb441812e8691f9ba20379d03c0f5b011f0d7d3b230",
+            "kind": "overflow"
+          }
+        ]
+      }
+    ]
+  },
+  "id": "v1-1-0-rc-1",
+  "label": "v1.1.0-rc.1",
+  "ref": "v1.1.0-rc.1",
+  "refKind": "tag",
+  "sha": "1b209839deac85d7b212d7364eb7d8dbec8faab4",
+  "createdAt": "2026-12-16T00:22:54Z",
+  "package": "morphix_ds_playground",
+  "components": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 2,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "card",
+      "title": "Card",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "storyCount": 4,
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_avatar.dart"
+      ],
+      "symbolHashes": {
+        "DsAvatar": "c6e5559dac288b62"
+      }
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "storyCount": 6,
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_badge.dart"
+      ],
+      "symbolHashes": {
+        "DsBadge": "78bd8590d08be76d"
+      }
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "category": "Feedback",
+      "documented": true,
+      "storyCount": 5,
+      "sourcePaths": [
+        "lib/src/widgets/feedback/ds_banner.dart"
+      ],
+      "symbolHashes": {
+        "DsBanner": "552964661fa51295"
+      }
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "category": "Actions",
+      "documented": true,
+      "storyCount": 8,
+      "sourcePaths": [
+        "lib/src/widgets/actions/ds_button.dart"
+      ],
+      "symbolHashes": {
+        "DsButton": "9a422777980a3544"
+      }
+    },
+    {
+      "id": "ds_card",
+      "title": "Ds Card",
+      "kind": "component",
+      "category": "Display",
+      "documented": true,
+      "storyCount": 2,
+      "sourcePaths": [
+        "lib/src/widgets/display/ds_card.dart"
+      ],
+      "symbolHashes": {
+        "DsCard": "24b7f141d44c3574"
+      }
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "kind": "component",
+      "category": "Inputs",
+      "documented": true,
+      "storyCount": 4,
+      "sourcePaths": [
+        "lib/src/widgets/inputs/ds_text_field.dart"
+      ],
+      "symbolHashes": {
+        "DsTextField": "8a5e8e861bb83e2b"
+      }
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "component",
+      "category": "Native previews",
+      "documented": false,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/morphix/native_previews.dart"
+      ],
+      "symbolHashes": {}
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "documented": true,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/pages/order_history_page.dart"
+      ],
+      "symbolHashes": {
+        "OrderHistoryPage": "002d5977c8762559"
+      }
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "category": "Flows",
+      "documented": true,
+      "storyCount": 1,
+      "sourcePaths": [
+        "lib/src/pages/signup_flow.dart"
+      ],
+      "symbolHashes": {
+        "SignupFlow": "1c1ada76ec343822",
+        "_SignupFlowState": "19fdcbdfb7220652"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "name": "DsRadius",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "hash": "9bcb4e31bff0a5ef"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "name": "DsSpacing",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "hash": "60e0acc75557b763"
+    }
+  ],
+  "edges": [
+    {
+      "from": "order_history_page",
+      "to": "ds_button",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_avatar",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_badge",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_card",
+      "kind": "uses"
+    },
+    {
+      "from": "order_history_page",
+      "to": "ds_banner",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_button",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_avatar",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_badge",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_card",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_banner",
+      "kind": "uses"
+    },
+    {
+      "from": "signup_flow",
+      "to": "ds_text_field",
+      "kind": "uses"
+    },
+    {
+      "from": "ds_button",
+      "to": "DsSpacing",
+      "kind": "token"
+    },
+    {
+      "from": "ds_badge",
+      "to": "DsRadius",
+      "kind": "token"
+    },
+    {
+      "from": "ds_badge",
+      "to": "DsSpacing",
+      "kind": "token"
+    },
+    {
+      "from": "ds_card",
+      "to": "DsSpacing",
+      "kind": "token"
+    },
+    {
+      "from": "ds_banner",
+      "to": "DsRadius",
+      "kind": "token"
+    },
+    {
+      "from": "ds_banner",
+      "to": "DsSpacing",
+      "kind": "token"
+    }
+  ]
+}
