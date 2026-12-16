@@ -6,13 +6,13 @@
   "branchSlug": "codex-qa-consumer-01",
   "baseBranch": "codex/test-latest-morphix",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "f49d7d839aaf",
   "baseSha": "8b648f01ba8d",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/21",
-  "updatedAt": "2026-12-15T16:15:10Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-16T02:30:41Z",
+  "closedAt": "2026-12-16T02:30:41Z",
+  "previewAvailable": false,
   "risk": {
     "level": "low",
     "reasons": []
