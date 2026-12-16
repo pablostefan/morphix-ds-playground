@@ -231,16 +231,16 @@
       "story": "small",
       "textScale": 1.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            3.8500003814697266,
-            6.0,
-            16.299999237060547,
-            12.0
+            0.0,
+            0.0,
+            24.0,
+            24.0
           ]
         }
       ],
@@ -251,16 +251,16 @@
       "story": "small",
       "textScale": 2.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            3.8500003814697266,
-            6.0,
-            16.299999237060547,
-            12.0
+            0.0,
+            0.0,
+            24.0,
+            24.0
           ]
         }
       ],
@@ -271,16 +271,16 @@
       "story": "medium",
       "textScale": 1.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            6.521875381469727,
-            10.0,
-            26.956249237060547,
-            20.0
+            0.0,
+            0.0,
+            40.0,
+            40.0
           ]
         }
       ],
@@ -291,16 +291,16 @@
       "story": "medium",
       "textScale": 2.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            6.521875381469727,
-            10.0,
-            26.956249237060547,
-            20.0
+            0.0,
+            0.0,
+            40.0,
+            40.0
           ]
         }
       ],
@@ -311,16 +311,16 @@
       "story": "large",
       "textScale": 1.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            10.521875381469727,
-            16.0,
-            42.95624923706055,
-            32.0
+            0.0,
+            0.0,
+            64.0,
+            64.0
           ]
         }
       ],
@@ -331,16 +331,16 @@
       "story": "large",
       "textScale": 2.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            10.521875381469727,
-            16.0,
-            42.95624923706055,
-            32.0
+            0.0,
+            0.0,
+            64.0,
+            64.0
           ]
         }
       ],
@@ -351,16 +351,16 @@
       "story": "playground",
       "textScale": 1.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            6.521875381469727,
-            10.0,
-            26.956249237060547,
-            20.0
+            0.0,
+            0.0,
+            40.0,
+            40.0
           ]
         }
       ],
@@ -371,16 +371,16 @@
       "story": "playground",
       "textScale": 2.0,
       "reading": [
-        "1. AS"
+        "1. Ana Souza"
       ],
       "nodes": [
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            6.521875381469727,
-            10.0,
-            26.956249237060547,
-            20.0
+            0.0,
+            0.0,
+            40.0,
+            40.0
           ]
         }
       ],
@@ -1580,7 +1580,7 @@
       "textScale": 1.0,
       "reading": [
         "1. My orders, cabeçalho",
-        "2. AS",
+        "2. Ana Souza",
         "3. Good afternoon, Ana",
         "4. Your order history is up to date.",
         "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
@@ -1603,12 +1603,12 @@
           ]
         },
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            353.8500003814697,
-            22.0,
-            16.299999237060547,
-            12.0
+            350.0,
+            16.0,
+            24.0,
+            24.0
           ]
         },
         {
@@ -1689,7 +1689,7 @@
       "textScale": 2.0,
       "reading": [
         "1. My orders, cabeçalho",
-        "2. AS",
+        "2. Ana Souza",
         "3. Good afternoon, Ana",
         "4. Your order history is up to date.",
         "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00"
@@ -1708,12 +1708,12 @@
           ]
         },
         {
-          "label": "AS",
+          "label": "Ana Souza",
           "rect": [
-            353.8500003814697,
-            22.0,
-            16.299999237060547,
-            12.0
+            350.0,
+            16.0,
+            24.0,
+            24.0
           ]
         },
         {

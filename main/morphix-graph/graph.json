@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "1b209839deac85d7b212d7364eb7d8dbec8faab4",
+  "sha": "63c07b463dc15362e0a14dc9739ebaca58ace4b3",
   "analyzer": "14.7.0",
   "package": "morphix_ds_playground",
   "errors": 0,
@@ -240,7 +240,7 @@
       "kind": "file",
       "name": "lib/src/widgets/display/ds_avatar.dart",
       "file": "lib/src/widgets/display/ds_avatar.dart",
-      "hash": "de6e44a21da52e89"
+      "hash": "9bc8ba25415b8968"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar",
@@ -248,7 +248,7 @@
       "name": "DsAvatar",
       "file": "lib/src/widgets/display/ds_avatar.dart",
       "component": "ds_avatar",
-      "hash": "c6e5559dac288b62"
+      "hash": "d4e77491ed7245ff"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize",
