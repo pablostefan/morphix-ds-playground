@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "fuzz": {
+    "comparison": "available",
+    "storiesRun": 36,
+    "casesRun": 314,
+    "findings": [
+      {
+        "component": "ds_button",
+        "story": "primary",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "secondary",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "danger",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "loading",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "disabled",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "playground",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "banner",
+        "story": "claro",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "banner",
+        "story": "escuro",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "card",
+        "story": "cartao",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "danger_button",
+        "story": "acao_destrutiva",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "order_history_page",
+        "story": "default",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "order_history_page",
+        "story": "default",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "signup_flow",
+        "story": "default",
+        "kind": "overflow",
+        "status": "existing"
+      }
+    ]
+  },
+  "generatedAt": "2026-12-16T00:34:34Z",
+  "from": {
+    "id": "v1-1-0-rc-1",
+    "label": "v1.1.0-rc.1",
+    "ref": "v1.1.0-rc.1",
+    "sha": "1b209839deac85d7b212d7364eb7d8dbec8faab4"
+  },
+  "to": {
+    "id": "v1-1-0-rc-2",
+    "label": "v1.1.0-rc.2",
+    "ref": "v1.1.0-rc.2",
+    "sha": "63c07b463dc15362e0a14dc9739ebaca58ace4b3"
+  },
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components"
+    ]
+  },
+  "summary": {
+    "commitsCount": 1,
+    "prsCount": 1,
+    "authorsCount": 1,
+    "componentsAdded": 0,
+    "componentsModified": 1,
+    "componentsRemoved": 0,
+    "tokensChanged": 0,
+    "internalImpacted": 2,
+    "pagesImpacted": 2,
+    "globalChange": false
+  },
+  "prs": [
+    {
+      "number": "25",
+      "title": "Anunciar o nome completo no avatar preservando as iniciais",
+      "author": "pablostefan",
+      "risk": "medium",
+      "changedCount": 1,
+      "impactedCount": 2,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/25"
+    }
+  ],
+  "components": [
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 2,
+      "prs": [
+        "25"
+      ]
+    }
+  ],
+  "tokens": [],
+  "impacted": [
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "ds_avatar"
+      ],
+      "chain": [
+        "Order History Page",
+        "Ds Avatar"
+      ]
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "ds_avatar"
+      ],
+      "chain": [
+        "Signup Flow",
+        "Ds Avatar"
+      ]
+    }
+  ],
+  "globals": [],
+  "nonComponentFilesCount": 1,
+  "historyAvailable": true,
+  "a11y": {
+    "scope": "target",
+    "stories": 72,
+    "failedStories": 0,
+    "findings": 2,
+    "byKind": {
+      "offscreen": 2
+    },
+    "details": [
+      {
+        "component": "banner",
+        "story": "claro",
+        "textScale": 2.0,
+        "failed": false,
+        "findings": [
+          {
+            "kind": "offscreen",
+            "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
+            "positions": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "component": "banner",
+        "story": "escuro",
+        "textScale": 2.0,
+        "failed": false,
+        "findings": [
+          {
+            "kind": "offscreen",
+            "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
+            "positions": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
