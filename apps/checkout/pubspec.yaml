@@ -1,0 +1,19 @@
+name: checkout
+description: Módulo Flutter de uma equipe consumidora do design system.
+publish_to: none
+
+resolution: workspace
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  morphix_ds_playground:
+    path: ../..
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

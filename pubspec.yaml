@@ -2,6 +2,9 @@ name: morphix_ds_playground
 description: Design system de teste usado para validar o Morphix (duas marcas, claro e escuro).
 publish_to: none
 
+workspace:
+  - apps/checkout
+
 environment:
   sdk: ^3.11.0
 

@@ -3,6 +3,8 @@ abstract final class DsSpacing {
   static const double xs = 4;
   static const double sm = 8;
   static const double md = 16;
+  @Deprecated('Use DsSpacing.md instead.')
+  static const double medium = md;
   static const double lg = 24;
   static const double xl = 32;
 }

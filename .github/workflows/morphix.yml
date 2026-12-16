@@ -34,14 +34,46 @@ jobs:
         with:
           flutter-version: '3.50.2'
       - run: flutter pub get
+      - run: flutter pub get
+        working-directory: apps/checkout
       - run: flutter analyze --no-fatal-infos
+      - name: Compare governance across tagged releases
+        id: governance
+        continue-on-error: true
+        run: |
+          git fetch --no-tags --depth=1 origin refs/tags/v1.0.0-rc.4:refs/tags/v1.0.0-rc.4 refs/tags/v1.0.0-rc.5:refs/tags/v1.0.0-rc.5
+          bash tool/governance.sh
+      - name: Upload governance history
+        if: steps.governance.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: morphix-governance
+          path: build/morphix/governance-history.json
+          if-no-files-found: error
+      - name: Test design system and checkout analytics
+        id: tests
+        run: flutter test
+        env:
+          MORPHIX_ANALYTICS_REPORT: build/morphix/analytics.json
+      - name: Upload checkout analytics
+        if: always() && steps.tests.outcome != 'skipped'
+        uses: actions/upload-artifact@v4
+        with:
+          name: morphix-analytics
+          path: build/morphix/analytics.json
+          if-no-files-found: error
       - run: flutter test
+        working-directory: apps/checkout
 
   morphix:
+    needs: checks
     if: >-
+      !cancelled() && (
       (github.event_name != 'issue_comment' && github.event.action != 'labeled' && github.event.action != 'unlabeled') ||
       (github.event_name == 'issue_comment' && github.event.issue.pull_request && startsWith(github.event.comment.body, '/morphix')) ||
       github.event.label.name == 'morphix-approved'
+      )
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -60,7 +92,27 @@ jobs:
         with:
           node-version: '22'
       - run: flutter pub get
-      - run: dart run morphix ci run --config morphix.yaml
+      - run: flutter pub get
+        working-directory: apps/checkout
+      - name: Restore governance for the preview
+        id: governance
+        if: needs.checks.result == 'success' || needs.checks.result == 'failure'
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: morphix-governance
+          path: build/morphix
+      - name: Restore analytics for the preview
+        id: analytics
+        if: needs.checks.result == 'success' || needs.checks.result == 'failure'
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: morphix-analytics
+          path: build/morphix
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref main
         env:
+          MORPHIX_PUBLISH_GOVERNANCE: ${{ steps.governance.outcome == 'success' }}
+          MORPHIX_PUBLISH_ANALYTICS: ${{ steps.analytics.outcome == 'success' }}
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}

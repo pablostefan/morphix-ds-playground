@@ -14,3 +14,4 @@ export 'src/widgets/inputs/ds_text_field.dart';
 export 'src/pages/order_history_page.dart';
 export 'src/pages/parcel_tracking_page.dart';
 export 'src/pages/signup_flow.dart';
+export 'src/pages/checkout_flow.dart';

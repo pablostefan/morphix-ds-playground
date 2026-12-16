@@ -35,6 +35,8 @@ class DsAvatar extends StatelessWidget {
     final avatar = CircleAvatar(
       radius: size.dimension / 2,
       backgroundImage: image,
+      backgroundColor: Theme.of(context).colorScheme.primaryContainer,
+      foregroundColor: Theme.of(context).colorScheme.onPrimaryContainer,
       child: image == null
           ? Text(_initials, style: TextStyle(fontSize: size.dimension / 3))
           : null,
