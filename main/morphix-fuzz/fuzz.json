@@ -17,7 +17,7 @@
   "truncated": false,
   "storiesRun": 43,
   "casesRun": 372,
-  "elapsedMs": 4255,
+  "elapsedMs": 4002,
   "components": {
     "ds_avatar": {
       "stories": {
@@ -344,5 +344,5 @@
     }
   },
   "coverage": "all",
-  "sha": "606afee5faf54023c071346ddc339f976f96b4c9"
+  "sha": "9a4b3f4931e69f35cac8034d0e90bfd648718609"
 }
