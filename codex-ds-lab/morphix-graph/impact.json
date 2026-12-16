@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "baseAvailable": true,
+  "maxDepth": 3,
+  "changed": [
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarness",
+      "name": "_NoticeHarness",
+      "kind": "widget",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "name": "_NoticeHarnessState",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsNoticeHarness",
+      "name": "dsNoticeHarness",
+      "kind": "story",
+      "change": "added",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "ds_notice"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideDark",
+      "name": "tideDark",
+      "kind": "theme",
+      "change": "added",
+      "file": "lib/src/morphix/themes.dart",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
+      "name": "tideLight",
+      "kind": "theme",
+      "change": "added",
+      "file": "lib/src/morphix/themes.dart",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "name": "ParcelTrackingPage",
+      "kind": "widget",
+      "change": "added",
+      "file": "lib/src/pages/parcel_tracking_page.dart",
+      "component": "parcel_tracking_page"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_FakeParcelRepository",
+      "name": "_FakeParcelRepository",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/pages/parcel_tracking_page.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_JourneyPage",
+      "name": "_JourneyPage",
+      "kind": "widget",
+      "change": "added",
+      "file": "lib/src/pages/parcel_tracking_page.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_Parcel",
+      "name": "_Parcel",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/pages/parcel_tracking_page.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "name": "buildDsTheme",
+      "kind": "theme",
+      "change": "modified",
+      "file": "lib/src/theme/ds_theme.dart",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsComponentTokens",
+      "name": "DsComponentTokens",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/theme/ds_tokens.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsDensity",
+      "name": "DsDensity",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/theme/ds_tokens.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsPrimitiveTokens",
+      "name": "DsPrimitiveTokens",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/theme/ds_tokens.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsSemanticColors",
+      "name": "DsSemanticColors",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/theme/ds_tokens.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTheme",
+      "name": "DsTheme",
+      "kind": "widget",
+      "change": "added",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "component": "ds_theme"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "name": "DsTokens",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/theme/ds_tokens.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "name": "DsBrand",
+      "kind": "symbol",
+      "change": "modified",
+      "file": "lib/src/tokens/ds_brand.dart"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "name": "DsNotice",
+      "kind": "widget",
+      "change": "added",
+      "file": "lib/src/widgets/feedback/ds_notice.dart",
+      "component": "ds_notice"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeIcon",
+      "name": "DsNoticeIcon",
+      "kind": "widget",
+      "change": "added",
+      "file": "lib/src/widgets/feedback/ds_notice.dart",
+      "component": "ds_notice_icon"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "name": "DsNoticeStyle",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/widgets/feedback/ds_notice_style.dart"
+    }
+  ],
+  "dependents": [],
+  "globals": [
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
+      "name": "auroraDark",
+      "reason": "dependent",
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_theme",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraLight",
+      "name": "auroraLight",
+      "reason": "dependent",
+      "path": [
+        "auroraLight",
+        "DsBrand"
+      ],
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_theme",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#emberDark",
+      "name": "emberDark",
+      "reason": "dependent",
+      "path": [
+        "emberDark",
+        "DsBrand"
+      ],
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_theme",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#emberLight",
+      "name": "emberLight",
+      "reason": "dependent",
+      "path": [
+        "emberLight",
+        "DsBrand"
+      ],
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_theme",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideDark",
+      "name": "tideDark",
+      "reason": "changed",
+      "path": [
+        "tideDark"
+      ],
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_theme",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
+      "name": "tideLight",
+      "reason": "changed",
+      "path": [
+        "tideLight"
+      ],
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_theme",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "name": "buildDsTheme",
+      "reason": "changed",
+      "path": [
+        "buildDsTheme"
+      ],
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_theme",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand",
+        "DsDensity",
+        "DsTokens"
+      ]
+    }
+  ],
+  "components": {
+    "banner": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "card": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "danger_button": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "ds_badge": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "ds_banner": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "ds_button": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "ds_card": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "ds_notice": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "DsNotice"
+      ],
+      "depth": 0
+    },
+    "ds_notice_icon": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "DsNoticeIcon"
+      ],
+      "depth": 0
+    },
+    "ds_theme": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "DsTheme"
+      ],
+      "depth": 0
+    },
+    "icon_button": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "order_history_page": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    },
+    "parcel_tracking_page": {
+      "role": "changed",
+      "via": [],
+      "path": [
+        "ParcelTrackingPage"
+      ],
+      "depth": 0
+    },
+    "signup_flow": {
+      "role": "global",
+      "via": [
+        "auroraDark",
+        "auroraLight",
+        "buildDsTheme",
+        "emberDark",
+        "emberLight",
+        "tideDark",
+        "tideLight"
+      ],
+      "path": [
+        "auroraDark",
+        "DsBrand"
+      ],
+      "depth": 1
+    }
+  }
+}

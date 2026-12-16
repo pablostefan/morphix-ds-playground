@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "comparison": "available",
+  "settings": {
+    "width": 600,
+    "narrowWidth": 320,
+    "textScale": 2.0,
+    "longTextLength": 160,
+    "maxCases": 100,
+    "version": 1,
+    "kinds": [
+      "exception",
+      "layout",
+      "overflow"
+    ]
+  },
+  "done": true,
+  "truncated": false,
+  "storiesRun": 14,
+  "casesRun": 119,
+  "elapsedMs": 1998,
+  "components": {
+    "ds_button": {
+      "stories": {
+        "primary": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "existing",
+              "message": "A RenderFlex overflowed by 4172 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
+                }
+              }
+            }
+          ]
+        },
+        "secondary": {
+          "cases": 12,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "existing",
+              "message": "A RenderFlex overflowed by 4172 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
+                }
+              }
+            }
+          ]
+        },
+        "danger": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "existing",
+              "message": "A RenderFlex overflowed by 4172 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
+                }
+              }
+            }
+          ]
+        },
+        "loading": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "existing",
+              "message": "A RenderFlex overflowed by 4196 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
+                }
+              }
+            }
+          ]
+        },
+        "disabled": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "existing",
+              "message": "A RenderFlex overflowed by 4172 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
+                }
+              }
+            }
+          ]
+        },
+        "playground": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "existing",
+              "message": "A RenderFlex overflowed by 4172 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum"
+                }
+              }
+            }
+          ]
+        },
+        "icone": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "danger_factory": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_notice": {
+      "stories": {
+        "default": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "inverted": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "composicao_e_densidade": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "parcel_tracking_page": {
+      "stories": {
+        "default": {
+          "cases": 5,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "new",
+              "message": "A RenderFlex overflowed by 129 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 1,
+              "example": {
+                "label": "narrow + large text",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {}
+              }
+            }
+          ]
+        },
+        "playground": {
+          "cases": 5,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "status": "new",
+              "message": "A RenderFlex overflowed by 129 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/actions/ds_button.dart:49",
+              "cases": 1,
+              "example": {
+                "label": "narrow + large text",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {}
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

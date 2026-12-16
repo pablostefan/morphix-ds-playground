@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "number": "27",
+  "title": "Amplia o playground com temas reativos, avisos e rastreamento",
+  "branch": "codex/ds-lab",
+  "branchSlug": "codex-ds-lab",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "a79269145311",
+  "baseSha": "3b57fb6c27c3",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/27",
+  "updatedAt": "2026-12-16T01:00:48Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "global_change"
+    ]
+  },
+  "summary": {
+    "changedComponents": 3,
+    "internalImpacted": 9,
+    "pagesImpacted": 3,
+    "tokensChanged": 0,
+    "nonComponentFiles": 12,
+    "visuallyChanged": 3,
+    "a11yFindings": 0,
+    "fuzzFindings": 8,
+    "globalChange": true
+  },
+  "changedComponents": [
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "category": "Actions",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.86,
+      "explainHeadline": "extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+6 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "added",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "New component",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "added",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "New component",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage"
+    }
+  ],
+  "impacted": [],
+  "globals": [
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
+      "name": "auroraDark",
+      "reason": "dependent",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraLight",
+      "name": "auroraLight",
+      "reason": "dependent",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#emberDark",
+      "name": "emberDark",
+      "reason": "dependent",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#emberLight",
+      "name": "emberLight",
+      "reason": "dependent",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideDark",
+      "name": "tideDark",
+      "reason": "changed",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
+      "name": "tideLight",
+      "reason": "changed",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand"
+      ]
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "name": "buildDsTheme",
+      "reason": "changed",
+      "components": [
+        "banner",
+        "card",
+        "danger_button",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsBrand",
+        "DsDensity",
+        "DsTokens"
+      ]
+    }
+  ],
+  "nonComponentFiles": [
+    "README.md",
+    "docs/PLAYGROUND_EVOLUTION.md",
+    "lib/morphix_ds_playground.dart",
+    "lib/src/morphix/themes.dart",
+    "lib/src/theme/ds_theme.dart",
+    "lib/src/theme/ds_tokens.dart",
+    "lib/src/tokens/ds_brand.dart",
+    "lib/src/widgets/feedback/ds_notice_style.dart",
+    "lib/src/widgets/feedback/ds_notice_variant.inc",
+    "test/ds_notice_test.dart",
+    "test/ds_theme_test.dart",
+    "test/parcel_tracking_page_test.dart"
+  ],
+  "externalImpact": null
+}
