@@ -31,7 +31,8 @@ class DsAvatar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return CircleAvatar(
+    final label = name.trim();
+    final avatar = CircleAvatar(
       radius: size.dimension / 2,
       backgroundImage: image,
       backgroundColor: Theme.of(context).colorScheme.primaryContainer,
@@ -40,5 +41,7 @@ class DsAvatar extends StatelessWidget {
           ? Text(_initials, style: TextStyle(fontSize: size.dimension / 3))
           : null,
     );
+    if (label.isEmpty) return avatar;
+    return Semantics(label: label, excludeSemantics: true, child: avatar);
   }
 }

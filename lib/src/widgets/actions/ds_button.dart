@@ -68,7 +68,7 @@ class DsButton extends StatelessWidget {
           leading!,
         if (loading || icon != null || leading != null)
           const SizedBox(width: DsSpacing.sm),
-        Text(label),
+        Flexible(child: Text(label)),
       ],
     );
     final enabled = loading ? null : onPressed;

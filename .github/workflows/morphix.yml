@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+    tags:
+      - 'v*-rc.*'
   pull_request:
     types: [opened, synchronize, reopened, closed, labeled, unlabeled]
   issue_comment:
@@ -108,7 +110,7 @@ jobs:
         with:
           name: morphix-analytics
           path: build/morphix
-      - run: dart run morphix ci run --config morphix.yaml --studio-ref codex/governance-trends
+      - run: dart run morphix ci run --config morphix.yaml --studio-ref main
         env:
           MORPHIX_PUBLISH_GOVERNANCE: ${{ steps.governance.outcome == 'success' }}
           MORPHIX_PUBLISH_ANALYTICS: ${{ steps.analytics.outcome == 'success' }}
