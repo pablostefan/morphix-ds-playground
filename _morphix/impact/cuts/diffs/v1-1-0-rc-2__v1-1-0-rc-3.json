@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "fuzz": {
+    "comparison": "available",
+    "storiesRun": 36,
+    "casesRun": 314,
+    "findings": [
+      {
+        "component": "ds_button",
+        "story": "primary",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "secondary",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "danger",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "loading",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "disabled",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "ds_button",
+        "story": "playground",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "banner",
+        "story": "claro",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "banner",
+        "story": "escuro",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "card",
+        "story": "cartao",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "danger_button",
+        "story": "acao_destrutiva",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "order_history_page",
+        "story": "default",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "order_history_page",
+        "story": "default",
+        "kind": "overflow",
+        "status": "existing"
+      },
+      {
+        "component": "signup_flow",
+        "story": "default",
+        "kind": "overflow",
+        "status": "existing"
+      }
+    ]
+  },
+  "generatedAt": "2026-12-16T00:46:49Z",
+  "from": {
+    "id": "v1-1-0-rc-2",
+    "label": "v1.1.0-rc.2",
+    "ref": "v1.1.0-rc.2",
+    "sha": "63c07b463dc15362e0a14dc9739ebaca58ace4b3"
+  },
+  "to": {
+    "id": "v1-1-0-rc-3",
+    "label": "v1.1.0-rc.3",
+    "ref": "v1.1.0-rc.3",
+    "sha": "3b57fb6c27c3c93d316a572c19d6bf1d835ca95a"
+  },
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "global_change"
+    ]
+  },
+  "summary": {
+    "commitsCount": 1,
+    "prsCount": 1,
+    "authorsCount": 1,
+    "componentsAdded": 0,
+    "componentsModified": 5,
+    "componentsRemoved": 0,
+    "tokensChanged": 1,
+    "internalImpacted": 1,
+    "pagesImpacted": 2,
+    "globalChange": true
+  },
+  "prs": [
+    {
+      "number": "26",
+      "title": "Ajustar o raio médio compartilhado de 10 para 12",
+      "author": "pablostefan",
+      "risk": "high",
+      "changedCount": 5,
+      "impactedCount": 9,
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/26"
+    }
+  ],
+  "components": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": [
+        "26"
+      ]
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": [
+        "26"
+      ]
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": [
+        "26"
+      ]
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": [
+        "26"
+      ]
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "change": "modified",
+      "impactedCount": 0,
+      "prs": [
+        "26"
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "name": "DsRadius",
+      "change": "modified",
+      "impactedCount": 1
+    }
+  ],
+  "impacted": [
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "depth": 1,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "Ds Badge",
+        "DsRadius"
+      ]
+    }
+  ],
+  "globals": [],
+  "nonComponentFilesCount": 1,
+  "historyAvailable": true,
+  "a11y": {
+    "scope": "target",
+    "stories": 72,
+    "failedStories": 0,
+    "findings": 2,
+    "byKind": {
+      "offscreen": 2
+    },
+    "details": [
+      {
+        "component": "banner",
+        "story": "claro",
+        "textScale": 2.0,
+        "failed": false,
+        "findings": [
+          {
+            "kind": "offscreen",
+            "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
+            "positions": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "component": "banner",
+        "story": "escuro",
+        "textScale": 2.0,
+        "failed": false,
+        "findings": [
+          {
+            "kind": "offscreen",
+            "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
+            "positions": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
