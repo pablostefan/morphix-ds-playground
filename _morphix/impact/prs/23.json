@@ -6,13 +6,13 @@
   "branchSlug": "codex-limits-banner-test",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "closed",
   "sha": "ba904a85e608",
   "baseSha": "15e21a12a523",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/23",
-  "updatedAt": "2026-12-15T21:59:56Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-16T02:30:46Z",
+  "closedAt": "2026-12-16T02:30:46Z",
+  "previewAvailable": false,
   "risk": {
     "level": "medium",
     "reasons": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:30:41Z",
+  "generatedAt": "2026-12-16T02:30:46Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -8,13 +8,6 @@
       "shortSha": "9a4b3f4931e6",
       "builtAt": "2026-12-16T02:18:58Z",
       "componentCount": 14
-    },
-    {
-      "slug": "codex-limits-banner-test",
-      "branch": "codex/limits-banner-test",
-      "shortSha": "ba904a85e608",
-      "builtAt": "2026-12-15T21:56:56Z",
-      "componentCount": 12
     },
     {
       "slug": "codex-test-latest-morphix",
