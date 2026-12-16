@@ -2,6 +2,8 @@ name: checkout
 description: Módulo Flutter de uma equipe consumidora do design system.
 publish_to: none
 
+resolution: workspace
+
 environment:
   sdk: ^3.11.0
 
