@@ -374,6 +374,55 @@
       ]
     },
     {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "description": "Uma mensagem curta para acompanhar uma tarefa.",
+      "category": "Feedback",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/widgets/feedback/ds_notice.dart"
+      ],
+      "previewFiles": [
+        "lib/src/morphix/stories.dart"
+      ],
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Tudo pronto para continuar.",
+            "inverted": false,
+            "showIcon": true
+          }
+        },
+        {
+          "id": "inverted",
+          "name": "Inverted",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Tudo pronto para continuar.",
+            "inverted": true,
+            "showIcon": true
+          }
+        },
+        {
+          "id": "composicao_e_densidade",
+          "name": "Composicao e densidade",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
+        }
+      ]
+    },
+    {
       "id": "ds_text_field",
       "title": "Ds Text Field",
       "description": "Campo de texto com rotulo e mensagem de erro.",
@@ -473,6 +522,39 @@
       ]
     },
     {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "description": "A deterministic example of data, a feature flag, and navigation.",
+      "category": "Pages",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/pages/parcel_tracking_page.dart"
+      ],
+      "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "showDeliveryNote": true
+          }
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
+        }
+      ]
+    },
+    {
       "id": "signup_flow",
       "title": "Signup Flow",
       "description": "A small registration flow with editable details, review, and completion.",
@@ -502,8 +584,8 @@
   "build": {
     "branch": "main",
     "branchSlug": "main",
-    "sha": "3b57fb6c27c3c93d316a572c19d6bf1d835ca95a",
-    "shortSha": "3b57fb6c27c3",
-    "builtAt": "2026-12-16T00:46:32Z"
+    "sha": "aad65d20128a8c70cb363d30f6b9c7fbc2045c67",
+    "shortSha": "aad65d20128a",
+    "builtAt": "2026-12-16T01:14:50Z"
   }
 }

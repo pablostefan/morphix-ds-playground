@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T00:46:55Z",
+  "generatedAt": "2026-12-16T01:15:14Z",
   "branch": "main",
-  "sha": "3b57fb6c27c3",
+  "sha": "aad65d20128a",
   "counts": {
-    "components": 10,
+    "components": 11,
     "tokens": 2,
-    "pages": 2,
+    "pages": 3,
     "consumers": 0
   },
   "items": [
@@ -64,7 +64,7 @@
       "documented": true,
       "hasPreview": true,
       "storyCount": 6,
-      "dependentsCount": 2,
+      "dependentsCount": 3,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
     },
     {
@@ -88,7 +88,7 @@
       "documented": true,
       "hasPreview": true,
       "storyCount": 8,
-      "dependentsCount": 2,
+      "dependentsCount": 3,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
     },
     {
@@ -100,8 +100,20 @@
       "documented": true,
       "hasPreview": true,
       "storyCount": 2,
-      "dependentsCount": 2,
+      "dependentsCount": 3,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard"
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Feedback",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 4,
+      "dependentsCount": 1,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
     },
     {
       "id": "ds_text_field",
@@ -139,6 +151,18 @@
       "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
     },
     {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "package": "morphix_ds_playground",
+      "kind": "page",
+      "category": "Pages",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 2,
+      "dependentsCount": 0,
+      "graphNodeId": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage"
+    },
+    {
       "id": "signup_flow",
       "title": "Signup Flow",
       "package": "morphix_ds_playground",
@@ -157,14 +181,14 @@
       "name": "DsRadius",
       "package": "morphix_ds_playground",
       "file": "lib/src/tokens/ds_spacing.dart",
-      "dependentsCount": 4
+      "dependentsCount": 7
     },
     {
       "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
       "name": "DsSpacing",
       "package": "morphix_ds_playground",
       "file": "lib/src/tokens/ds_spacing.dart",
-      "dependentsCount": 6
+      "dependentsCount": 9
     }
   ]
 }
