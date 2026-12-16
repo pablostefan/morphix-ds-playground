@@ -129,6 +129,14 @@
       "file": "lib/src/tokens/ds_brand.dart"
     },
     {
+      "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "name": "DsButton",
+      "kind": "widget",
+      "change": "modified",
+      "file": "lib/src/widgets/actions/ds_button.dart",
+      "component": "ds_button"
+    },
+    {
       "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
       "name": "DsNotice",
       "kind": "widget",
@@ -152,7 +160,114 @@
       "file": "lib/src/widgets/feedback/ds_notice_style.dart"
     }
   ],
-  "dependents": [],
+  "dependents": [
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
+      "name": "dangerButtonPreview",
+      "kind": "story",
+      "component": "danger_button",
+      "depth": 1,
+      "path": [
+        "dangerButtonPreview",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview",
+      "name": "iconButtonPreview",
+      "kind": "story",
+      "component": "icon_button",
+      "depth": 1,
+      "path": [
+        "iconButtonPreview",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonDanger",
+      "name": "dsButtonDanger",
+      "kind": "story",
+      "component": "ds_button",
+      "depth": 1,
+      "path": [
+        "dsButtonDanger",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonIcon",
+      "name": "dsButtonIcon",
+      "kind": "story",
+      "component": "ds_button",
+      "depth": 1,
+      "path": [
+        "dsButtonIcon",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "name": "OrderHistoryPage",
+      "kind": "widget",
+      "component": "order_history_page",
+      "depth": 1,
+      "path": [
+        "OrderHistoryPage",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "name": "_SignupFlowState",
+      "kind": "symbol",
+      "component": "signup_flow",
+      "depth": 1,
+      "path": [
+        "_SignupFlowState",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
+      "name": "SignupFlow",
+      "kind": "widget",
+      "component": "signup_flow",
+      "depth": 2,
+      "path": [
+        "SignupFlow",
+        "_SignupFlowState",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    }
+  ],
   "globals": [
     {
       "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
@@ -379,19 +494,13 @@
       "depth": 1
     },
     "danger_button": {
-      "role": "global",
+      "role": "dependent",
       "via": [
-        "auroraDark",
-        "auroraLight",
-        "buildDsTheme",
-        "emberDark",
-        "emberLight",
-        "tideDark",
-        "tideLight"
+        "ds_button"
       ],
       "path": [
-        "auroraDark",
-        "DsBrand"
+        "dangerButtonPreview",
+        "DsButton"
       ],
       "depth": 1
     },
@@ -430,21 +539,12 @@
       "depth": 1
     },
     "ds_button": {
-      "role": "global",
-      "via": [
-        "auroraDark",
-        "auroraLight",
-        "buildDsTheme",
-        "emberDark",
-        "emberLight",
-        "tideDark",
-        "tideLight"
-      ],
+      "role": "changed",
+      "via": [],
       "path": [
-        "auroraDark",
-        "DsBrand"
+        "DsButton"
       ],
-      "depth": 1
+      "depth": 0
     },
     "ds_card": {
       "role": "global",
@@ -488,36 +588,24 @@
       "depth": 0
     },
     "icon_button": {
-      "role": "global",
+      "role": "dependent",
       "via": [
-        "auroraDark",
-        "auroraLight",
-        "buildDsTheme",
-        "emberDark",
-        "emberLight",
-        "tideDark",
-        "tideLight"
+        "ds_button"
       ],
       "path": [
-        "auroraDark",
-        "DsBrand"
+        "iconButtonPreview",
+        "DsButton"
       ],
       "depth": 1
     },
     "order_history_page": {
-      "role": "global",
+      "role": "dependent",
       "via": [
-        "auroraDark",
-        "auroraLight",
-        "buildDsTheme",
-        "emberDark",
-        "emberLight",
-        "tideDark",
-        "tideLight"
+        "ds_button"
       ],
       "path": [
-        "auroraDark",
-        "DsBrand"
+        "OrderHistoryPage",
+        "DsButton"
       ],
       "depth": 1
     },
@@ -530,19 +618,13 @@
       "depth": 0
     },
     "signup_flow": {
-      "role": "global",
+      "role": "dependent",
       "via": [
-        "auroraDark",
-        "auroraLight",
-        "buildDsTheme",
-        "emberDark",
-        "emberLight",
-        "tideDark",
-        "tideLight"
+        "ds_button"
       ],
       "path": [
-        "auroraDark",
-        "DsBrand"
+        "_SignupFlowState",
+        "DsButton"
       ],
       "depth": 1
     }

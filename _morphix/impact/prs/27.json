@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "a79269145311",
+  "sha": "230c991bd81e",
   "baseSha": "3b57fb6c27c3",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/27",
-  "updatedAt": "2026-12-16T01:00:48Z",
+  "updatedAt": "2026-12-16T01:10:16Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -24,10 +24,10 @@
     "internalImpacted": 9,
     "pagesImpacted": 3,
     "tokensChanged": 0,
-    "nonComponentFiles": 12,
+    "nonComponentFiles": 13,
     "visuallyChanged": 3,
     "a11yFindings": 0,
-    "fuzzFindings": 8,
+    "fuzzFindings": 0,
     "globalChange": true
   },
   "changedComponents": [
@@ -37,10 +37,10 @@
       "kind": "component",
       "category": "Actions",
       "change": "modified",
-      "impactedCount": 0,
+      "impactedCount": 4,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 0.86,
-      "explainHeadline": "extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+6 more)",
+      "maxVisualDiffPercent": 0.57,
+      "explainHeadline": "extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+7 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
     },
     {
@@ -68,7 +68,68 @@
       "graphNodeId": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage"
     }
   ],
-  "impacted": [],
+  "impacted": [
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "dangerButtonPreview",
+        "DsButton"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "iconButtonPreview",
+        "DsButton"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "OrderHistoryPage",
+        "DsButton"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "_SignupFlowState",
+        "DsButton"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    }
+  ],
   "globals": [
     {
       "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
@@ -230,6 +291,7 @@
   "nonComponentFiles": [
     "README.md",
     "docs/PLAYGROUND_EVOLUTION.md",
+    "docs/button-overflow-regression.md",
     "lib/morphix_ds_playground.dart",
     "lib/src/morphix/themes.dart",
     "lib/src/theme/ds_theme.dart",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "a79269145311aa88f7ed22bd93c64a7bb1ceb630",
+  "sha": "230c991bd81eb87b60527c3e075576831de2bfb3",
   "baseSha": "3b57fb6c27c3c93d316a572c19d6bf1d835ca95a",
   "axes": {
     "visual": {
@@ -12,8 +12,8 @@
     },
     "impact": {
       "enabled": true,
-      "changed": 20,
-      "dependents": 0,
+      "changed": 21,
+      "dependents": 4,
       "global": true,
       "baseAvailable": true,
       "visuallyConfirmed": 3,
@@ -27,17 +27,17 @@
     "explain": {
       "enabled": true,
       "mode": "deterministic",
-      "components": 3
+      "components": 7
     },
     "fuzz": {
       "enabled": true,
-      "components": 2,
-      "findings": 8,
-      "overflow": 8,
+      "components": 0,
+      "findings": 0,
+      "overflow": 0,
       "layout": 0,
       "exception": 0,
       "comparison": "available",
-      "newFindings": 2,
+      "newFindings": 0,
       "storiesRun": 14,
       "casesRun": 119,
       "truncated": false,
@@ -58,42 +58,32 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 0.86
+        "maxContentDiffPercent": 0.57
       },
       "impact": {
-        "role": "global",
-        "via": [
-          "auroraDark",
-          "auroraLight",
-          "buildDsTheme",
-          "emberDark",
-          "emberLight",
-          "tideDark",
-          "tideLight"
-        ],
+        "role": "changed",
+        "via": [],
         "path": [
-          "auroraDark",
-          "DsBrand"
+          "DsButton"
         ],
-        "depth": 1,
+        "depth": 0,
+        "dependents": [
+          "danger_button",
+          "icon_button",
+          "order_history_page",
+          "signup_flow"
+        ],
         "visual": "changed"
       },
       "explain": {
         "verdict": "unknown",
         "confidence": "high",
-        "headline": "extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+6 more)",
+        "headline": "extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+7 more)",
         "reasons": [
           "structural_change"
         ]
       },
-      "figma": null,
-      "fuzz": {
-        "findings": 6,
-        "kinds": [
-          "overflow"
-        ],
-        "headline": "A RenderFlex overflowed by 4172 pixels on the right. (ds_button.dart:49) · primary · stress · 320 px · 2x"
-      }
+      "figma": null
     },
     "ds_notice": {
       "change": "added",
@@ -145,14 +135,7 @@
           "component_added"
         ]
       },
-      "figma": null,
-      "fuzz": {
-        "findings": 2,
-        "kinds": [
-          "overflow"
-        ],
-        "headline": "A RenderFlex overflowed by 129 pixels on the right. (ds_button.dart:49) · default · narrow + large text · 320 px · 2x"
-      }
+      "figma": null
     },
     "banner": {
       "visual": {
@@ -212,24 +195,25 @@
         "maxContentDiffPercent": 0
       },
       "impact": {
-        "role": "global",
+        "role": "dependent",
         "via": [
-          "auroraDark",
-          "auroraLight",
-          "buildDsTheme",
-          "emberDark",
-          "emberLight",
-          "tideDark",
-          "tideLight"
+          "ds_button"
         ],
         "path": [
-          "auroraDark",
-          "DsBrand"
+          "dangerButtonPreview",
+          "DsButton"
         ],
         "depth": 1,
         "visual": "same"
       },
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+4 more)",
+        "reasons": [
+          "dependent_no_pixels"
+        ]
+      },
       "figma": null
     },
     "ds_badge": {
@@ -316,24 +300,25 @@
         "maxContentDiffPercent": 0
       },
       "impact": {
-        "role": "global",
+        "role": "dependent",
         "via": [
-          "auroraDark",
-          "auroraLight",
-          "buildDsTheme",
-          "emberDark",
-          "emberLight",
-          "tideDark",
-          "tideLight"
+          "ds_button"
         ],
         "path": [
-          "auroraDark",
-          "DsBrand"
+          "iconButtonPreview",
+          "DsButton"
         ],
         "depth": 1,
         "visual": "same"
       },
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+4 more)",
+        "reasons": [
+          "dependent_no_pixels"
+        ]
+      },
       "figma": null
     },
     "order_history_page": {
@@ -342,24 +327,25 @@
         "maxContentDiffPercent": 0
       },
       "impact": {
-        "role": "global",
+        "role": "dependent",
         "via": [
-          "auroraDark",
-          "auroraLight",
-          "buildDsTheme",
-          "emberDark",
-          "emberLight",
-          "tideDark",
-          "tideLight"
+          "ds_button"
         ],
         "path": [
-          "auroraDark",
-          "DsBrand"
+          "OrderHistoryPage",
+          "DsButton"
         ],
         "depth": 1,
         "visual": "same"
       },
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+4 more)",
+        "reasons": [
+          "dependent_no_pixels"
+        ]
+      },
       "figma": null
     },
     "signup_flow": {
@@ -368,24 +354,25 @@
         "maxContentDiffPercent": 0
       },
       "impact": {
-        "role": "global",
+        "role": "dependent",
         "via": [
-          "auroraDark",
-          "auroraLight",
-          "buildDsTheme",
-          "emberDark",
-          "emberLight",
-          "tideDark",
-          "tideLight"
+          "ds_button"
         ],
         "path": [
-          "auroraDark",
-          "DsBrand"
+          "_SignupFlowState",
+          "DsButton"
         ],
         "depth": 1,
         "visual": "same"
       },
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: extensions added: [DsTokens.resolve(brand, brightness: brightness, density: density)] in ds_theme.dart:19 (+4 more)",
+        "reasons": [
+          "dependent_no_pixels"
+        ]
+      },
       "figma": null
     }
   }
