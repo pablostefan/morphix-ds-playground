@@ -20,3 +20,9 @@ ThemeData emberLight() => buildDsTheme(DsBrand.ember);
 @MorphixTheme(name: 'Ember', dark: true)
 ThemeData emberDark() =>
     buildDsTheme(DsBrand.ember, brightness: Brightness.dark);
+
+@MorphixTheme(name: 'Tide')
+ThemeData tideLight() => buildDsTheme(DsBrand.tide);
+
+@MorphixTheme(name: 'Tide', dark: true)
+ThemeData tideDark() => buildDsTheme(DsBrand.tide, brightness: Brightness.dark);
