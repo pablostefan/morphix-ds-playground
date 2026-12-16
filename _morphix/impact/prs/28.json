@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "number": "28",
+  "title": "Habilita o seletor de variante de Ds Notice no catálogo",
+  "branch": "codex/notice-variant",
+  "branchSlug": "codex-notice-variant",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "0f2d52c74f53",
+  "baseSha": "aad65d20128a",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/28",
+  "updatedAt": "2026-12-16T01:51:47Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "changed_components",
+      "visual_changes"
+    ]
+  },
+  "summary": {
+    "changedComponents": 1,
+    "internalImpacted": 2,
+    "pagesImpacted": 1,
+    "tokensChanged": 0,
+    "nonComponentFiles": 3,
+    "visuallyChanged": 1,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "Code changed in ds_notice.dart, ds_notice_variant.dart",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
+    }
+  ],
+  "impacted": [
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "DsNoticeVariant"
+      ],
+      "chain": [
+        "DsNotice",
+        "DsNoticeVariant"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "DsNoticeVariant"
+      ],
+      "chain": [
+        "ParcelTrackingPage",
+        "DsNoticeVariant"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    }
+  ],
+  "globals": [],
+  "nonComponentFiles": [
+    "docs/PLAYGROUND_EVOLUTION.md",
+    "lib/src/widgets/feedback/ds_notice_variant.dart",
+    "pubspec.yaml"
+  ],
+  "externalImpact": null
+}

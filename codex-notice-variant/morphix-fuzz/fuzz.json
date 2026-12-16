@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "comparison": "available",
+  "settings": {
+    "width": 600,
+    "narrowWidth": 320,
+    "textScale": 2.0,
+    "longTextLength": 160,
+    "maxCases": 100,
+    "version": 1,
+    "kinds": [
+      "exception",
+      "layout",
+      "overflow"
+    ]
+  },
+  "done": true,
+  "truncated": false,
+  "storiesRun": 5,
+  "casesRun": 48,
+  "elapsedMs": 898,
+  "components": {
+    "ds_notice": {
+      "stories": {
+        "neutral": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "highlighted": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "inverted": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "composicao_e_densidade": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    }
+  }
+}

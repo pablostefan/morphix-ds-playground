@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "baseAvailable": true,
+  "maxDepth": 3,
+  "changed": [
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "name": "DsNoticeVariant",
+      "kind": "symbol",
+      "change": "added",
+      "file": "lib/src/widgets/feedback/ds_notice_variant.dart"
+    }
+  ],
+  "dependents": [
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "name": "_NoticeHarnessState",
+      "kind": "symbol",
+      "depth": 1,
+      "path": [
+        "_NoticeHarnessState",
+        "DsNoticeVariant"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "name": "ParcelTrackingPage",
+      "kind": "widget",
+      "component": "parcel_tracking_page",
+      "depth": 1,
+      "path": [
+        "ParcelTrackingPage",
+        "DsNoticeVariant"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "name": "DsNotice",
+      "kind": "widget",
+      "component": "ds_notice",
+      "depth": 1,
+      "path": [
+        "DsNotice",
+        "DsNoticeVariant"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeIcon",
+      "name": "DsNoticeIcon",
+      "kind": "widget",
+      "component": "ds_notice_icon",
+      "depth": 1,
+      "path": [
+        "DsNoticeIcon",
+        "DsNoticeVariant"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "name": "DsNoticeStyle",
+      "kind": "symbol",
+      "depth": 1,
+      "path": [
+        "DsNoticeStyle",
+        "DsNoticeVariant"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarness",
+      "name": "_NoticeHarness",
+      "kind": "widget",
+      "depth": 2,
+      "path": [
+        "_NoticeHarness",
+        "_NoticeHarnessState",
+        "DsNoticeVariant"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsNoticeHarness",
+      "name": "dsNoticeHarness",
+      "kind": "story",
+      "component": "ds_notice",
+      "depth": 3,
+      "path": [
+        "dsNoticeHarness",
+        "_NoticeHarness",
+        "_NoticeHarnessState",
+        "DsNoticeVariant"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant"
+      ],
+      "uncertain": false
+    }
+  ],
+  "globals": [],
+  "components": {
+    "ds_notice": {
+      "role": "dependent",
+      "via": [
+        "DsNoticeVariant"
+      ],
+      "path": [
+        "DsNotice",
+        "DsNoticeVariant"
+      ],
+      "depth": 1
+    },
+    "ds_notice_icon": {
+      "role": "dependent",
+      "via": [
+        "DsNoticeVariant"
+      ],
+      "path": [
+        "DsNoticeIcon",
+        "DsNoticeVariant"
+      ],
+      "depth": 1
+    },
+    "parcel_tracking_page": {
+      "role": "dependent",
+      "via": [
+        "DsNoticeVariant"
+      ],
+      "path": [
+        "ParcelTrackingPage",
+        "DsNoticeVariant"
+      ],
+      "depth": 1
+    }
+  }
+}
