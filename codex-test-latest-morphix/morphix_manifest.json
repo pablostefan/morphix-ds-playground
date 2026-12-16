@@ -434,22 +434,57 @@
     {
       "id": "ds_notice",
       "title": "Ds Notice",
-      "description": "A compact notice for helpful information.",
+      "description": "Uma mensagem curta para acompanhar uma tarefa.",
       "category": "Feedback",
       "tags": [],
       "sourcePaths": [
         "lib/src/widgets/feedback/ds_notice.dart"
       ],
-      "previewFiles": [],
+      "previewFiles": [
+        "lib/src/morphix/stories.dart"
+      ],
       "stories": [
         {
-          "id": "default",
-          "name": "Default",
+          "id": "neutral",
+          "name": "Neutral",
           "defaultDark": false,
           "kind": "variant",
           "args": {
-            "message": "Entrega gratuita para voce!"
+            "message": "Tudo pronto para continuar.",
+            "variant": "neutral",
+            "inverted": false,
+            "showIcon": true
           }
+        },
+        {
+          "id": "highlighted",
+          "name": "Highlighted",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Tudo pronto para continuar.",
+            "variant": "highlighted",
+            "inverted": false,
+            "showIcon": true
+          }
+        },
+        {
+          "id": "inverted",
+          "name": "Inverted",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Tudo pronto para continuar.",
+            "variant": "neutral",
+            "inverted": true,
+            "showIcon": true
+          }
+        },
+        {
+          "id": "composicao_e_densidade",
+          "name": "Composicao e densidade",
+          "defaultDark": false,
+          "kind": "example"
         },
         {
           "id": "playground",
@@ -559,6 +594,39 @@
       ]
     },
     {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "description": "A deterministic example of data, a feature flag, and navigation.",
+      "category": "Pages",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/pages/parcel_tracking_page.dart"
+      ],
+      "previewFiles": [],
+      "kind": "page",
+      "viewport": {
+        "width": 390.0,
+        "height": 844.0
+      },
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "showDeliveryNote": true
+          }
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
+        }
+      ]
+    },
+    {
       "id": "signup_flow",
       "title": "Signup Flow",
       "description": "A small registration flow with editable details, review, and completion.",
@@ -588,8 +656,8 @@
   "build": {
     "branch": "codex/test-latest-morphix",
     "branchSlug": "codex-test-latest-morphix",
-    "sha": "5bc14797c92d0c371f427bebfcd558a16584deb2",
-    "shortSha": "5bc14797c92d",
-    "builtAt": "2026-12-15T19:22:25Z"
+    "sha": "8a940ec8d77c4ee6f77a600a8340d50ab8aa31fb",
+    "shortSha": "8a940ec8d77c",
+    "builtAt": "2026-12-16T02:35:39Z"
   }
 }

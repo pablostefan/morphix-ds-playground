@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "sha": "5bc14797c92d0c371f427bebfcd558a16584deb2",
-  "baseSha": "249f5e293a30eee13c5b8e67b706f07e7daca331",
+  "sha": "8a940ec8d77c4ee6f77a600a8340d50ab8aa31fb",
+  "baseSha": "9a4b3f4931e69f35cac8034d0e90bfd648718609",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 12,
-      "changedStories": 34,
-      "totalStories": 44,
+      "changedStories": 30,
+      "totalStories": 49,
       "maxPercent": 100.0
     },
     "impact": {
       "enabled": true,
       "changed": 19,
-      "dependents": 3,
-      "global": false,
+      "dependents": 5,
+      "global": true,
       "baseAvailable": true,
       "visuallyConfirmed": 12,
-      "visuallySame": 2,
+      "visuallySame": 3,
       "unverified": 0,
       "unexpected": 0
     },
@@ -27,24 +27,26 @@
     "explain": {
       "enabled": true,
       "mode": "deterministic",
-      "components": 14
+      "components": 15
     },
     "fuzz": {
       "enabled": true,
-      "components": 2,
-      "findings": 7,
-      "overflow": 7,
+      "components": 3,
+      "findings": 4,
+      "overflow": 4,
       "layout": 0,
       "exception": 0,
-      "storiesRun": 30,
-      "casesRun": 299,
-      "truncated": true,
+      "comparison": "available",
+      "newFindings": 0,
+      "storiesRun": 49,
+      "casesRun": 397,
+      "truncated": false,
       "blocking": 0
     },
     "a11y": {
       "enabled": true,
-      "findings": 14,
-      "newFindings": 12,
+      "findings": 15,
+      "newFindings": 13,
       "readingChanges": 6,
       "components": 4,
       "baseAvailable": true,
@@ -56,7 +58,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 5.24
+        "maxContentDiffPercent": 5.23
       },
       "impact": {
         "role": "dependent",
@@ -73,12 +75,19 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)",
         "reasons": [
           "literal_explains"
         ]
       },
-      "figma": null
+      "figma": null,
+      "fuzz": {
+        "findings": 2,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 173 pixels on the right. (ds_banner.dart:41) · claro · narrow + large text · 320 px · 2x"
+      }
     },
     "card": {
       "change": "modified",
@@ -99,12 +108,19 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)",
         "reasons": [
           "literal_explains"
         ]
       },
       "figma": null,
+      "fuzz": {
+        "findings": 1,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 84 pixels on the bottom. (ds_card.dart:30) · cartao · narrow + large text · 320 px · 2x"
+      },
       "a11y": {
         "findings": 0,
         "newFindings": 0,
@@ -137,16 +153,9 @@
         ]
       },
       "figma": null,
-      "fuzz": {
-        "findings": 1,
-        "kinds": [
-          "overflow"
-        ],
-        "headline": "A RenderFlex overflowed by 226 pixels on the right. (ds_button.dart:56) · playground · narrow + large text · 320 px · 2x"
-      },
       "a11y": {
-        "findings": 12,
-        "newFindings": 12,
+        "findings": 13,
+        "newFindings": 13,
         "readingChanges": 0,
         "headline": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text."
       }
@@ -172,7 +181,7 @@
       "explain": {
         "verdict": "unknown",
         "confidence": "high",
-        "headline": "No visual change; code: title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "headline": "No visual change; code: title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)",
         "reasons": [
           "code_no_pixels"
         ]
@@ -198,7 +207,7 @@
       "explain": {
         "verdict": "unknown",
         "confidence": "high",
-        "headline": "No visual change; code: backgroundColor added: Theme.of(context).colorScheme.primaryContainer in ds_avatar.dart:37 (+1 more)",
+        "headline": "No visual change; code: backgroundColor added: Theme.of(context).colorScheme.primaryContainer in ds_avatar.dart:38 (+2 more)",
         "reasons": [
           "code_no_pixels"
         ]
@@ -209,7 +218,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 5.03
+        "maxContentDiffPercent": 3.57
       },
       "impact": {
         "role": "changed",
@@ -218,13 +227,15 @@
           "DsBadge"
         ],
         "depth": 0,
-        "dependents": [],
+        "dependents": [
+          "parcel_tracking_page"
+        ],
         "visual": "changed"
       },
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:53 (+5 more)",
+        "headline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:53 (+6 more)",
         "reasons": [
           "literal_explains"
         ]
@@ -235,7 +246,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 13
+        "maxContentDiffPercent": 12.99
       },
       "impact": {
         "role": "changed",
@@ -252,7 +263,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "color added: scheme.primary in ds_banner.dart:44 (+1 more)",
+        "headline": "color added: scheme.primary in ds_banner.dart:44 (+2 more)",
         "reasons": [
           "literal_explains"
         ]
@@ -263,7 +274,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 16.71
+        "maxContentDiffPercent": 16.69
       },
       "impact": {
         "role": "changed",
@@ -274,26 +285,20 @@
         "depth": 0,
         "dependents": [
           "danger_button",
-          "icon_button"
+          "icon_button",
+          "parcel_tracking_page"
         ],
         "visual": "changed"
       },
       "explain": {
         "verdict": "unknown",
         "confidence": "high",
-        "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+6 more)",
+        "headline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+7 more)",
         "reasons": [
           "structural_change"
         ]
       },
-      "figma": null,
-      "fuzz": {
-        "findings": 6,
-        "kinds": [
-          "overflow"
-        ],
-        "headline": "A RenderFlex overflowed by 4204 pixels on the right. (ds_button.dart:56) · primary · stress · 320 px · 2x"
-      }
+      "figma": null
     },
     "ds_card": {
       "change": "modified",
@@ -308,13 +313,15 @@
           "DsCard"
         ],
         "depth": 0,
-        "dependents": [],
+        "dependents": [
+          "parcel_tracking_page"
+        ],
         "visual": "changed"
       },
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "elevation added: 2 in ds_card.dart:26 (+2 more)",
+        "headline": "elevation added: 2 in ds_card.dart:26 (+3 more)",
         "reasons": [
           "literal_explains"
         ]
@@ -322,27 +329,30 @@
       "figma": null
     },
     "ds_notice": {
-      "change": "added",
+      "change": "modified",
       "visual": {
-        "status": "added",
-        "maxContentDiffPercent": 100
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
       },
       "impact": {
-        "role": "changed",
-        "via": [],
-        "path": [
-          "DsNotice"
+        "role": "dependent",
+        "via": [
+          "DsSpacing"
         ],
-        "depth": 0,
-        "dependents": [],
-        "visual": "changed"
+        "path": [
+          "DsNotice",
+          "DsTokens",
+          "DsSpacing"
+        ],
+        "depth": 2,
+        "visual": "same"
       },
       "explain": {
-        "verdict": "intentional",
+        "verdict": "unknown",
         "confidence": "high",
-        "headline": "New component",
+        "headline": "No visual change; code: added @Story(CheckoutFlow, name: 'Navegar') Widget checkoutFlowNavigate(BuildContext … in stories.dart:19 (+5 more)",
         "reasons": [
-          "component_added"
+          "code_no_pixels"
         ]
       },
       "figma": null
@@ -351,7 +361,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 0.47
+        "maxContentDiffPercent": 0.64
       },
       "impact": {
         "role": "changed",
@@ -377,7 +387,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 16.38
+        "maxContentDiffPercent": 16.36
       },
       "impact": {
         "role": "dependent",
@@ -394,7 +404,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28",
+        "headline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)",
         "reasons": [
           "literal_explains"
         ]
@@ -405,7 +415,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 13.59
+        "maxContentDiffPercent": 13.55
       },
       "impact": {
         "role": "changed",
@@ -420,12 +430,19 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+1 more)",
+        "headline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+2 more)",
         "reasons": [
           "literal_explains"
         ]
       },
       "figma": null,
+      "fuzz": {
+        "findings": 1,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 53 pixels on the right. (order_history_page.dart:45) · default · narrow + large text · 320 px · 2x"
+      },
       "a11y": {
         "findings": 0,
         "newFindings": 0,
@@ -437,7 +454,7 @@
       "change": "modified",
       "visual": {
         "status": "changed",
-        "maxContentDiffPercent": 3.57
+        "maxContentDiffPercent": 3.58
       },
       "impact": {
         "role": "changed",
@@ -452,7 +469,7 @@
       "explain": {
         "verdict": "intentional",
         "confidence": "high",
-        "headline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74",
+        "headline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74 (+1 more)",
         "reasons": [
           "literal_explains"
         ]
@@ -464,6 +481,37 @@
         "readingChanges": 2,
         "headline": "Reading changed: Join us to track your orders and manage your account."
       }
+    },
+    "parcel_tracking_page": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 1.67
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "DsSpacing",
+          "ds_badge",
+          "ds_button",
+          "ds_card"
+        ],
+        "path": [
+          "ParcelTrackingPage",
+          "DsButton"
+        ],
+        "depth": 1,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "added @Deprecated('Use DsSpacing.md instead.') static const double medium = md in ds_spacing.dart:6",
+        "reasons": [
+          "structural_change"
+        ]
+      },
+      "figma": null
     }
   }
 }

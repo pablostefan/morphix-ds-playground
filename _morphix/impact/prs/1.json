@@ -7,30 +7,28 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "5bc14797c92d",
-  "baseSha": "249f5e293a30",
+  "sha": "8a940ec8d77c",
+  "baseSha": "9a4b3f4931e6",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/1",
-  "updatedAt": "2026-12-15T19:25:07Z",
+  "updatedAt": "2026-12-16T02:38:50Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
-    "level": "medium",
+    "level": "high",
     "reasons": [
-      "changed_components",
-      "tokens_changed",
-      "visual_changes"
+      "global_change"
     ]
   },
   "summary": {
-    "changedComponents": 14,
-    "internalImpacted": 3,
-    "pagesImpacted": 3,
+    "changedComponents": 15,
+    "internalImpacted": 5,
+    "pagesImpacted": 4,
     "tokensChanged": 1,
-    "nonComponentFiles": 13,
+    "nonComponentFiles": 16,
     "visuallyChanged": 12,
-    "a11yFindings": 12,
-    "fuzzFindings": 7,
-    "globalChange": false
+    "a11yFindings": 13,
+    "fuzzFindings": 4,
+    "globalChange": true
   },
   "changedComponents": [
     {
@@ -41,8 +39,8 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 5.24,
-      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+      "maxVisualDiffPercent": 5.23,
+      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)"
     },
     {
       "id": "card",
@@ -53,7 +51,7 @@
       "impactedCount": 0,
       "visualStatus": "changed",
       "maxVisualDiffPercent": 0.22,
-      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)"
     },
     {
       "id": "checkout_flow",
@@ -76,7 +74,7 @@
       "impactedCount": 0,
       "visualStatus": "same",
       "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change; code: title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+      "explainHeadline": "No visual change; code: title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)"
     },
     {
       "id": "ds_avatar",
@@ -87,7 +85,7 @@
       "impactedCount": 0,
       "visualStatus": "same",
       "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change; code: backgroundColor added: Theme.of(context).colorScheme.primaryContainer in ds_avatar.dart:37 (+1 more)",
+      "explainHeadline": "No visual change; code: backgroundColor added: Theme.of(context).colorScheme.primaryContainer in ds_avatar.dart:38 (+2 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar"
     },
     {
@@ -96,10 +94,10 @@
       "kind": "component",
       "category": "Display",
       "change": "modified",
-      "impactedCount": 0,
+      "impactedCount": 1,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 5.03,
-      "explainHeadline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:53 (+5 more)",
+      "maxVisualDiffPercent": 3.57,
+      "explainHeadline": "borderRadius DsRadius.pill → DsRadius.md in ds_badge.dart:53 (+6 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
     },
     {
@@ -110,8 +108,8 @@
       "change": "modified",
       "impactedCount": 1,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 13.0,
-      "explainHeadline": "color added: scheme.primary in ds_banner.dart:44 (+1 more)",
+      "maxVisualDiffPercent": 12.99,
+      "explainHeadline": "color added: scheme.primary in ds_banner.dart:44 (+2 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
     },
     {
@@ -120,10 +118,10 @@
       "kind": "component",
       "category": "Actions",
       "change": "modified",
-      "impactedCount": 2,
+      "impactedCount": 3,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 16.71,
-      "explainHeadline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+6 more)",
+      "maxVisualDiffPercent": 16.69,
+      "explainHeadline": "style added: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 28, vert… in ds_button.dart:78 (+7 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
     },
     {
@@ -132,10 +130,10 @@
       "kind": "component",
       "category": "Display",
       "change": "modified",
-      "impactedCount": 0,
+      "impactedCount": 1,
       "visualStatus": "changed",
       "maxVisualDiffPercent": 0.56,
-      "explainHeadline": "elevation added: 2 in ds_card.dart:26 (+2 more)",
+      "explainHeadline": "elevation added: 2 in ds_card.dart:26 (+3 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard"
     },
     {
@@ -143,11 +141,11 @@
       "title": "Ds Notice",
       "kind": "component",
       "category": "Feedback",
-      "change": "added",
+      "change": "modified",
       "impactedCount": 0,
-      "visualStatus": "changed",
-      "maxVisualDiffPercent": 100.0,
-      "explainHeadline": "New component",
+      "visualStatus": "same",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change; code: added @Story(CheckoutFlow, name: 'Navegar') Widget checkoutFlowNavigate(BuildContext … in stories.dart:19 (+5 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
     },
     {
@@ -158,7 +156,7 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 0.47,
+      "maxVisualDiffPercent": 0.64,
       "explainHeadline": "border added: const OutlineInputBorder() in ds_text_field.dart:33",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField"
     },
@@ -170,8 +168,8 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 16.38,
-      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28"
+      "maxVisualDiffPercent": 16.36,
+      "explainHeadline": "title 'Plano Pro' → 'Plano Plus' in native_previews.dart:28 (+1 more)"
     },
     {
       "id": "order_history_page",
@@ -181,9 +179,21 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 13.59,
-      "explainHeadline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+1 more)",
+      "maxVisualDiffPercent": 13.55,
+      "explainHeadline": "'Good afternoon, Ana' → 'Your recent orders, Ana' in order_history_page.dart:31 (+2 more)",
       "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 1.67,
+      "explainHeadline": "added @Deprecated('Use DsSpacing.md instead.') static const double medium = md in ds_spacing.dart:6",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage"
     },
     {
       "id": "signup_flow",
@@ -193,8 +203,8 @@
       "change": "modified",
       "impactedCount": 0,
       "visualStatus": "changed",
-      "maxVisualDiffPercent": 3.57,
-      "explainHeadline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74",
+      "maxVisualDiffPercent": 3.58,
+      "explainHeadline": "message 'Create an account to keep your orders in one place.' → 'Join us to track your orders and manage your account.' in signup_flow.dart:74 (+1 more)",
       "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
     }
   ],
@@ -243,9 +253,68 @@
       ],
       "visualStatus": "changed",
       "uncertain": false
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "DsSpacing",
+        "ds_badge",
+        "ds_button",
+        "ds_card"
+      ],
+      "chain": [
+        "ParcelTrackingPage",
+        "DsButton"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "widget",
+      "depth": 2,
+      "via": [
+        "DsSpacing"
+      ],
+      "chain": [
+        "DsNotice",
+        "DsTokens",
+        "DsSpacing"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
     }
   ],
-  "globals": [],
+  "globals": [
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "name": "buildDsTheme",
+      "reason": "dependent",
+      "components": [
+        "banner",
+        "card",
+        "checkout_flow",
+        "danger_button",
+        "ds_avatar",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsSpacing"
+      ]
+    }
+  ],
   "nonComponentFiles": [
     ".github/workflows/morphix.yml",
     "README.md",
@@ -254,9 +323,12 @@
     "apps/checkout/test/checkout_page_test.dart",
     "lib/morphix_ds_playground.dart",
     "lib/src/tokens/ds_spacing.dart",
+    "morphix-azure.yaml",
+    "morphix.yaml",
     "pubspec.yaml",
     "test/checkout_analytics_test.dart",
     "test/checkout_flow_test.dart",
+    "test/graph_consumers_test.dart",
     "test/regressions/demo_103_test.dart",
     "tool/governance.sh",
     "tool/governance.yaml"

@@ -1,1 +1,1360 @@
-{"schemaVersion":1,"sha":"5bc14797c92d0c371f427bebfcd558a16584deb2","analyzer":"14.7.0","package":"morphix_ds_playground","errors":0,"deprecatedUsages":[],"analyzedPackages":["."],"skippedPackages":[],"nodes":[{"id":"morphix:theme","kind":"theme","name":"Theme.of(context)","hash":"e7bcb08af7801b99","global":true},{"id":"package:morphix_ds_playground/morphix_ds_playground.dart","kind":"file","name":"lib/morphix_ds_playground.dart","file":"lib/morphix_ds_playground.dart","hash":"0e7325b1ceeeffb6"},{"id":"package:morphix_ds_playground/src/morphix/native_previews.dart","kind":"file","name":"lib/src/morphix/native_previews.dart","file":"lib/src/morphix/native_previews.dart","hash":"dcca62bd0e71744a"},{"id":"package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview","kind":"story","name":"bannerPreview","file":"lib/src/morphix/native_previews.dart","hash":"fb3cf82ae9638846","component":"banner"},{"id":"package:morphix_ds_playground/src/morphix/native_previews.dart#cardPreview","kind":"story","name":"cardPreview","file":"lib/src/morphix/native_previews.dart","hash":"38660bd78dab0709","component":"card"},{"id":"package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview","kind":"story","name":"dangerButtonPreview","file":"lib/src/morphix/native_previews.dart","hash":"99c27f0020a988c5","component":"danger_button"},{"id":"package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview","kind":"story","name":"iconButtonPreview","file":"lib/src/morphix/native_previews.dart","hash":"029f13993c4f241b","component":"icon_button"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart","kind":"file","name":"lib/src/morphix/stories.dart","file":"lib/src/morphix/stories.dart","hash":"827c6cd9377cd741"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowCart","kind":"story","name":"checkoutFlowCart","file":"lib/src/morphix/stories.dart","component":"checkout_flow","hash":"8c8dec55229da0ce"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowConfirmation","kind":"story","name":"checkoutFlowConfirmation","file":"lib/src/morphix/stories.dart","component":"checkout_flow","hash":"50ea918ff8083c86"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowDelivery","kind":"story","name":"checkoutFlowDelivery","file":"lib/src/morphix/stories.dart","component":"checkout_flow","hash":"ed8a748f9b330c17"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowNavigate","kind":"story","name":"checkoutFlowNavigate","file":"lib/src/morphix/stories.dart","component":"checkout_flow","hash":"051e9b3b79665b24"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowReview","kind":"story","name":"checkoutFlowReview","file":"lib/src/morphix/stories.dart","component":"checkout_flow","hash":"39e3843d7206320b"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart#dsButtonDanger","kind":"story","name":"dsButtonDanger","file":"lib/src/morphix/stories.dart","component":"ds_button","hash":"bf672bb5cc58bb3a"},{"id":"package:morphix_ds_playground/src/morphix/stories.dart#dsButtonIcon","kind":"story","name":"dsButtonIcon","file":"lib/src/morphix/stories.dart","component":"ds_button","hash":"f9f0c3bc7ccfd8a4"},{"id":"package:morphix_ds_playground/src/morphix/themes.dart","kind":"file","name":"lib/src/morphix/themes.dart","file":"lib/src/morphix/themes.dart","hash":"166b81f2c5df2077"},{"id":"package:morphix_ds_playground/src/morphix/themes.dart#auroraDark","kind":"theme","name":"auroraDark","file":"lib/src/morphix/themes.dart","hash":"40fed00f0135f5b3","global":true},{"id":"package:morphix_ds_playground/src/morphix/themes.dart#auroraLight","kind":"theme","name":"auroraLight","file":"lib/src/morphix/themes.dart","hash":"29cdf2fe222bf0ee","global":true},{"id":"package:morphix_ds_playground/src/morphix/themes.dart#emberDark","kind":"theme","name":"emberDark","file":"lib/src/morphix/themes.dart","hash":"35eaa1553a220157","global":true},{"id":"package:morphix_ds_playground/src/morphix/themes.dart#emberLight","kind":"theme","name":"emberLight","file":"lib/src/morphix/themes.dart","hash":"36cbadb46c420c54","global":true},{"id":"package:morphix_ds_playground/src/pages/checkout_flow.dart","kind":"file","name":"lib/src/pages/checkout_flow.dart","file":"lib/src/pages/checkout_flow.dart","hash":"0e990ea5227d7259"},{"id":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"widget","name":"CheckoutFlow","file":"lib/src/pages/checkout_flow.dart","component":"checkout_flow","hash":"7676b1587e49d4a2"},{"id":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState","kind":"symbol","name":"_CheckoutFlowState","file":"lib/src/pages/checkout_flow.dart","component":"checkout_flow","hash":"8aa0816e4c989b09"},{"id":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_Step","kind":"symbol","name":"_Step","file":"lib/src/pages/checkout_flow.dart","hash":"8df9872cc96c1563"},{"id":"package:morphix_ds_playground/src/pages/order_history_page.dart","kind":"file","name":"lib/src/pages/order_history_page.dart","file":"lib/src/pages/order_history_page.dart","hash":"49fb8a0aa473282f"},{"id":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","kind":"widget","name":"OrderHistoryPage","file":"lib/src/pages/order_history_page.dart","component":"order_history_page","hash":"b74fd84c77655fad"},{"id":"package:morphix_ds_playground/src/pages/signup_flow.dart","kind":"file","name":"lib/src/pages/signup_flow.dart","file":"lib/src/pages/signup_flow.dart","hash":"0d7dc84c35e8d758"},{"id":"package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow","kind":"widget","name":"SignupFlow","file":"lib/src/pages/signup_flow.dart","component":"signup_flow","hash":"1c1ada76ec343822"},{"id":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","kind":"symbol","name":"_SignupFlowState","file":"lib/src/pages/signup_flow.dart","component":"signup_flow","hash":"b66a99f0d648f41a"},{"id":"package:morphix_ds_playground/src/theme/ds_theme.dart","kind":"file","name":"lib/src/theme/ds_theme.dart","file":"lib/src/theme/ds_theme.dart","hash":"4718269880179948"},{"id":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","kind":"theme","name":"buildDsTheme","file":"lib/src/theme/ds_theme.dart","hash":"a497435392e276c7","global":true},{"id":"package:morphix_ds_playground/src/tokens/ds_brand.dart","kind":"file","name":"lib/src/tokens/ds_brand.dart","file":"lib/src/tokens/ds_brand.dart","hash":"e8b4bdbc4ff8090c"},{"id":"package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand","kind":"symbol","name":"DsBrand","file":"lib/src/tokens/ds_brand.dart","hash":"36327e88eb3ef159"},{"id":"package:morphix_ds_playground/src/tokens/ds_spacing.dart","kind":"file","name":"lib/src/tokens/ds_spacing.dart","file":"lib/src/tokens/ds_spacing.dart","hash":"1715b62f7e571196"},{"id":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius","kind":"token","name":"DsRadius","file":"lib/src/tokens/ds_spacing.dart","hash":"9bcb4e31bff0a5ef"},{"id":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing","kind":"token","name":"DsSpacing","file":"lib/src/tokens/ds_spacing.dart","hash":"f9a4324fa6705a10"},{"id":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart","kind":"file","name":"lib/src/widgets/actions/ds_button.dart","file":"lib/src/widgets/actions/ds_button.dart","hash":"715701ea64df1ef8"},{"id":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"widget","name":"DsButton","file":"lib/src/widgets/actions/ds_button.dart","component":"ds_button","hash":"ff88a117ff6e125c"},{"id":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant","kind":"symbol","name":"DsButtonVariant","file":"lib/src/widgets/actions/ds_button.dart","hash":"3ffc2375cd7bd4f1"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart","kind":"file","name":"lib/src/widgets/display/ds_avatar.dart","file":"lib/src/widgets/display/ds_avatar.dart","hash":"855c16c885c5e070"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar","kind":"widget","name":"DsAvatar","file":"lib/src/widgets/display/ds_avatar.dart","component":"ds_avatar","hash":"f516a3ef510643a4"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize","kind":"symbol","name":"DsAvatarSize","file":"lib/src/widgets/display/ds_avatar.dart","hash":"ddf385f6ba5ec18f"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart","kind":"file","name":"lib/src/widgets/display/ds_badge.dart","file":"lib/src/widgets/display/ds_badge.dart","hash":"d7682831e8860b61"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge","kind":"widget","name":"DsBadge","file":"lib/src/widgets/display/ds_badge.dart","component":"ds_badge","hash":"0f9145753f1027c0"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone","kind":"symbol","name":"DsBadgeTone","file":"lib/src/widgets/display/ds_badge.dart","hash":"6bbb9cdc5634c459"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_card.dart","kind":"file","name":"lib/src/widgets/display/ds_card.dart","file":"lib/src/widgets/display/ds_card.dart","hash":"8f2852b17d15dee0"},{"id":"package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard","kind":"widget","name":"DsCard","file":"lib/src/widgets/display/ds_card.dart","component":"ds_card","hash":"0de10316f0db0ceb"},{"id":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart","kind":"file","name":"lib/src/widgets/feedback/ds_banner.dart","file":"lib/src/widgets/feedback/ds_banner.dart","hash":"2fe0832e2cdb15de"},{"id":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","kind":"widget","name":"DsBanner","file":"lib/src/widgets/feedback/ds_banner.dart","component":"ds_banner","hash":"ae7db1c19a71dafd"},{"id":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind","kind":"symbol","name":"DsBannerKind","file":"lib/src/widgets/feedback/ds_banner.dart","hash":"7196278b89ed259d"},{"id":"package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart","kind":"file","name":"lib/src/widgets/feedback/ds_notice.dart","file":"lib/src/widgets/feedback/ds_notice.dart","hash":"5947a0ba16e1222a"},{"id":"package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice","kind":"widget","name":"DsNotice","file":"lib/src/widgets/feedback/ds_notice.dart","component":"ds_notice","hash":"1c0f27e5375e7fee"},{"id":"package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart","kind":"file","name":"lib/src/widgets/inputs/ds_text_field.dart","file":"lib/src/widgets/inputs/ds_text_field.dart","hash":"3e19bf5976a5087b"},{"id":"package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField","kind":"widget","name":"DsTextField","file":"lib/src/widgets/inputs/ds_text_field.dart","component":"ds_text_field","hash":"cfd9766d765a1792"}],"edges":[{"from":"morphix:theme","to":"package:morphix_ds_playground/src/morphix/themes.dart#auroraDark","kind":"theme","uncertain":false},{"from":"morphix:theme","to":"package:morphix_ds_playground/src/morphix/themes.dart#auroraLight","kind":"theme","uncertain":false},{"from":"morphix:theme","to":"package:morphix_ds_playground/src/morphix/themes.dart#emberDark","kind":"theme","uncertain":false},{"from":"morphix:theme","to":"package:morphix_ds_playground/src/morphix/themes.dart#emberLight","kind":"theme","uncertain":false},{"from":"morphix:theme","to":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview","to":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview","to":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/native_previews.dart#cardPreview","to":"package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowCart","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowConfirmation","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowDelivery","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowNavigate","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowReview","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/stories.dart#dsButtonDanger","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/stories.dart#dsButtonIcon","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#auroraDark","to":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#auroraDark","to":"package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#auroraLight","to":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#auroraLight","to":"package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#emberDark","to":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#emberDark","to":"package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#emberLight","to":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/morphix/themes.dart#emberLight","to":"package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_Step","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"extends","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState","to":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_Step","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage","to":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow","to":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow","kind":"extends","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState","to":"package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","to":"package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme","to":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius","kind":"token","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","to":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing","kind":"token","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton","to":"package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar","to":"package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge","to":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius","kind":"token","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge","to":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing","kind":"token","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge","to":"package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard","to":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing","kind":"token","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","to":"morphix:theme","kind":"theme","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","to":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius","kind":"token","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","to":"package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing","kind":"token","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner","to":"package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind","kind":"uses","uncertain":false},{"from":"package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice","to":"morphix:theme","kind":"theme","uncertain":false}],"addedDeprecatedUsageCount":0}
+{
+  "schemaVersion": 1,
+  "sha": "8a940ec8d77c4ee6f77a600a8340d50ab8aa31fb",
+  "analyzer": "14.8.0",
+  "package": "morphix_ds_playground",
+  "errors": 0,
+  "deprecatedUsages": [
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "symbol": "DsNotice.showLeadingIcon",
+      "package": "morphix_ds_playground",
+      "module": ".",
+      "file": "lib/src/widgets/feedback/ds_notice.dart",
+      "line": 47,
+      "column": 15
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "symbol": "DsSpacing.medium",
+      "package": "checkout",
+      "module": "apps/checkout",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "line": 23,
+      "column": 48
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "symbol": "DsButton.legacy",
+      "package": "checkout",
+      "module": "apps/checkout",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "line": 24,
+      "column": 24
+    }
+  ],
+  "analyzedPackages": [
+    ".",
+    "apps/checkout"
+  ],
+  "skippedPackages": [],
+  "nodes": [
+    {
+      "id": "morphix:theme",
+      "kind": "theme",
+      "name": "Theme.of(context)",
+      "hash": "4207d4b2c9650b5f",
+      "global": true
+    },
+    {
+      "id": "package:checkout/checkout_page.dart",
+      "kind": "file",
+      "name": "apps/checkout/lib/checkout_page.dart",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "hash": "50bfabc5d61c19b6"
+    },
+    {
+      "id": "package:checkout/checkout_page.dart#CheckoutPage",
+      "kind": "widget",
+      "name": "CheckoutPage",
+      "file": "apps/checkout/lib/checkout_page.dart",
+      "hash": "c8e1542ec142bc99"
+    },
+    {
+      "id": "package:morphix_ds_playground/morphix_ds_playground.dart",
+      "kind": "file",
+      "name": "lib/morphix_ds_playground.dart",
+      "file": "lib/morphix_ds_playground.dart",
+      "hash": "9c021d9ece4c85f2"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart",
+      "kind": "file",
+      "name": "lib/src/morphix/native_previews.dart",
+      "file": "lib/src/morphix/native_previews.dart",
+      "hash": "dcca62bd0e71744a"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview",
+      "kind": "story",
+      "name": "bannerPreview",
+      "file": "lib/src/morphix/native_previews.dart",
+      "hash": "fb3cf82ae9638846",
+      "component": "banner"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#cardPreview",
+      "kind": "story",
+      "name": "cardPreview",
+      "file": "lib/src/morphix/native_previews.dart",
+      "hash": "38660bd78dab0709",
+      "component": "card"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
+      "kind": "story",
+      "name": "dangerButtonPreview",
+      "file": "lib/src/morphix/native_previews.dart",
+      "hash": "99c27f0020a988c5",
+      "component": "danger_button"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview",
+      "kind": "story",
+      "name": "iconButtonPreview",
+      "file": "lib/src/morphix/native_previews.dart",
+      "hash": "029f13993c4f241b",
+      "component": "icon_button"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart",
+      "kind": "file",
+      "name": "lib/src/morphix/stories.dart",
+      "file": "lib/src/morphix/stories.dart",
+      "hash": "cd574673f492fd42"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarness",
+      "kind": "widget",
+      "name": "_NoticeHarness",
+      "file": "lib/src/morphix/stories.dart",
+      "hash": "e58236e3a37a4b1d"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "kind": "symbol",
+      "name": "_NoticeHarnessState",
+      "file": "lib/src/morphix/stories.dart",
+      "hash": "1fc84aa4add263d4"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowCart",
+      "kind": "story",
+      "name": "checkoutFlowCart",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow",
+      "hash": "8c8dec55229da0ce"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowConfirmation",
+      "kind": "story",
+      "name": "checkoutFlowConfirmation",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow",
+      "hash": "50ea918ff8083c86"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowDelivery",
+      "kind": "story",
+      "name": "checkoutFlowDelivery",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow",
+      "hash": "ed8a748f9b330c17"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowNavigate",
+      "kind": "story",
+      "name": "checkoutFlowNavigate",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow",
+      "hash": "051e9b3b79665b24"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowReview",
+      "kind": "story",
+      "name": "checkoutFlowReview",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "checkout_flow",
+      "hash": "39e3843d7206320b"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonDanger",
+      "kind": "story",
+      "name": "dsButtonDanger",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "ds_button",
+      "hash": "bf672bb5cc58bb3a"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonIcon",
+      "kind": "story",
+      "name": "dsButtonIcon",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "ds_button",
+      "hash": "f9f0c3bc7ccfd8a4"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsNoticeHarness",
+      "kind": "story",
+      "name": "dsNoticeHarness",
+      "file": "lib/src/morphix/stories.dart",
+      "component": "ds_notice",
+      "hash": "51697daf431435ac"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart",
+      "kind": "file",
+      "name": "lib/src/morphix/themes.dart",
+      "file": "lib/src/morphix/themes.dart",
+      "hash": "0e32a8d38581008b"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
+      "kind": "theme",
+      "name": "auroraDark",
+      "file": "lib/src/morphix/themes.dart",
+      "hash": "40fed00f0135f5b3",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#auroraLight",
+      "kind": "theme",
+      "name": "auroraLight",
+      "file": "lib/src/morphix/themes.dart",
+      "hash": "29cdf2fe222bf0ee",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#emberDark",
+      "kind": "theme",
+      "name": "emberDark",
+      "file": "lib/src/morphix/themes.dart",
+      "hash": "35eaa1553a220157",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#emberLight",
+      "kind": "theme",
+      "name": "emberLight",
+      "file": "lib/src/morphix/themes.dart",
+      "hash": "36cbadb46c420c54",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideDark",
+      "kind": "theme",
+      "name": "tideDark",
+      "file": "lib/src/morphix/themes.dart",
+      "hash": "f0cd3542e0fe0f6c",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
+      "kind": "theme",
+      "name": "tideLight",
+      "file": "lib/src/morphix/themes.dart",
+      "hash": "7f3a3420ec80853b",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart",
+      "kind": "file",
+      "name": "lib/src/pages/checkout_flow.dart",
+      "file": "lib/src/pages/checkout_flow.dart",
+      "hash": "0e990ea5227d7259"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "widget",
+      "name": "CheckoutFlow",
+      "file": "lib/src/pages/checkout_flow.dart",
+      "component": "checkout_flow",
+      "hash": "7676b1587e49d4a2"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "kind": "symbol",
+      "name": "_CheckoutFlowState",
+      "file": "lib/src/pages/checkout_flow.dart",
+      "component": "checkout_flow",
+      "hash": "8aa0816e4c989b09"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_Step",
+      "kind": "symbol",
+      "name": "_Step",
+      "file": "lib/src/pages/checkout_flow.dart",
+      "hash": "8df9872cc96c1563"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/order_history_page.dart",
+      "kind": "file",
+      "name": "lib/src/pages/order_history_page.dart",
+      "file": "lib/src/pages/order_history_page.dart",
+      "hash": "49fb8a0aa473282f"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "kind": "widget",
+      "name": "OrderHistoryPage",
+      "file": "lib/src/pages/order_history_page.dart",
+      "component": "order_history_page",
+      "hash": "b74fd84c77655fad"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart",
+      "kind": "file",
+      "name": "lib/src/pages/parcel_tracking_page.dart",
+      "file": "lib/src/pages/parcel_tracking_page.dart",
+      "hash": "50e6325e005c74b3"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "kind": "widget",
+      "name": "ParcelTrackingPage",
+      "file": "lib/src/pages/parcel_tracking_page.dart",
+      "component": "parcel_tracking_page",
+      "hash": "91074c2369621b98"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_FakeParcelRepository",
+      "kind": "symbol",
+      "name": "_FakeParcelRepository",
+      "file": "lib/src/pages/parcel_tracking_page.dart",
+      "hash": "fb6e36ccaaf700a2"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_JourneyPage",
+      "kind": "widget",
+      "name": "_JourneyPage",
+      "file": "lib/src/pages/parcel_tracking_page.dart",
+      "hash": "fda33d6faa3154c1"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_Parcel",
+      "kind": "symbol",
+      "name": "_Parcel",
+      "file": "lib/src/pages/parcel_tracking_page.dart",
+      "hash": "b10172eecec6a259"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart",
+      "kind": "file",
+      "name": "lib/src/pages/signup_flow.dart",
+      "file": "lib/src/pages/signup_flow.dart",
+      "hash": "0d7dc84c35e8d758"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
+      "kind": "widget",
+      "name": "SignupFlow",
+      "file": "lib/src/pages/signup_flow.dart",
+      "component": "signup_flow",
+      "hash": "1c1ada76ec343822"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "kind": "symbol",
+      "name": "_SignupFlowState",
+      "file": "lib/src/pages/signup_flow.dart",
+      "component": "signup_flow",
+      "hash": "b66a99f0d648f41a"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart",
+      "kind": "file",
+      "name": "lib/src/theme/ds_theme.dart",
+      "file": "lib/src/theme/ds_theme.dart",
+      "hash": "8bdf3aefb81c0e22"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "name": "buildDsTheme",
+      "file": "lib/src/theme/ds_theme.dart",
+      "hash": "bb784d37bd83ab7e",
+      "global": true
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart",
+      "kind": "file",
+      "name": "lib/src/theme/ds_tokens.dart",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "hash": "5cdfceced0bbb746"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsComponentTokens",
+      "kind": "symbol",
+      "name": "DsComponentTokens",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "hash": "f21f56be9adab38f"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsDensity",
+      "kind": "symbol",
+      "name": "DsDensity",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "hash": "a396c57e993abdf5"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsPrimitiveTokens",
+      "kind": "symbol",
+      "name": "DsPrimitiveTokens",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "hash": "9062ee1380f2a15e"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsSemanticColors",
+      "kind": "symbol",
+      "name": "DsSemanticColors",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "hash": "7fc70a40c0240b67"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTheme",
+      "kind": "widget",
+      "name": "DsTheme",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "component": "ds_theme",
+      "hash": "b82fa6e45deae68c"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "kind": "symbol",
+      "name": "DsTokens",
+      "file": "lib/src/theme/ds_tokens.dart",
+      "hash": "6f7b13e6f5e7bb29"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_brand.dart",
+      "kind": "file",
+      "name": "lib/src/tokens/ds_brand.dart",
+      "file": "lib/src/tokens/ds_brand.dart",
+      "hash": "8dcd2b0463b586ce"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "symbol",
+      "name": "DsBrand",
+      "file": "lib/src/tokens/ds_brand.dart",
+      "hash": "5c6192e3ec75eac0"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart",
+      "kind": "file",
+      "name": "lib/src/tokens/ds_spacing.dart",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "hash": "498b1aecd147bce0"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "kind": "token",
+      "name": "DsRadius",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "hash": "6a580fcfe9195006"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "name": "DsSpacing",
+      "file": "lib/src/tokens/ds_spacing.dart",
+      "hash": "f9a4324fa6705a10"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/actions/ds_button.dart",
+      "file": "lib/src/widgets/actions/ds_button.dart",
+      "hash": "f8b04fed26ebbfda"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "widget",
+      "name": "DsButton",
+      "file": "lib/src/widgets/actions/ds_button.dart",
+      "component": "ds_button",
+      "hash": "ccd9eb3a715a443a"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant",
+      "kind": "symbol",
+      "name": "DsButtonVariant",
+      "file": "lib/src/widgets/actions/ds_button.dart",
+      "hash": "3ffc2375cd7bd4f1"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/display/ds_avatar.dart",
+      "file": "lib/src/widgets/display/ds_avatar.dart",
+      "hash": "c7a9e3b3cb396503"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar",
+      "kind": "widget",
+      "name": "DsAvatar",
+      "file": "lib/src/widgets/display/ds_avatar.dart",
+      "component": "ds_avatar",
+      "hash": "976b6f674c8fec30"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize",
+      "kind": "symbol",
+      "name": "DsAvatarSize",
+      "file": "lib/src/widgets/display/ds_avatar.dart",
+      "hash": "ddf385f6ba5ec18f"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/display/ds_badge.dart",
+      "file": "lib/src/widgets/display/ds_badge.dart",
+      "hash": "d7682831e8860b61"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "kind": "widget",
+      "name": "DsBadge",
+      "file": "lib/src/widgets/display/ds_badge.dart",
+      "component": "ds_badge",
+      "hash": "0f9145753f1027c0"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone",
+      "kind": "symbol",
+      "name": "DsBadgeTone",
+      "file": "lib/src/widgets/display/ds_badge.dart",
+      "hash": "6bbb9cdc5634c459"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_card.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/display/ds_card.dart",
+      "file": "lib/src/widgets/display/ds_card.dart",
+      "hash": "8f2852b17d15dee0"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "widget",
+      "name": "DsCard",
+      "file": "lib/src/widgets/display/ds_card.dart",
+      "component": "ds_card",
+      "hash": "0de10316f0db0ceb"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/feedback/ds_banner.dart",
+      "file": "lib/src/widgets/feedback/ds_banner.dart",
+      "hash": "2fe0832e2cdb15de"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "kind": "widget",
+      "name": "DsBanner",
+      "file": "lib/src/widgets/feedback/ds_banner.dart",
+      "component": "ds_banner",
+      "hash": "ae7db1c19a71dafd"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind",
+      "kind": "symbol",
+      "name": "DsBannerKind",
+      "file": "lib/src/widgets/feedback/ds_banner.dart",
+      "hash": "7196278b89ed259d"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/feedback/ds_notice.dart",
+      "file": "lib/src/widgets/feedback/ds_notice.dart",
+      "hash": "bccae6c597332334"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "kind": "widget",
+      "name": "DsNotice",
+      "file": "lib/src/widgets/feedback/ds_notice.dart",
+      "component": "ds_notice",
+      "hash": "6cd482ae22309d20"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeIcon",
+      "kind": "widget",
+      "name": "DsNoticeIcon",
+      "file": "lib/src/widgets/feedback/ds_notice.dart",
+      "component": "ds_notice_icon",
+      "hash": "49f814c30f6d0474"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "kind": "symbol",
+      "name": "DsNoticeStyle",
+      "file": "lib/src/widgets/feedback/ds_notice_style.dart",
+      "hash": "f6b0341c1a8e2531"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "symbol",
+      "name": "DsNoticeVariant",
+      "file": "lib/src/widgets/feedback/ds_notice_variant.dart",
+      "hash": "677517c113376115"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice_style.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/feedback/ds_notice_style.dart",
+      "file": "lib/src/widgets/feedback/ds_notice_style.dart",
+      "hash": "36244f8ba1f5f47a"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice_variant.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/feedback/ds_notice_variant.dart",
+      "file": "lib/src/widgets/feedback/ds_notice_variant.dart",
+      "hash": "01c31d3a6b0e644b"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/inputs/ds_text_field.dart",
+      "file": "lib/src/widgets/inputs/ds_text_field.dart",
+      "hash": "3e19bf5976a5087b"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField",
+      "kind": "widget",
+      "name": "DsTextField",
+      "file": "lib/src/widgets/inputs/ds_text_field.dart",
+      "component": "ds_text_field",
+      "hash": "cfd9766d765a1792"
+    }
+  ],
+  "edges": [
+    {
+      "from": "morphix:theme",
+      "to": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "morphix:theme",
+      "to": "package:morphix_ds_playground/src/morphix/themes.dart#auroraLight",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "morphix:theme",
+      "to": "package:morphix_ds_playground/src/morphix/themes.dart#emberDark",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "morphix:theme",
+      "to": "package:morphix_ds_playground/src/morphix/themes.dart#emberLight",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "morphix:theme",
+      "to": "package:morphix_ds_playground/src/morphix/themes.dart#tideDark",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "morphix:theme",
+      "to": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "morphix:theme",
+      "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:checkout/checkout_page.dart#CheckoutPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/native_previews.dart#bannerPreview",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/native_previews.dart#cardPreview",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarness",
+      "to": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "to": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarness",
+      "kind": "extends",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsDensity",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTheme",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowCart",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowConfirmation",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowDelivery",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowNavigate",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#checkoutFlowReview",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonDanger",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonIcon",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#dsNoticeHarness",
+      "to": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarness",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#dsNoticeHarness",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "kind": "uses",
+      "uncertain": true
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
+      "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#auroraDark",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#auroraLight",
+      "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#auroraLight",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#emberDark",
+      "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#emberDark",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#emberLight",
+      "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#emberLight",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#tideDark",
+      "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#tideDark",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
+      "to": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/themes.dart#tideLight",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_Step",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "extends",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#CheckoutFlow",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "to": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_Step",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/checkout_flow.dart#_CheckoutFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_FakeParcelRepository",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_JourneyPage",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_Parcel",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_FakeParcelRepository",
+      "to": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_Parcel",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_JourneyPage",
+      "to": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_Parcel",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#_JourneyPage",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
+      "to": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow",
+      "kind": "extends",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/signup_flow.dart#_SignupFlowState",
+      "to": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsDensity",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTheme",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTheme",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTheme",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsComponentTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsDensity",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsPrimitiveTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsSemanticColors",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "to": "package:morphix_ds_playground/src/tokens/ds_brand.dart#DsBrand",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatarSize",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge",
+      "to": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadgeTone",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "to": "morphix:theme",
+      "kind": "theme",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "to": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
+      "kind": "token",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBannerKind",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsComponentTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTheme",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeIcon",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeIcon",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsSemanticColors",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "uses",
+      "uncertain": false
+    }
+  ]
+}
