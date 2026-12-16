@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:10:18Z",
+  "generatedAt": "2026-12-16T01:14:18Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,34 +13,6 @@
     "consumers": 0
   },
   "prs": [
-    {
-      "number": "27",
-      "title": "Amplia o playground com temas reativos, avisos e rastreamento",
-      "branch": "codex/ds-lab",
-      "branchSlug": "codex-ds-lab",
-      "baseBranch": "main",
-      "author": "pablostefan",
-      "state": "open",
-      "sha": "230c991bd81e",
-      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/27",
-      "updatedAt": "2026-12-16T01:10:16Z",
-      "closedAt": null,
-      "previewAvailable": true,
-      "risk": "high",
-      "changedCount": 3,
-      "impactedCount": 9,
-      "pagesImpacted": 3,
-      "visuallyChanged": 3,
-      "globalChange": true,
-      "componentNames": [
-        "ds_button",
-        "Ds Button",
-        "ds_notice",
-        "Ds Notice",
-        "parcel_tracking_page",
-        "Parcel Tracking Page"
-      ]
-    },
     {
       "number": "23",
       "title": "[Teste descartável] Limites visuais do DsBanner — não integrar",
@@ -134,6 +106,34 @@
       "pagesImpacted": 0,
       "visuallyChanged": 0,
       "globalChange": false
+    },
+    {
+      "number": "27",
+      "title": "Amplia o playground com temas reativos, avisos e rastreamento",
+      "branch": "codex/ds-lab",
+      "branchSlug": "codex-ds-lab",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "merged",
+      "sha": "230c991bd81e",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/27",
+      "updatedAt": "2026-12-16T01:14:18Z",
+      "closedAt": "2026-12-16T01:14:18Z",
+      "previewAvailable": false,
+      "risk": "high",
+      "changedCount": 3,
+      "impactedCount": 9,
+      "pagesImpacted": 3,
+      "visuallyChanged": 3,
+      "globalChange": true,
+      "componentNames": [
+        "ds_button",
+        "Ds Button",
+        "ds_notice",
+        "Ds Notice",
+        "parcel_tracking_page",
+        "Parcel Tracking Page"
+      ]
     },
     {
       "number": "26",
