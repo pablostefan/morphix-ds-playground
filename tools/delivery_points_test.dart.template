@@ -1,0 +1,41 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:morphix/morphix.dart';
+import 'package:morphix_catalog_app/morphix_catalog.g.dart';
+
+void main() {
+  const states = {
+    'ok': 'Pickup point 3',
+    'empty': 'No pickup locations nearby.',
+    'error': 'Could not load pickup locations.',
+    'loading': 'Searching nearby…',
+  };
+  final page = morphixGeneratedComponents.singleWhere(
+    (item) => item.id == 'delivery_points_page',
+  );
+  for (final state in states.entries) {
+    testWidgets('Delivery points with injected ${state.key} API', (
+      tester,
+    ) async {
+      tester.view.physicalSize = const Size(320, 720);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final story = page.stories.singleWhere((item) => item.id == state.key);
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Builder(
+            builder: (context) => story.buildWidget(context, MorphixKnobs()),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('Pickup locations'), findsOneWidget);
+      for (final label in states.values) {
+        expect(
+          find.text(label),
+          label == state.value ? findsOneWidget : findsNothing,
+        );
+      }
+    });
+  }
+}

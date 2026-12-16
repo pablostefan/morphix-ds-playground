@@ -23,3 +23,25 @@ O enum `DsNoticeVariant` vive em `ds_notice_variant.dart`, um `part` da bibliote
 - A interpolação de `DsTokens` troca valores na metade da transição, sem interpolar cores. Acessibilidade automatizada não substitui teste com leitor de tela real.
 
 Antes de qualquer publicação, realizar QA independente e registrar o resultado.
+
+## Piloto de prévias e notificações
+
+Em Páginas → Delivery Points Page, alterne entre sucesso, vazio, erro e
+carregamento. O gerador cria a implementação de teste de `DeliveryPointsApi`
+e chama `providePoints` para instalar a dependência em cada cenário, sem rede.
+O job `checks` executa os quatro cenários no catálogo recém-gerado a 320 px.
+O teste fica como modelo em `tools/` porque importa esse catálogo temporário.
+
+No Teams, a configuração de demonstração em `morphix.yaml` apenas simula
+avisos para PRs com risco alto e cada nova RC publicada. Uma PR de risco
+desconhecido não dispara aviso. O cartão traz um resumo e um botão para
+abrir o Studio. Uma nova execução da PR pode repetir o aviso. Uma RC já
+registrada com o mesmo SHA não é reenviada, mesmo após uma simulação.
+
+Para testar a entrega em um canal dedicado, configure um fluxo do Teams
+Workflows que receba um webhook e publique o cartão adaptável no canal.
+Guarde a URL em `MORPHIX_TEAMS_WEBHOOK` apenas em um ambiente de CI protegido.
+Nunca disponibilize o segredo a código de PR não confiável. O envio exige
+`dry_run: false` e, para PRs, também `MORPHIX_SEND_PR_NOTIFICATIONS=true`.
+O piloto mantém a simulação ativa e não injeta o segredo. Confirme o recebimento
+no canal e o destino do botão antes de liberar para outras pessoas.
