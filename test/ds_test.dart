@@ -26,6 +26,7 @@ void main() {
       const MaterialApp(home: DsAvatar(name: 'Ana Souza')),
     );
     expect(find.text('AS'), findsOneWidget);
+    expect(find.bySemanticsLabel('Ana Souza'), findsOneWidget);
   });
 
   testWidgets('OrderHistoryPage composes order cards and statuses', (
