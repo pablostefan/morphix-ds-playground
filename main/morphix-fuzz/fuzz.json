@@ -15,9 +15,9 @@
   },
   "done": true,
   "truncated": false,
-  "storiesRun": 42,
-  "casesRun": 358,
-  "elapsedMs": 3851,
+  "storiesRun": 43,
+  "casesRun": 372,
+  "elapsedMs": 4255,
   "components": {
     "ds_avatar": {
       "stories": {
@@ -166,18 +166,23 @@
     },
     "ds_notice": {
       "stories": {
-        "default": {
-          "cases": 10,
+        "neutral": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "highlighted": {
+          "cases": 11,
           "invalid": 0,
           "findings": []
         },
         "inverted": {
-          "cases": 10,
+          "cases": 11,
           "invalid": 0,
           "findings": []
         },
         "playground": {
-          "cases": 10,
+          "cases": 11,
           "invalid": 0,
           "findings": []
         },
@@ -339,5 +344,5 @@
     }
   },
   "coverage": "all",
-  "sha": "aad65d20128a8c70cb363d30f6b9c7fbc2045c67"
+  "sha": "606afee5faf54023c071346ddc339f976f96b4c9"
 }

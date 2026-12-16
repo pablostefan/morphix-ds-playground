@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sha": "aad65d20128a8c70cb363d30f6b9c7fbc2045c67",
-  "analyzer": "14.7.0",
+  "sha": "606afee5faf54023c071346ddc339f976f96b4c9",
+  "analyzer": "14.8.0",
   "package": "morphix_ds_playground",
   "errors": 0,
   "deprecatedUsages": [
@@ -456,7 +456,7 @@
       "kind": "file",
       "name": "lib/src/widgets/feedback/ds_notice.dart",
       "file": "lib/src/widgets/feedback/ds_notice.dart",
-      "hash": "2f8dc44347a7abf3"
+      "hash": "bccae6c597332334"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
@@ -482,11 +482,25 @@
       "hash": "f6b0341c1a8e2531"
     },
     {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "symbol",
+      "name": "DsNoticeVariant",
+      "file": "lib/src/widgets/feedback/ds_notice_variant.dart",
+      "hash": "677517c113376115"
+    },
+    {
       "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice_style.dart",
       "kind": "file",
       "name": "lib/src/widgets/feedback/ds_notice_style.dart",
       "file": "lib/src/widgets/feedback/ds_notice_style.dart",
       "hash": "36244f8ba1f5f47a"
+    },
+    {
+      "id": "package:morphix_ds_playground/src/widgets/feedback/ds_notice_variant.dart",
+      "kind": "file",
+      "name": "lib/src/widgets/feedback/ds_notice_variant.dart",
+      "file": "lib/src/widgets/feedback/ds_notice_variant.dart",
+      "hash": "01c31d3a6b0e644b"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart",
@@ -610,6 +624,12 @@
     {
       "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
       "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#_NoticeHarnessState",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
       "kind": "uses",
       "uncertain": false
     },
@@ -802,6 +822,12 @@
     {
       "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
       "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
       "kind": "uses",
       "uncertain": false
     },
@@ -1100,6 +1126,18 @@
       "uncertain": false
     },
     {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeIcon",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
       "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
       "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsSemanticColors",
       "kind": "uses",
@@ -1108,6 +1146,12 @@
     {
       "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
       "to": "package:morphix_ds_playground/src/theme/ds_tokens.dart#DsTokens",
+      "kind": "uses",
+      "uncertain": false
+    },
+    {
+      "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeStyle",
+      "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNoticeVariant",
       "kind": "uses",
       "uncertain": false
     }

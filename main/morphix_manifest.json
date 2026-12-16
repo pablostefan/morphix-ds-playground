@@ -387,12 +387,25 @@
       ],
       "stories": [
         {
-          "id": "default",
-          "name": "Default",
+          "id": "neutral",
+          "name": "Neutral",
           "defaultDark": false,
           "kind": "variant",
           "args": {
             "message": "Tudo pronto para continuar.",
+            "variant": "neutral",
+            "inverted": false,
+            "showIcon": true
+          }
+        },
+        {
+          "id": "highlighted",
+          "name": "Highlighted",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "message": "Tudo pronto para continuar.",
+            "variant": "highlighted",
             "inverted": false,
             "showIcon": true
           }
@@ -404,6 +417,7 @@
           "kind": "variant",
           "args": {
             "message": "Tudo pronto para continuar.",
+            "variant": "neutral",
             "inverted": true,
             "showIcon": true
           }
@@ -584,8 +598,8 @@
   "build": {
     "branch": "main",
     "branchSlug": "main",
-    "sha": "aad65d20128a8c70cb363d30f6b9c7fbc2045c67",
-    "shortSha": "aad65d20128a",
-    "builtAt": "2026-12-16T01:14:50Z"
+    "sha": "606afee5faf54023c071346ddc339f976f96b4c9",
+    "shortSha": "606afee5faf5",
+    "builtAt": "2026-12-16T01:56:29Z"
   }
 }

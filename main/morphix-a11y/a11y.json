@@ -1316,7 +1316,7 @@
     },
     {
       "component": "ds_notice",
-      "story": "default",
+      "story": "neutral",
       "textScale": 1.0,
       "reading": [
         "1. Tudo pronto para continuar."
@@ -1336,7 +1336,47 @@
     },
     {
       "component": "ds_notice",
-      "story": "default",
+      "story": "neutral",
+      "textScale": 2.0,
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            330.0,
+            120.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "highlighted",
+      "textScale": 1.0,
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            330.0,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "highlighted",
       "textScale": 2.0,
       "reading": [
         "1. Tudo pronto para continuar."
@@ -2450,7 +2490,7 @@
     }
   ],
   "summary": {
-    "stories": 84,
+    "stories": 86,
     "findings": 2,
     "byKind": {
       "offscreen": 2

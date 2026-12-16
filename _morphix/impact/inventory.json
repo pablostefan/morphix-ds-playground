@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:15:14Z",
+  "generatedAt": "2026-12-16T01:56:53Z",
   "branch": "main",
-  "sha": "aad65d20128a",
+  "sha": "606afee5faf5",
   "counts": {
     "components": 11,
     "tokens": 2,
@@ -111,7 +111,7 @@
       "category": "Feedback",
       "documented": true,
       "hasPreview": true,
-      "storyCount": 4,
+      "storyCount": 5,
       "dependentsCount": 1,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
     },
