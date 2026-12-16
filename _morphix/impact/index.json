@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:51:49Z",
+  "generatedAt": "2026-12-16T01:55:52Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,30 +13,6 @@
     "consumers": 0
   },
   "prs": [
-    {
-      "number": "28",
-      "title": "Habilita o seletor de variante de Ds Notice no catálogo",
-      "branch": "codex/notice-variant",
-      "branchSlug": "codex-notice-variant",
-      "baseBranch": "main",
-      "author": "pablostefan",
-      "state": "open",
-      "sha": "0f2d52c74f53",
-      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/28",
-      "updatedAt": "2026-12-16T01:51:47Z",
-      "closedAt": null,
-      "previewAvailable": true,
-      "risk": "medium",
-      "changedCount": 1,
-      "impactedCount": 2,
-      "pagesImpacted": 1,
-      "visuallyChanged": 1,
-      "globalChange": false,
-      "componentNames": [
-        "ds_notice",
-        "Ds Notice"
-      ]
-    },
     {
       "number": "23",
       "title": "[Teste descartável] Limites visuais do DsBanner — não integrar",
@@ -130,6 +106,30 @@
       "pagesImpacted": 0,
       "visuallyChanged": 0,
       "globalChange": false
+    },
+    {
+      "number": "28",
+      "title": "Habilita o seletor de variante de Ds Notice no catálogo",
+      "branch": "codex/notice-variant",
+      "branchSlug": "codex-notice-variant",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "merged",
+      "sha": "0f2d52c74f53",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/28",
+      "updatedAt": "2026-12-16T01:55:52Z",
+      "closedAt": "2026-12-16T01:55:52Z",
+      "previewAvailable": false,
+      "risk": "medium",
+      "changedCount": 1,
+      "impactedCount": 2,
+      "pagesImpacted": 1,
+      "visuallyChanged": 1,
+      "globalChange": false,
+      "componentNames": [
+        "ds_notice",
+        "Ds Notice"
+      ]
     },
     {
       "number": "27",
