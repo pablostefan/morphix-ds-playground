@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "number": "24",
+  "title": "Publicar relatórios de RC no playground com o Morphix da PR #79",
+  "branch": "codex/release-cycle-79",
+  "branchSlug": "codex-release-cycle-79",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "6a601b80c6aa",
+  "baseSha": "15e21a12a523",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/24",
+  "updatedAt": "2026-12-16T00:17:35Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 2,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    ".github/workflows/morphix.yml",
+    "pubspec.yaml"
+  ],
+  "externalImpact": null
+}
