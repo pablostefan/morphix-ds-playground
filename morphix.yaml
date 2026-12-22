@@ -23,6 +23,8 @@ diff:
 
 graph:
   enabled: true
+  consumers:
+    - examples/loja_demo
 
 ai:
   enabled: true
@@ -53,3 +55,14 @@ impact_center:
       webhook_env: MORPHIX_TEAMS_WEBHOOK
       on_pr: high_risk
       on_cut: true
+
+# Adocao do DS nas telas. O comando e `morphix ci governance`.
+governance:
+  paths:
+    - lib/src/pages
+  teams:
+    lib/src/pages: Compras
+  components: [DsButton, DsCard, DsBanner, DsBadge, DsRating]
+  equivalents:
+    ElevatedButton: DsButton
+governance_alerts: [equivalent, color, spacing, style]

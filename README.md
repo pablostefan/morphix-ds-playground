@@ -27,7 +27,11 @@ O [plano de evolução](docs/PLAYGROUND_EVOLUTION.md) registra os próximos cen�
 
 ## Integração
 
-O SDK, as anotações e a GitHub Action usam o mesmo commit publicado do Morphix. Para atualizar a integração, altere as duas referências Git em `pubspec.yaml` e a referência da action em `.github/workflows/morphix.yml` para o mesmo commit e valide novamente.
+Os pacotes do Morphix usam `ref: main`. Com um SHA, `flutter pub get` só resolve com override e o catálogo gerado não resolve, porque o override não chega ao pacote de `.dart_tool`. Para avançar, rode `flutter pub upgrade morphix morphix_annotations morphix_capture`.
+
+Para gerar as telas do fluxo de compra, rode `dart run morphix capture --flow compra --profile phone`. O job `capture` anexa o mesmo resultado a cada PR.
+
+O app `examples/loja_demo` consome o design system e alimenta os usos depreciados do grafo.
 
 O Morphix interpreta um subconjunto dos parâmetros do `@Preview`: por exemplo, `theme`, `textScaleFactor` e `localizations` ainda não são aplicados. Consulte a documentação do Morphix para as limitações completas.
 

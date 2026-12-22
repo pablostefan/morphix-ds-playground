@@ -1,0 +1,21 @@
+schemaVersion: 1
+id: compra
+title: Compra
+order: [pedidos, resumo, rastreio]
+steps:
+  pedidos:
+    title: Meus pedidos
+    screen: morphix_ds_playground/order_history/default
+    actions:
+      comprar: {label: Comprar de novo, to: resumo}
+      rastrear: {label: Track order, to: rastreio}
+  resumo:
+    title: Resumo do pedido
+    screen: morphix_ds_playground/checkout/default
+    actions:
+      pagar: {label: Pagar, to: rastreio}
+      voltar: {label: Voltar, to: pedidos}
+  rastreio:
+    title: Rastreamento
+    screen: morphix_ds_playground/parcel_tracking/default
+    end: true

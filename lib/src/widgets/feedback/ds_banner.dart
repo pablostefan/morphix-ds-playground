@@ -14,6 +14,7 @@ class DsBanner extends StatelessWidget {
     this.icon = Icons.info_outline,
     this.actionLabel,
     this.onAction,
+    this.onDismiss,
     super.key,
   });
 
@@ -22,6 +23,9 @@ class DsBanner extends StatelessWidget {
   final IconData icon;
   final String? actionLabel;
   final VoidCallback? onAction;
+
+  /// Mostra um botão para fechar a faixa.
+  final VoidCallback? onDismiss;
 
   @override
   Widget build(BuildContext context) {
@@ -37,7 +41,8 @@ class DsBanner extends StatelessWidget {
         borderRadius: BorderRadius.circular(DsRadius.md),
       ),
       child: Padding(
-        padding: const EdgeInsets.all(DsSpacing.md),
+        // DEMO: valor fora da escala de DsSpacing, para a checagem de tokens.
+        padding: const EdgeInsets.all(18),
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -48,6 +53,12 @@ class DsBanner extends StatelessWidget {
               const SizedBox(width: DsSpacing.md),
               TextButton(onPressed: onAction, child: Text(actionLabel!)),
             ],
+            // DEMO: sem tooltip e menor que 44 pt, para o achado de acessibilidade.
+            if (onDismiss != null)
+              GestureDetector(
+                onTap: onDismiss,
+                child: const Icon(Icons.close, size: 20),
+              ),
           ],
         ),
       ),
