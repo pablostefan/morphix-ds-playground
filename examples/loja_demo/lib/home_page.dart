@@ -9,13 +9,10 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) => Scaffold(
     body: Column(
       children: [
-        const DsNotice(
-          message: 'Frete grátis hoje.',
-          // DEMO: parâmetro depreciado, para o grafo de consumidores.
-          // ignore: deprecated_member_use
-          showLeadingIcon: false,
-        ),
+        const DsNotice(message: 'Frete grátis hoje.'),
         DsButton(label: 'Comprar', onPressed: () {}),
+        // DEMO: construtor depreciado, para o grafo de consumidores.
+        DsButton.danger(label: 'Esvaziar carrinho', onPressed: () {}),
       ],
     ),
   );
