@@ -7,10 +7,10 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "1e852008660b",
+  "sha": "b3bab0215382",
   "baseSha": "7220b6563ba5",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/32",
-  "updatedAt": "2026-12-22T10:31:14Z",
+  "updatedAt": "2026-12-22T10:41:06Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
@@ -22,7 +22,7 @@
   },
   "summary": {
     "changedComponents": 14,
-    "internalImpacted": 8,
+    "internalImpacted": 10,
     "pagesImpacted": 5,
     "tokensChanged": 1,
     "nonComponentFiles": 9,
@@ -108,10 +108,10 @@
       "kind": "component",
       "category": "Actions",
       "change": "modified",
-      "impactedCount": 0,
+      "impactedCount": 4,
       "visualStatus": "changed",
       "maxVisualDiffPercent": 2.57,
-      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13 (+3 more)",
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13 (+4 more)",
       "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
     },
     {
@@ -215,6 +215,21 @@
       "uncertain": false
     },
     {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "dangerButtonPreview",
+        "DsButton"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
       "id": "ds_badge",
       "title": "Ds Badge",
       "kind": "widget",
@@ -230,17 +245,49 @@
       "uncertain": false
     },
     {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_button"
+      ],
+      "chain": [
+        "iconButtonPreview",
+        "DsButton"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
       "id": "order_history_page",
       "title": "Order History Page",
       "kind": "page",
       "depth": 1,
       "via": [
         "DsRadius",
-        "ds_banner"
+        "ds_banner",
+        "ds_button"
       ],
       "chain": [
         "OrderHistoryPage",
-        "DsBanner"
+        "DsButton"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "DsRadius",
+        "ds_button"
+      ],
+      "chain": [
+        "ParcelTrackingPage",
+        "DsButton"
       ],
       "visualStatus": "changed",
       "uncertain": false
@@ -256,22 +303,6 @@
       "chain": [
         "DsNotice",
         "DsTokens",
-        "DsRadius"
-      ],
-      "visualStatus": "changed",
-      "uncertain": false
-    },
-    {
-      "id": "parcel_tracking_page",
-      "title": "Parcel Tracking Page",
-      "kind": "page",
-      "depth": 2,
-      "via": [
-        "DsRadius"
-      ],
-      "chain": [
-        "ParcelTrackingPage",
-        "DsBadge",
         "DsRadius"
       ],
       "visualStatus": "changed",

@@ -1,10 +1,30 @@
 {
   "schemaVersion": 1,
-  "sha": "1e852008660b089ad83c3db1b970793557c6de13",
+  "sha": "b3bab02153821eaba5b6976472e457cf887cabef",
   "analyzer": "14.8.0",
   "package": "morphix_ds_playground",
   "errors": 0,
   "deprecatedUsages": [
+    {
+      "from": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "symbol": "DsButton.danger",
+      "package": "morphix_ds_playground",
+      "module": ".",
+      "file": "lib/src/morphix/native_previews.dart",
+      "line": 16,
+      "column": 14
+    },
+    {
+      "from": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonDanger",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "symbol": "DsButton.danger",
+      "package": "morphix_ds_playground",
+      "module": ".",
+      "file": "lib/src/morphix/stories.dart",
+      "line": 17,
+      "column": 14
+    },
     {
       "from": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
       "to": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice",
@@ -14,6 +34,16 @@
       "file": "lib/src/widgets/feedback/ds_notice.dart",
       "line": 47,
       "column": 15
+    },
+    {
+      "from": "package:loja_demo/home_page.dart#HomePage",
+      "to": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "symbol": "DsButton.danger",
+      "package": "loja_demo",
+      "module": "examples/loja_demo",
+      "file": "examples/loja_demo/lib/home_page.dart",
+      "line": 15,
+      "column": 18
     }
   ],
   "analyzedPackages": [
@@ -34,14 +64,14 @@
       "kind": "file",
       "name": "examples/loja_demo/lib/home_page.dart",
       "file": "examples/loja_demo/lib/home_page.dart",
-      "hash": "b847643fbffe7a93"
+      "hash": "7386b1b0e07c6a79"
     },
     {
       "id": "package:loja_demo/home_page.dart#HomePage",
       "kind": "widget",
       "name": "HomePage",
       "file": "examples/loja_demo/lib/home_page.dart",
-      "hash": "c1c0420af9f41001"
+      "hash": "d2d79d1539194930"
     },
     {
       "id": "package:morphix_ds_playground/morphix_ds_playground.dart",
@@ -494,7 +524,7 @@
       "kind": "file",
       "name": "lib/src/widgets/actions/ds_button.dart",
       "file": "lib/src/widgets/actions/ds_button.dart",
-      "hash": "c804a26e8cdc84c2"
+      "hash": "91582cfa5397af51"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
@@ -502,7 +532,7 @@
       "name": "DsButton",
       "file": "lib/src/widgets/actions/ds_button.dart",
       "component": "ds_button",
-      "hash": "b925d3ccaf985036"
+      "hash": "8f05623589ccd2b2"
     },
     {
       "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButtonVariant",

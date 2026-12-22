@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sha": "1e852008660b089ad83c3db1b970793557c6de13",
+  "sha": "b3bab02153821eaba5b6976472e457cf887cabef",
   "baseSha": "7220b6563ba52042377b60ee395c2c080f83afb9",
   "mode": "deterministic",
   "evidence": "graph",
@@ -637,7 +637,7 @@
         {
           "code": "dependency_explains",
           "effect": "intentional",
-          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsBanner` explains the change",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsButton` explains the change",
           "file": "lib/src/tokens/ds_spacing.dart",
           "line": 13
         }
@@ -676,7 +676,7 @@
         ],
         "path": [
           "OrderHistoryPage",
-          "DsBanner"
+          "DsButton"
         ],
         "files": [
           {
@@ -701,7 +701,7 @@
     "ds_button": {
       "verdict": "unknown",
       "confidence": "high",
-      "headline": "md 12 → 16 in ds_spacing.dart:13 (+3 more)",
+      "headline": "md 12 → 16 in ds_spacing.dart:13 (+4 more)",
       "reasons": [
         {
           "code": "structural_change",
@@ -733,6 +733,12 @@
           "line": 13,
           "before": "12",
           "after": "16"
+        },
+        {
+          "file": "lib/src/widgets/actions/ds_button.dart",
+          "line": 33,
+          "before": "",
+          "after": "@Deprecated('Use DsButton(variant: DsButtonVariant.danger).')"
         }
       ],
       "affects": [
@@ -740,8 +746,7 @@
         "primary",
         "danger",
         "playground",
-        "icone",
-        "loading"
+        "icone"
       ],
       "note": "",
       "deterministic": {
@@ -798,15 +803,6 @@
               "light",
               "dark"
             ]
-          },
-          {
-            "id": "loading",
-            "name": "Loading",
-            "percent": 1.47,
-            "themes": [
-              "light",
-              "dark"
-            ]
           }
         ],
         "path": [],
@@ -819,6 +815,11 @@
           },
           {
             "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          },
+          {
+            "path": "lib/src/widgets/actions/ds_button.dart",
             "change": "modified",
             "cosmetic": false
           }
@@ -853,6 +854,13 @@
             "name": "md",
             "before": "12",
             "after": "16"
+          },
+          {
+            "file": "lib/src/widgets/actions/ds_button.dart",
+            "line": 33,
+            "kind": "code",
+            "before": "",
+            "after": "@Deprecated('Use DsButton(variant: DsButtonVariant.danger).')"
           }
         ]
       }
@@ -865,7 +873,7 @@
         {
           "code": "dependency_explains",
           "effect": "intentional",
-          "text": "md `12` → `16` in `ds_spacing.dart:13` explains the change",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsButton` explains the change",
           "file": "lib/src/tokens/ds_spacing.dart",
           "line": 13
         }
@@ -902,7 +910,10 @@
             ]
           }
         ],
-        "path": [],
+        "path": [
+          "iconButtonPreview",
+          "DsButton"
+        ],
         "files": [
           {
             "path": "lib/src/tokens/ds_spacing.dart",
@@ -931,7 +942,7 @@
         {
           "code": "dependency_explains",
           "effect": "intentional",
-          "text": "md `12` → `16` in `ds_spacing.dart:13` explains the change",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsButton` explains the change",
           "file": "lib/src/tokens/ds_spacing.dart",
           "line": 13
         }
@@ -968,7 +979,10 @@
             ]
           }
         ],
-        "path": [],
+        "path": [
+          "dangerButtonPreview",
+          "DsButton"
+        ],
         "files": [
           {
             "path": "lib/src/tokens/ds_spacing.dart",
@@ -1201,7 +1215,7 @@
         {
           "code": "dependency_explains",
           "effect": "intentional",
-          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsRadius` explains the change",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsButton` explains the change",
           "file": "lib/src/tokens/ds_spacing.dart",
           "line": 13
         }
@@ -1250,8 +1264,7 @@
         ],
         "path": [
           "ParcelTrackingPage",
-          "DsBadge",
-          "DsRadius"
+          "DsButton"
         ],
         "files": [
           {

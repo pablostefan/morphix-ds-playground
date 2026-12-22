@@ -109,6 +109,14 @@
       "file": "lib/src/tokens/ds_spacing.dart"
     },
     {
+      "id": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
+      "name": "DsButton",
+      "kind": "widget",
+      "change": "modified",
+      "file": "lib/src/widgets/actions/ds_button.dart",
+      "component": "ds_button"
+    },
+    {
       "id": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner",
       "name": "DsBanner",
       "kind": "widget",
@@ -149,6 +157,66 @@
       "uncertain": false
     },
     {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#dangerButtonPreview",
+      "name": "dangerButtonPreview",
+      "kind": "story",
+      "component": "danger_button",
+      "depth": 1,
+      "path": [
+        "dangerButtonPreview",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/native_previews.dart#iconButtonPreview",
+      "name": "iconButtonPreview",
+      "kind": "story",
+      "component": "icon_button",
+      "depth": 1,
+      "path": [
+        "iconButtonPreview",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonDanger",
+      "name": "dsButtonDanger",
+      "kind": "story",
+      "component": "ds_button",
+      "depth": 1,
+      "path": [
+        "dsButtonDanger",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/morphix/stories.dart#dsButtonIcon",
+      "name": "dsButtonIcon",
+      "kind": "story",
+      "component": "ds_button",
+      "depth": 1,
+      "path": [
+        "dsButtonIcon",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+      ],
+      "uncertain": false
+    },
+    {
       "id": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage",
       "name": "OrderHistoryPage",
       "kind": "widget",
@@ -156,11 +224,28 @@
       "depth": 1,
       "path": [
         "OrderHistoryPage",
-        "DsBanner"
+        "DsButton"
       ],
       "via": [
         "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton",
         "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+      ],
+      "uncertain": false
+    },
+    {
+      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
+      "name": "ParcelTrackingPage",
+      "kind": "widget",
+      "component": "parcel_tracking_page",
+      "depth": 1,
+      "path": [
+        "ParcelTrackingPage",
+        "DsButton"
+      ],
+      "via": [
+        "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius",
+        "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
       ],
       "uncertain": false
     },
@@ -201,22 +286,6 @@
       "path": [
         "_NoticeHarnessState",
         "DsTokens",
-        "DsRadius"
-      ],
-      "via": [
-        "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsRadius"
-      ],
-      "uncertain": false
-    },
-    {
-      "id": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage",
-      "name": "ParcelTrackingPage",
-      "kind": "widget",
-      "component": "parcel_tracking_page",
-      "depth": 2,
-      "path": [
-        "ParcelTrackingPage",
-        "DsBadge",
         "DsRadius"
       ],
       "via": [
@@ -369,13 +438,13 @@
       "depth": 0
     },
     "danger_button": {
-      "role": "global",
+      "role": "dependent",
       "via": [
-        "buildDsTheme"
+        "ds_button"
       ],
       "path": [
-        "buildDsTheme",
-        "DsRadius"
+        "dangerButtonPreview",
+        "DsButton"
       ],
       "depth": 1
     },
@@ -410,15 +479,12 @@
       "depth": 0
     },
     "ds_button": {
-      "role": "global",
-      "via": [
-        "buildDsTheme"
-      ],
+      "role": "changed",
+      "via": [],
       "path": [
-        "buildDsTheme",
-        "DsRadius"
+        "DsButton"
       ],
-      "depth": 1
+      "depth": 0
     },
     "ds_card": {
       "role": "global",
@@ -464,13 +530,13 @@
       "depth": 2
     },
     "icon_button": {
-      "role": "global",
+      "role": "dependent",
       "via": [
-        "buildDsTheme"
+        "ds_button"
       ],
       "path": [
-        "buildDsTheme",
-        "DsRadius"
+        "iconButtonPreview",
+        "DsButton"
       ],
       "depth": 1
     },
@@ -478,25 +544,26 @@
       "role": "dependent",
       "via": [
         "DsRadius",
-        "ds_banner"
+        "ds_banner",
+        "ds_button"
       ],
       "path": [
         "OrderHistoryPage",
-        "DsBanner"
+        "DsButton"
       ],
       "depth": 1
     },
     "parcel_tracking_page": {
       "role": "dependent",
       "via": [
-        "DsRadius"
+        "DsRadius",
+        "ds_button"
       ],
       "path": [
         "ParcelTrackingPage",
-        "DsBadge",
-        "DsRadius"
+        "DsButton"
       ],
-      "depth": 2
+      "depth": 1
     },
     "signup_flow": {
       "role": "changed",
