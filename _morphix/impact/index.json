@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T10:41:08Z",
+  "generatedAt": "2026-12-22T19:59:40Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,26 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "33",
+      "title": "ci: usa o Morphix da main no Azure e libera o approve para os dois CIs",
+      "branch": "claude/project-thread-8kxt66",
+      "branchSlug": "claude-project-thread-8kxt66",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "8f7eb0d00a39",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/33",
+      "updatedAt": "2026-12-22T19:59:38Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "pagesImpacted": 0,
+      "visuallyChanged": 0,
+      "globalChange": false
+    },
     {
       "number": "32",
       "title": "[Teste] Demonstra as funcionalidades do Morphix, não integrar",

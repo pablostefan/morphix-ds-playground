@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "number": "33",
+  "title": "ci: usa o Morphix da main no Azure e libera o approve para os dois CIs",
+  "branch": "claude/project-thread-8kxt66",
+  "branchSlug": "claude-project-thread-8kxt66",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "8f7eb0d00a39",
+  "baseSha": "7220b6563ba5",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/33",
+  "updatedAt": "2026-12-22T19:59:38Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 2,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    ".github/workflows/morphix.yml",
+    "azure-pipelines-morphix.yml"
+  ],
+  "externalImpact": null
+}
