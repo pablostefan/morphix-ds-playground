@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "sha": "8f7eb0d00a395133bd83fb27ebe6645d42435423",
+  "sha": "3e73cff6e7af56df88fa2b5a2fa6f5c8891c812c",
   "baseSha": "7220b6563ba52042377b60ee395c2c080f83afb9",
   "axes": {
     "visual": {
       "enabled": true,
       "changedComponents": 0,
       "changedStories": 0,
-      "totalStories": 38,
+      "totalStories": 26,
       "maxPercent": 0.34
     },
     "impact": {
@@ -27,122 +27,178 @@
     "explain": {
       "enabled": true,
       "mode": "deterministic",
-      "components": 0
+      "components": 7
     },
     "fuzz": {
       "enabled": true,
-      "components": 0,
-      "findings": 0,
-      "overflow": 0,
+      "components": 1,
+      "findings": 1,
+      "overflow": 1,
       "layout": 0,
       "exception": 0,
       "comparison": "available",
       "newFindings": 0,
-      "storiesRun": 0,
-      "casesRun": 0,
+      "storiesRun": 26,
+      "casesRun": 237,
       "truncated": false,
       "blocking": 0
     },
     "a11y": {
       "enabled": true,
-      "findings": 2,
+      "findings": 6,
       "newFindings": 0,
-      "readingChanges": 0,
-      "components": 0,
+      "problems": 3,
+      "newProblems": 0,
+      "readingChanges": 3,
+      "components": 2,
       "baseAvailable": true,
       "blocking": 0
     }
   },
   "components": {
-    "banner": {
-      "visual": {
-        "status": "unchanged",
-        "maxContentDiffPercent": 0
-      },
-      "impact": null,
-      "explain": null,
-      "figma": null
-    },
-    "card": {
-      "visual": {
-        "status": "unchanged",
-        "maxContentDiffPercent": 0
-      },
-      "impact": null,
-      "explain": null,
-      "figma": null
-    },
-    "danger_button": {
-      "visual": {
-        "status": "unchanged",
-        "maxContentDiffPercent": 0
-      },
-      "impact": null,
-      "explain": null,
-      "figma": null
-    },
-    "delivery_points_page": {
-      "visual": {
-        "status": "unchanged",
-        "maxContentDiffPercent": 0
-      },
-      "impact": null,
-      "explain": null,
-      "figma": null
-    },
     "ds_avatar": {
+      "change": "modified",
       "visual": {
         "status": "unchanged",
         "maxContentDiffPercent": 0
       },
       "impact": null,
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
       "figma": null
     },
     "ds_badge": {
+      "change": "modified",
       "visual": {
         "status": "unchanged",
         "maxContentDiffPercent": 0
       },
       "impact": null,
-      "explain": null,
-      "figma": null
-    },
-    "ds_banner": {
-      "visual": {
-        "status": "unchanged",
-        "maxContentDiffPercent": 0
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
       },
-      "impact": null,
-      "explain": null,
       "figma": null
     },
     "ds_button": {
+      "change": "modified",
       "visual": {
         "status": "unchanged",
         "maxContentDiffPercent": 0.34
       },
       "impact": null,
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
       "figma": null
     },
-    "ds_card": {
+    "ds_text_field": {
+      "change": "modified",
       "visual": {
         "status": "unchanged",
         "maxContentDiffPercent": 0
       },
       "impact": null,
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
       "figma": null
     },
-    "ds_notice": {
+    "order_history_page": {
+      "change": "modified",
       "visual": {
         "status": "unchanged",
         "maxContentDiffPercent": 0
       },
       "impact": null,
-      "explain": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
+      "figma": null,
+      "fuzz": {
+        "findings": 1,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 53 pixels on the right. (order_history_page.dart:45) · default · narrow + large text · 320 px · 2x"
+      },
+      "a11y": {
+        "findings": 1,
+        "newFindings": 0,
+        "readingChanges": 1,
+        "headline": "Reading changed: Atenção: On its way"
+      }
+    },
+    "parcel_tracking_page": {
+      "change": "modified",
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
       "figma": null
+    },
+    "signup_flow": {
+      "change": "modified",
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": null,
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change: only comments or formatting changed",
+        "reasons": [
+          "cosmetic_only"
+        ]
+      },
+      "figma": null
+    },
+    "banner": {
+      "visual": null,
+      "impact": null,
+      "explain": null,
+      "figma": null,
+      "a11y": {
+        "findings": 0,
+        "newFindings": 0,
+        "readingChanges": 2,
+        "headline": "Reading changed: Nao foi possivel salvar."
+      }
     }
   }
 }

@@ -1,11 +1,29 @@
 {
   "schemaVersion": 1,
   "readingLocale": "pt-BR",
+  "checks": [
+    "missing_label",
+    "image_unlabeled",
+    "redundant_role",
+    "duplicate_label",
+    "reading_order",
+    "touch_target",
+    "offscreen",
+    "nothing_read",
+    "split_group"
+  ],
   "stories": [
     {
       "component": "banner",
       "story": "claro",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__claro__1.0.png",
+        "width": 365.0,
+        "height": 96.0
+      },
       "reading": [
         "1. Nao foi possivel salvar.",
         "2. Tentar de novo, esmaecido, botão"
@@ -15,9 +33,9 @@
           "label": "Nao foi possivel salvar.",
           "rect": [
             48.0,
-            16.0,
-            88.60000610351562,
-            100.0
+            30.0,
+            149.5068359375,
+            20.0
           ]
         },
         {
@@ -27,9 +45,9 @@
             "disabled"
           ],
           "rect": [
-            152.60000610351562,
-            42.0,
-            221.39999389648438,
+            213.5068359375,
+            16.0,
+            118.5738296508789,
             48.0
           ]
         }
@@ -40,38 +58,13 @@
       "component": "banner",
       "story": "claro",
       "textScale": 2.0,
-      "reading": [
-        "1. Tentar de novo, esmaecido, botão"
-      ],
-      "nodes": [
-        {
-          "label": "Tentar de novo",
-          "flags": [
-            "button",
-            "disabled"
-          ],
-          "rect": [
-            64.0,
-            398.0,
-            409.3999938964844,
-            48.0
-          ]
-        }
-      ],
-      "findings": [
-        {
-          "kind": "offscreen",
-          "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
-          "positions": [
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "component": "banner",
-      "story": "escuro",
-      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__claro__2.0.png",
+        "width": 390.0,
+        "height": 168.0
+      },
       "reading": [
         "1. Nao foi possivel salvar.",
         "2. Tentar de novo, esmaecido, botão"
@@ -82,8 +75,8 @@
           "rect": [
             48.0,
             16.0,
-            88.60000610351562,
-            100.0
+            106.25234985351562,
+            120.0
           ]
         },
         {
@@ -93,9 +86,50 @@
             "disabled"
           ],
           "rect": [
-            152.60000610351562,
-            42.0,
-            221.39999389648438,
+            170.25234985351562,
+            52.0,
+            203.74765014648438,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "banner",
+      "story": "escuro",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__escuro__1.0.png",
+        "width": 365.0,
+        "height": 96.0
+      },
+      "reading": [
+        "1. Nao foi possivel salvar.",
+        "2. Tentar de novo, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Nao foi possivel salvar.",
+          "rect": [
+            48.0,
+            30.0,
+            149.5068359375,
+            20.0
+          ]
+        },
+        {
+          "label": "Tentar de novo",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            213.5068359375,
+            16.0,
+            118.5738296508789,
             48.0
           ]
         }
@@ -106,10 +140,27 @@
       "component": "banner",
       "story": "escuro",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__escuro__2.0.png",
+        "width": 390.0,
+        "height": 168.0
+      },
       "reading": [
-        "1. Tentar de novo, esmaecido, botão"
+        "1. Nao foi possivel salvar.",
+        "2. Tentar de novo, esmaecido, botão"
       ],
       "nodes": [
+        {
+          "label": "Nao foi possivel salvar.",
+          "rect": [
+            48.0,
+            16.0,
+            106.25234985351562,
+            120.0
+          ]
+        },
         {
           "label": "Tentar de novo",
           "flags": [
@@ -117,33 +168,46 @@
             "disabled"
           ],
           "rect": [
-            64.0,
-            398.0,
-            409.3999938964844,
+            170.25234985351562,
+            52.0,
+            203.74765014648438,
             48.0
           ]
         }
       ],
-      "findings": [
-        {
-          "kind": "offscreen",
-          "message": "\"Tentar de novo\" leaves the screen with text at 2x (Larger Text).",
-          "positions": [
-            1
-          ]
-        }
-      ]
+      "findings": []
     },
     {
       "component": "card",
       "story": "cartao",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "card__cartao__1.0.png",
+        "width": 336.0,
+        "height": 156.0
+      },
       "reading": [
         "1. Plano Pro\nR$ 29 por mes"
       ],
       "nodes": [
         {
           "label": "Plano Pro\nR$ 29 por mes",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              70.9906234741211,
+              24.0
+            ],
+            [
+              20.0,
+              52.0,
+              93.333984375,
+              20.0
+            ]
+          ],
           "rect": [
             0.0,
             0.0,
@@ -158,12 +222,33 @@
       "component": "card",
       "story": "cartao",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "card__cartao__2.0.png",
+        "width": 336.0,
+        "height": 156.0
+      },
       "reading": [
         "1. Plano Pro\nR$ 29 por mes"
       ],
       "nodes": [
         {
           "label": "Plano Pro\nR$ 29 por mes",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              140.63125610351562,
+              48.0
+            ],
+            [
+              20.0,
+              76.0,
+              183.41796875,
+              40.0
+            ]
+          ],
           "rect": [
             0.0,
             0.0,
@@ -178,6 +263,13 @@
       "component": "danger_button",
       "story": "acao_destrutiva",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "danger_button__acao_destrutiva__1.0.png",
+        "width": 147.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Excluir conta, botão"
       ],
@@ -193,7 +285,7 @@
           "rect": [
             0.0,
             0.0,
-            231.3000030517578,
+            130.1007843017578,
             48.0
           ]
         }
@@ -204,6 +296,13 @@
       "component": "danger_button",
       "story": "acao_destrutiva",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "danger_button__acao_destrutiva__2.0.png",
+        "width": 203.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Excluir conta, botão"
       ],
@@ -219,7 +318,7 @@
           "rect": [
             0.0,
             0.0,
-            389.29998779296875,
+            186.9015655517578,
             48.0
           ]
         }
@@ -230,6 +329,13 @@
       "component": "delivery_points_page",
       "story": "ok",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__ok__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Pickup locations, cabeçalho",
         "2. Pickup point 1\nExemplo",
@@ -245,12 +351,26 @@
           "rect": [
             16.0,
             14.0,
-            352.0,
+            161.7236328125,
             28.0
           ]
         },
         {
           "label": "Pickup point 1\nExemplo",
+          "parts": [
+            [
+              36.0,
+              92.0,
+              104.5218734741211,
+              24.0
+            ],
+            [
+              36.0,
+              124.0,
+              55.4326171875,
+              20.0
+            ]
+          ],
           "rect": [
             16.0,
             72.0,
@@ -260,6 +380,20 @@
         },
         {
           "label": "Pickup point 2\nExemplo",
+          "parts": [
+            [
+              36.0,
+              184.0,
+              104.5218734741211,
+              24.0
+            ],
+            [
+              36.0,
+              216.0,
+              55.4326171875,
+              20.0
+            ]
+          ],
           "rect": [
             16.0,
             164.0,
@@ -269,6 +403,20 @@
         },
         {
           "label": "Pickup point 3\nExemplo",
+          "parts": [
+            [
+              36.0,
+              276.0,
+              104.5218734741211,
+              24.0
+            ],
+            [
+              36.0,
+              308.0,
+              55.4326171875,
+              20.0
+            ]
+          ],
           "rect": [
             16.0,
             256.0,
@@ -283,6 +431,13 @@
       "component": "delivery_points_page",
       "story": "ok",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__ok__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Pickup locations, cabeçalho",
         "2. Pickup point 1\nExemplo",
@@ -298,35 +453,77 @@
           "rect": [
             16.0,
             9.5,
-            358.0,
+            216.62696838378906,
             37.0
           ]
         },
         {
           "label": "Pickup point 1\nExemplo",
+          "parts": [
+            [
+              36.0,
+              92.0,
+              206.94375610351562,
+              48.0
+            ],
+            [
+              36.0,
+              148.0,
+              109.115234375,
+              40.0
+            ]
+          ],
           "rect": [
             16.0,
             72.0,
             358.0,
-            184.0
+            136.0
           ]
         },
         {
           "label": "Pickup point 2\nExemplo",
+          "parts": [
+            [
+              36.0,
+              228.0,
+              206.94375610351562,
+              48.0
+            ],
+            [
+              36.0,
+              284.0,
+              109.115234375,
+              40.0
+            ]
+          ],
           "rect": [
             16.0,
-            256.0,
+            208.0,
             358.0,
-            184.0
+            136.0
           ]
         },
         {
           "label": "Pickup point 3\nExemplo",
+          "parts": [
+            [
+              36.0,
+              364.0,
+              206.94375610351562,
+              48.0
+            ],
+            [
+              36.0,
+              420.0,
+              109.115234375,
+              40.0
+            ]
+          ],
           "rect": [
             16.0,
-            440.0,
+            344.0,
             358.0,
-            184.0
+            136.0
           ]
         }
       ],
@@ -336,6 +533,13 @@
       "component": "delivery_points_page",
       "story": "empty",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__empty__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Pickup locations, cabeçalho",
         "2. No pickup locations nearby."
@@ -349,16 +553,16 @@
           "rect": [
             16.0,
             14.0,
-            352.0,
+            161.7236328125,
             28.0
           ]
         },
         {
           "label": "No pickup locations nearby.",
           "rect": [
-            2.625,
+            105.78271484375,
             440.0,
-            384.75,
+            178.4345703125,
             20.0
           ]
         }
@@ -369,6 +573,13 @@
       "component": "delivery_points_page",
       "story": "empty",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__empty__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Pickup locations, cabeçalho",
         "2. No pickup locations nearby."
@@ -382,49 +593,16 @@
           "rect": [
             16.0,
             9.5,
-            358.0,
+            216.62696838378906,
             37.0
           ]
         },
         {
           "label": "No pickup locations nearby.",
           "rect": [
-            0.0,
-            390.0,
-            390.0,
-            120.0
-          ]
-        }
-      ],
-      "findings": []
-    },
-    {
-      "component": "delivery_points_page",
-      "story": "error",
-      "textScale": 1.0,
-      "reading": [
-        "1. Pickup locations, cabeçalho",
-        "2. Could not load pickup locations."
-      ],
-      "nodes": [
-        {
-          "label": "Pickup locations",
-          "flags": [
-            "header"
-          ],
-          "rect": [
-            16.0,
-            14.0,
-            352.0,
-            28.0
-          ]
-        },
-        {
-          "label": "Could not load pickup locations.",
-          "rect": [
-            0.0,
+            19.9404296875,
             430.0,
-            390.0,
+            350.119140625,
             40.0
           ]
         }
@@ -434,7 +612,54 @@
     {
       "component": "delivery_points_page",
       "story": "error",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__error__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Could not load pickup locations."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            161.7236328125,
+            28.0
+          ]
+        },
+        {
+          "label": "Could not load pickup locations.",
+          "rect": [
+            91.34912109375,
+            440.0,
+            207.3017578125,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "error",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__error__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Pickup locations, cabeçalho",
         "2. Could not load pickup locations."
@@ -448,78 +673,12 @@
           "rect": [
             16.0,
             9.5,
-            358.0,
+            216.62696838378906,
             37.0
           ]
         },
         {
           "label": "Could not load pickup locations.",
-          "rect": [
-            0.0,
-            390.0,
-            390.0,
-            120.0
-          ]
-        }
-      ],
-      "findings": []
-    },
-    {
-      "component": "delivery_points_page",
-      "story": "loading",
-      "textScale": 1.0,
-      "reading": [
-        "1. Pickup locations, cabeçalho",
-        "2. Searching nearby…"
-      ],
-      "nodes": [
-        {
-          "label": "Pickup locations",
-          "flags": [
-            "header"
-          ],
-          "rect": [
-            16.0,
-            14.0,
-            352.0,
-            28.0
-          ]
-        },
-        {
-          "label": "Searching nearby…",
-          "rect": [
-            73.875,
-            440.0,
-            242.25,
-            20.0
-          ]
-        }
-      ],
-      "findings": []
-    },
-    {
-      "component": "delivery_points_page",
-      "story": "loading",
-      "textScale": 2.0,
-      "reading": [
-        "1. Pickup locations, cabeçalho",
-        "2. Searching nearby…"
-      ],
-      "nodes": [
-        {
-          "label": "Pickup locations",
-          "flags": [
-            "header"
-          ],
-          "rect": [
-            16.0,
-            9.5,
-            358.0,
-            37.0
-          ]
-        },
-        {
-          "label": "Searching nearby…",
           "rect": [
             0.0,
             410.0,
@@ -531,9 +690,96 @@
       "findings": []
     },
     {
+      "component": "delivery_points_page",
+      "story": "loading",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__loading__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Searching nearby…"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            161.7236328125,
+            28.0
+          ]
+        },
+        {
+          "label": "Searching nearby…",
+          "rect": [
+            134.89599609375,
+            440.0,
+            120.2080078125,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "loading",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__loading__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Searching nearby…"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            216.62696838378906,
+            37.0
+          ]
+        },
+        {
+          "label": "Searching nearby…",
+          "rect": [
+            76.9169921875,
+            430.0,
+            236.166015625,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
       "component": "ds_avatar",
       "story": "small",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__small__1.0.png",
+        "width": 40.0,
+        "height": 40.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -554,6 +800,13 @@
       "component": "ds_avatar",
       "story": "small",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__small__2.0.png",
+        "width": 40.0,
+        "height": 40.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -574,6 +827,13 @@
       "component": "ds_avatar",
       "story": "medium",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__medium__1.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -594,6 +854,13 @@
       "component": "ds_avatar",
       "story": "medium",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__medium__2.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -614,6 +881,13 @@
       "component": "ds_avatar",
       "story": "large",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__large__1.0.png",
+        "width": 80.0,
+        "height": 80.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -634,6 +908,13 @@
       "component": "ds_avatar",
       "story": "large",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__large__2.0.png",
+        "width": 80.0,
+        "height": 80.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -654,6 +935,13 @@
       "component": "ds_avatar",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__playground__1.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -674,6 +962,13 @@
       "component": "ds_avatar",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__playground__2.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Ana Souza"
       ],
@@ -694,6 +989,13 @@
       "component": "ds_badge",
       "story": "neutral",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__neutral__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
       "reading": [
         "1. Novo"
       ],
@@ -703,7 +1005,7 @@
           "rect": [
             0.0,
             0.0,
-            82.0,
+            61.943359375,
             24.0
           ]
         }
@@ -714,6 +1016,13 @@
       "component": "ds_badge",
       "story": "neutral",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__neutral__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Novo"
       ],
@@ -723,7 +1032,7 @@
           "rect": [
             0.0,
             0.0,
-            130.0,
+            89.88671875,
             40.0
           ]
         }
@@ -734,6 +1043,13 @@
       "component": "ds_badge",
       "story": "success",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__success__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
       "reading": [
         "1. Sucesso: Novo"
       ],
@@ -743,7 +1059,7 @@
           "rect": [
             0.0,
             0.0,
-            82.0,
+            61.943359375,
             24.0
           ]
         }
@@ -754,6 +1070,13 @@
       "component": "ds_badge",
       "story": "success",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__success__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Sucesso: Novo"
       ],
@@ -763,7 +1086,7 @@
           "rect": [
             0.0,
             0.0,
-            130.0,
+            89.88671875,
             40.0
           ]
         }
@@ -774,6 +1097,13 @@
       "component": "ds_badge",
       "story": "warning",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__warning__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
       "reading": [
         "1. Atenção: Novo"
       ],
@@ -783,7 +1113,7 @@
           "rect": [
             0.0,
             0.0,
-            82.0,
+            61.943359375,
             24.0
           ]
         }
@@ -794,6 +1124,13 @@
       "component": "ds_badge",
       "story": "warning",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__warning__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Atenção: Novo"
       ],
@@ -803,7 +1140,7 @@
           "rect": [
             0.0,
             0.0,
-            130.0,
+            89.88671875,
             40.0
           ]
         }
@@ -814,6 +1151,13 @@
       "component": "ds_badge",
       "story": "error",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__error__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
       "reading": [
         "1. Erro: Novo"
       ],
@@ -823,7 +1167,7 @@
           "rect": [
             0.0,
             0.0,
-            82.0,
+            61.943359375,
             24.0
           ]
         }
@@ -834,6 +1178,13 @@
       "component": "ds_badge",
       "story": "error",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__error__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Erro: Novo"
       ],
@@ -843,7 +1194,7 @@
           "rect": [
             0.0,
             0.0,
-            130.0,
+            89.88671875,
             40.0
           ]
         }
@@ -854,6 +1205,13 @@
       "component": "ds_badge",
       "story": "dense",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__dense__1.0.png",
+        "width": 62.0,
+        "height": 36.0
+      },
       "reading": [
         "1. Novo"
       ],
@@ -863,7 +1221,7 @@
           "rect": [
             0.0,
             0.0,
-            66.0,
+            45.943359375,
             20.0
           ]
         }
@@ -874,6 +1232,13 @@
       "component": "ds_badge",
       "story": "dense",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__dense__2.0.png",
+        "width": 90.0,
+        "height": 52.0
+      },
       "reading": [
         "1. Novo"
       ],
@@ -883,7 +1248,7 @@
           "rect": [
             0.0,
             0.0,
-            114.0,
+            73.88671875,
             36.0
           ]
         }
@@ -894,6 +1259,13 @@
       "component": "ds_badge",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__playground__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
       "reading": [
         "1. Novo"
       ],
@@ -903,7 +1275,7 @@
           "rect": [
             0.0,
             0.0,
-            82.0,
+            61.943359375,
             24.0
           ]
         }
@@ -914,6 +1286,13 @@
       "component": "ds_badge",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__playground__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
       "reading": [
         "1. Novo"
       ],
@@ -923,7 +1302,7 @@
           "rect": [
             0.0,
             0.0,
-            130.0,
+            89.88671875,
             40.0
           ]
         }
@@ -934,6 +1313,13 @@
       "component": "ds_banner",
       "story": "info",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__info__1.0.png",
+        "width": 247.0,
+        "height": 72.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -942,9 +1328,9 @@
           "label": "Seus dados foram salvos.",
           "rect": [
             48.0,
-            16.0,
-            326.0,
-            40.0
+            18.0,
+            166.658203125,
+            20.0
           ]
         }
       ],
@@ -954,6 +1340,13 @@
       "component": "ds_banner",
       "story": "info",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__info__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -964,7 +1357,7 @@
             48.0,
             16.0,
             326.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -974,6 +1367,13 @@
       "component": "ds_banner",
       "story": "success",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__success__1.0.png",
+        "width": 247.0,
+        "height": 72.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -982,9 +1382,9 @@
           "label": "Seus dados foram salvos.",
           "rect": [
             48.0,
-            16.0,
-            326.0,
-            40.0
+            18.0,
+            166.658203125,
+            20.0
           ]
         }
       ],
@@ -994,6 +1394,13 @@
       "component": "ds_banner",
       "story": "success",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__success__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -1004,7 +1411,7 @@
             48.0,
             16.0,
             326.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1014,6 +1421,13 @@
       "component": "ds_banner",
       "story": "error",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__error__1.0.png",
+        "width": 247.0,
+        "height": 72.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -1022,9 +1436,9 @@
           "label": "Seus dados foram salvos.",
           "rect": [
             48.0,
-            16.0,
-            326.0,
-            40.0
+            18.0,
+            166.658203125,
+            20.0
           ]
         }
       ],
@@ -1034,6 +1448,13 @@
       "component": "ds_banner",
       "story": "error",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__error__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -1044,7 +1465,7 @@
             48.0,
             16.0,
             326.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1054,6 +1475,13 @@
       "component": "ds_banner",
       "story": "disabled",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__disabled__1.0.png",
+        "width": 247.0,
+        "height": 72.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -1062,9 +1490,9 @@
           "label": "Seus dados foram salvos.",
           "rect": [
             48.0,
-            16.0,
-            326.0,
-            40.0
+            18.0,
+            166.658203125,
+            20.0
           ]
         }
       ],
@@ -1074,6 +1502,13 @@
       "component": "ds_banner",
       "story": "disabled",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__disabled__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -1084,7 +1519,7 @@
             48.0,
             16.0,
             326.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1094,6 +1529,13 @@
       "component": "ds_banner",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__playground__1.0.png",
+        "width": 247.0,
+        "height": 72.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -1102,9 +1544,9 @@
           "label": "Seus dados foram salvos.",
           "rect": [
             48.0,
-            16.0,
-            326.0,
-            40.0
+            18.0,
+            166.658203125,
+            20.0
           ]
         }
       ],
@@ -1114,6 +1556,13 @@
       "component": "ds_banner",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__playground__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Seus dados foram salvos."
       ],
@@ -1124,7 +1573,7 @@
             48.0,
             16.0,
             326.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1134,6 +1583,13 @@
       "component": "ds_button",
       "story": "primary",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__primary__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1149,7 +1605,7 @@
           "rect": [
             0.0,
             0.0,
-            174.9000015258789,
+            110.0884780883789,
             48.0
           ]
         }
@@ -1160,6 +1616,13 @@
       "component": "ds_button",
       "story": "primary",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__primary__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1175,7 +1638,7 @@
           "rect": [
             0.0,
             0.0,
-            276.8999938964844,
+            147.2769546508789,
             48.0
           ]
         }
@@ -1186,6 +1649,13 @@
       "component": "ds_button",
       "story": "secondary",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__secondary__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1201,7 +1671,7 @@
           "rect": [
             0.0,
             0.0,
-            174.9000015258789,
+            110.0884780883789,
             48.0
           ]
         }
@@ -1212,6 +1682,13 @@
       "component": "ds_button",
       "story": "secondary",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__secondary__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1227,7 +1704,7 @@
           "rect": [
             0.0,
             0.0,
-            276.8999938964844,
+            147.2769546508789,
             48.0
           ]
         }
@@ -1238,6 +1715,13 @@
       "component": "ds_button",
       "story": "danger",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1253,7 +1737,7 @@
           "rect": [
             0.0,
             0.0,
-            174.9000015258789,
+            110.0884780883789,
             48.0
           ]
         }
@@ -1264,6 +1748,13 @@
       "component": "ds_button",
       "story": "danger",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1279,7 +1770,7 @@
           "rect": [
             0.0,
             0.0,
-            276.8999938964844,
+            147.2769546508789,
             48.0
           ]
         }
@@ -1290,6 +1781,13 @@
       "component": "ds_button",
       "story": "loading",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__loading__1.0.png",
+        "width": 151.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, esmaecido, botão"
       ],
@@ -1303,7 +1801,7 @@
           "rect": [
             0.0,
             0.0,
-            198.9000015258789,
+            134.0884780883789,
             48.0
           ]
         }
@@ -1314,6 +1812,13 @@
       "component": "ds_button",
       "story": "loading",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__loading__2.0.png",
+        "width": 188.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, esmaecido, botão"
       ],
@@ -1327,7 +1832,7 @@
           "rect": [
             0.0,
             0.0,
-            300.8999938964844,
+            171.2769546508789,
             48.0
           ]
         }
@@ -1338,6 +1843,13 @@
       "component": "ds_button",
       "story": "disabled",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__disabled__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, esmaecido, botão"
       ],
@@ -1351,7 +1863,7 @@
           "rect": [
             0.0,
             0.0,
-            174.9000015258789,
+            110.0884780883789,
             48.0
           ]
         }
@@ -1362,6 +1874,13 @@
       "component": "ds_button",
       "story": "disabled",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__disabled__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, esmaecido, botão"
       ],
@@ -1375,7 +1894,7 @@
           "rect": [
             0.0,
             0.0,
-            276.8999938964844,
+            147.2769546508789,
             48.0
           ]
         }
@@ -1386,6 +1905,13 @@
       "component": "ds_button",
       "story": "icone",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__icone__1.0.png",
+        "width": 130.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Salvar, botão"
       ],
@@ -1401,7 +1927,7 @@
           "rect": [
             0.0,
             0.0,
-            158.5999984741211,
+            113.5169906616211,
             48.0
           ]
         }
@@ -1412,6 +1938,13 @@
       "component": "ds_button",
       "story": "icone",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__icone__2.0.png",
+        "width": 145.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Salvar, botão"
       ],
@@ -1427,7 +1960,7 @@
           "rect": [
             0.0,
             0.0,
-            218.60000610351562,
+            128.4339828491211,
             48.0
           ]
         }
@@ -1438,6 +1971,13 @@
       "component": "ds_button",
       "story": "danger_factory",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger_factory__1.0.png",
+        "width": 107.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Excluir, botão"
       ],
@@ -1453,7 +1993,7 @@
           "rect": [
             0.0,
             0.0,
-            146.6999969482422,
+            90.70000076293945,
             48.0
           ]
         }
@@ -1464,6 +2004,13 @@
       "component": "ds_button",
       "story": "danger_factory",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger_factory__2.0.png",
+        "width": 125.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Excluir, botão"
       ],
@@ -1479,7 +2026,7 @@
           "rect": [
             0.0,
             0.0,
-            220.6999969482422,
+            108.69999694824219,
             48.0
           ]
         }
@@ -1490,6 +2037,13 @@
       "component": "ds_button",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__playground__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1505,7 +2059,7 @@
           "rect": [
             0.0,
             0.0,
-            174.9000015258789,
+            110.0884780883789,
             48.0
           ]
         }
@@ -1516,6 +2070,13 @@
       "component": "ds_button",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__playground__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Continuar, botão"
       ],
@@ -1531,7 +2092,7 @@
           "rect": [
             0.0,
             0.0,
-            276.8999938964844,
+            147.2769546508789,
             48.0
           ]
         }
@@ -1542,16 +2103,37 @@
       "component": "ds_card",
       "story": "default",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__default__1.0.png",
+        "width": 89.0,
+        "height": 108.0
+      },
       "reading": [
         "1. Title\nChild"
       ],
       "nodes": [
         {
           "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              32.5390625,
+              24.0
+            ],
+            [
+              20.0,
+              52.0,
+              32.763671875,
+              20.0
+            ]
+          ],
           "rect": [
             0.0,
             0.0,
-            120.75,
+            72.763671875,
             92.0
           ]
         }
@@ -1562,16 +2144,37 @@
       "component": "ds_card",
       "story": "default",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__default__2.0.png",
+        "width": 121.0,
+        "height": 152.0
+      },
       "reading": [
         "1. Title\nChild"
       ],
       "nodes": [
         {
           "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              64.328125,
+              48.0
+            ],
+            [
+              20.0,
+              76.0,
+              64.27734375,
+              40.0
+            ]
+          ],
           "rect": [
             0.0,
             0.0,
-            200.75,
+            104.328125,
             136.0
           ]
         }
@@ -1582,16 +2185,37 @@
       "component": "ds_card",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__playground__1.0.png",
+        "width": 89.0,
+        "height": 108.0
+      },
       "reading": [
         "1. Title\nChild"
       ],
       "nodes": [
         {
           "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              32.5390625,
+              24.0
+            ],
+            [
+              20.0,
+              52.0,
+              32.763671875,
+              20.0
+            ]
+          ],
           "rect": [
             0.0,
             0.0,
-            120.75,
+            72.763671875,
             92.0
           ]
         }
@@ -1602,16 +2226,37 @@
       "component": "ds_card",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__playground__2.0.png",
+        "width": 121.0,
+        "height": 152.0
+      },
       "reading": [
         "1. Title\nChild"
       ],
       "nodes": [
         {
           "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              64.328125,
+              48.0
+            ],
+            [
+              20.0,
+              76.0,
+              64.27734375,
+              40.0
+            ]
+          ],
           "rect": [
             0.0,
             0.0,
-            200.75,
+            104.328125,
             136.0
           ]
         }
@@ -1622,6 +2267,13 @@
       "component": "ds_notice",
       "story": "neutral",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__neutral__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1631,8 +2283,8 @@
           "rect": [
             44.0,
             16.0,
-            330.0,
-            40.0
+            178.2294921875,
+            20.0
           ]
         }
       ],
@@ -1642,6 +2294,13 @@
       "component": "ds_notice",
       "story": "neutral",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__neutral__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1652,7 +2311,7 @@
             44.0,
             16.0,
             330.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1662,6 +2321,13 @@
       "component": "ds_notice",
       "story": "highlighted",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__highlighted__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1671,8 +2337,8 @@
           "rect": [
             44.0,
             16.0,
-            330.0,
-            40.0
+            178.2294921875,
+            20.0
           ]
         }
       ],
@@ -1682,6 +2348,13 @@
       "component": "ds_notice",
       "story": "highlighted",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__highlighted__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1692,7 +2365,7 @@
             44.0,
             16.0,
             330.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1702,6 +2375,13 @@
       "component": "ds_notice",
       "story": "inverted",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__inverted__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1711,8 +2391,8 @@
           "rect": [
             44.0,
             16.0,
-            330.0,
-            40.0
+            178.2294921875,
+            20.0
           ]
         }
       ],
@@ -1722,6 +2402,13 @@
       "component": "ds_notice",
       "story": "inverted",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__inverted__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1732,7 +2419,7 @@
             44.0,
             16.0,
             330.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1742,10 +2429,17 @@
       "component": "ds_notice",
       "story": "composicao_e_densidade",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__composicao_e_densidade__1.0.png",
+        "width": 390.0,
+        "height": 236.0
+      },
       "reading": [
-        "1. Densidade compacta",
-        "2. Superfície invertida",
-        "3. Destaque, ligado",
+        "1. Densidade compacta, desligado, interruptor",
+        "2. Superfície invertida, desligado, interruptor",
+        "3. Destaque, ligado, interruptor",
         "4. Tudo pronto para continuar."
       ],
       "nodes": [
@@ -1754,11 +2448,13 @@
           "actions": [
             "tap"
           ],
+          "role": "switch",
+          "state": "off",
           "rect": [
             0.0,
             0.0,
             390.0,
-            64.0
+            56.0
           ]
         },
         {
@@ -1766,11 +2462,13 @@
           "actions": [
             "tap"
           ],
+          "role": "switch",
+          "state": "off",
           "rect": [
             0.0,
-            64.0,
+            56.0,
             390.0,
-            64.0
+            56.0
           ]
         },
         {
@@ -1781,9 +2479,11 @@
           "actions": [
             "tap"
           ],
+          "role": "switch",
+          "state": "on",
           "rect": [
             0.0,
-            128.0,
+            112.0,
             390.0,
             56.0
           ]
@@ -1791,10 +2491,10 @@
         {
           "label": "Tudo pronto para continuar.",
           "rect": [
-            44.0,
-            200.0,
-            330.0,
-            40.0
+            119.88525390625,
+            184.0,
+            178.2294921875,
+            20.0
           ]
         }
       ],
@@ -1804,10 +2504,17 @@
       "component": "ds_notice",
       "story": "composicao_e_densidade",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__composicao_e_densidade__2.0.png",
+        "width": 390.0,
+        "height": 416.0
+      },
       "reading": [
-        "1. Densidade compacta",
-        "2. Superfície invertida",
-        "3. Destaque, ligado",
+        "1. Densidade compacta, desligado, interruptor",
+        "2. Superfície invertida, desligado, interruptor",
+        "3. Destaque, ligado, interruptor",
         "4. Tudo pronto para continuar."
       ],
       "nodes": [
@@ -1816,11 +2523,13 @@
           "actions": [
             "tap"
           ],
+          "role": "switch",
+          "state": "off",
           "rect": [
             0.0,
             0.0,
             390.0,
-            160.0
+            112.0
           ]
         },
         {
@@ -1828,11 +2537,13 @@
           "actions": [
             "tap"
           ],
+          "role": "switch",
+          "state": "off",
           "rect": [
             0.0,
-            160.0,
+            112.0,
             390.0,
-            208.0
+            112.0
           ]
         },
         {
@@ -1843,9 +2554,11 @@
           "actions": [
             "tap"
           ],
+          "role": "switch",
+          "state": "on",
           "rect": [
             0.0,
-            368.0,
+            224.0,
             390.0,
             64.0
           ]
@@ -1854,9 +2567,9 @@
           "label": "Tudo pronto para continuar.",
           "rect": [
             44.0,
-            448.0,
+            304.0,
             330.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1866,6 +2579,13 @@
       "component": "ds_notice",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__playground__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1875,8 +2595,8 @@
           "rect": [
             44.0,
             16.0,
-            330.0,
-            40.0
+            178.2294921875,
+            20.0
           ]
         }
       ],
@@ -1886,6 +2606,13 @@
       "component": "ds_notice",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__playground__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
       "reading": [
         "1. Tudo pronto para continuar."
       ],
@@ -1896,7 +2623,7 @@
             44.0,
             16.0,
             330.0,
-            120.0
+            80.0
           ]
         }
       ],
@@ -1906,6 +2633,13 @@
       "component": "ds_text_field",
       "story": "default",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__default__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -1932,6 +2666,13 @@
       "component": "ds_text_field",
       "story": "default",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__default__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -1958,6 +2699,13 @@
       "component": "ds_text_field",
       "story": "obscure",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__obscure__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -1984,6 +2732,13 @@
       "component": "ds_text_field",
       "story": "obscure",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__obscure__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -2010,6 +2765,13 @@
       "component": "ds_text_field",
       "story": "disabled",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__disabled__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -2036,6 +2798,13 @@
       "component": "ds_text_field",
       "story": "disabled",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__disabled__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -2062,6 +2831,13 @@
       "component": "ds_text_field",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__playground__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -2088,6 +2864,13 @@
       "component": "ds_text_field",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__playground__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
       "reading": [
         "1. E-mail, campo de texto"
       ],
@@ -2114,6 +2897,13 @@
       "component": "icon_button",
       "story": "botao_com_icone",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "icon_button__botao_com_icone__1.0.png",
+        "width": 130.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Salvar, botão"
       ],
@@ -2129,7 +2919,7 @@
           "rect": [
             0.0,
             0.0,
-            158.5999984741211,
+            113.5169906616211,
             48.0
           ]
         }
@@ -2140,6 +2930,13 @@
       "component": "icon_button",
       "story": "botao_com_icone",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "icon_button__botao_com_icone__2.0.png",
+        "width": 145.0,
+        "height": 64.0
+      },
       "reading": [
         "1. Salvar, botão"
       ],
@@ -2155,7 +2952,7 @@
           "rect": [
             0.0,
             0.0,
-            218.60000610351562,
+            128.4339828491211,
             48.0
           ]
         }
@@ -2166,6 +2963,13 @@
       "component": "order_history_page",
       "story": "default",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "order_history_page__default__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. My orders, cabeçalho",
         "2. Ana Souza",
@@ -2186,7 +2990,7 @@
           "rect": [
             16.0,
             14.0,
-            198.0,
+            97.7001953125,
             28.0
           ]
         },
@@ -2205,33 +3009,61 @@
             24.0,
             80.0,
             342.0,
-            64.0
+            32.0
           ]
         },
         {
           "label": "Your order history is up to date.",
+          "parts": [
+            [
+              72.0,
+              138.0,
+              202.1171875,
+              20.0
+            ]
+          ],
           "rect": [
             24.0,
-            152.0,
+            120.0,
             342.0,
-            72.0
+            56.0
           ]
         },
         {
           "label": "Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+          "parts": [
+            [
+              44.0,
+              220.0,
+              120.2874984741211,
+              24.0
+            ],
+            [
+              144.34765625,
+              252.0,
+              201.65234375,
+              40.0
+            ],
+            [
+              44.0,
+              304.0,
+              250.220703125,
+              20.0
+            ]
+          ],
           "rect": [
             24.0,
-            248.0,
+            200.0,
             342.0,
-            268.0
+            208.0
           ]
         },
         {
           "label": "Atenção: On its way",
           "rect": [
             44.0,
-            328.0,
-            157.0,
+            260.0,
+            92.34765625,
             24.0
           ]
         },
@@ -2245,42 +3077,76 @@
           ],
           "rect": [
             44.0,
-            448.0,
-            229.10000610351562,
+            340.0,
+            146.6654281616211,
             48.0
           ]
         },
         {
           "label": "Order #MX-1031\nDesk lamp · Delivered 3 December",
+          "parts": [
+            [
+              44.0,
+              440.0,
+              120.2874984741211,
+              24.0
+            ],
+            [
+              142.52734375,
+              472.0,
+              203.47265625,
+              40.0
+            ]
+          ],
           "rect": [
             24.0,
-            528.0,
+            420.0,
             342.0,
-            152.0
+            112.0
           ]
         },
         {
           "label": "Sucesso: Delivered",
           "rect": [
             44.0,
-            608.0,
-            144.5,
+            480.0,
+            86.52734375,
             24.0
           ]
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "2 texts are read only after the whole group around them, not where they appear. Merge the group into one label or separate its texts.",
+          "positions": [
+            6,
+            9
+          ]
+        }
+      ]
     },
     {
       "component": "order_history_page",
       "story": "default",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "order_history_page__default__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. My orders, cabeçalho",
         "2. Ana Souza",
         "3. Good afternoon, Ana",
         "4. Your order history is up to date.",
-        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00"
+        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+        "6. Atenção: On its way",
+        "7. Track order, botão",
+        "8. Order #MX-1031\nDesk lamp · Delivered 3 December",
+        "9. Sucesso: Delivered"
       ],
       "nodes": [
         {
@@ -2291,7 +3157,7 @@
           "rect": [
             16.0,
             9.5,
-            265.21875,
+            130.86819458007812,
             37.0
           ]
         },
@@ -2310,34 +3176,129 @@
             24.0,
             80.0,
             342.0,
-            192.0
+            128.0
           ]
         },
         {
           "label": "Your order history is up to date.",
+          "parts": [
+            [
+              72.0,
+              232.0,
+              278.0,
+              80.0
+            ]
+          ],
           "rect": [
             24.0,
-            280.0,
+            216.0,
             342.0,
-            232.0
+            112.0
           ]
         },
         {
           "label": "Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+          "parts": [
+            [
+              44.0,
+              372.0,
+              238.47500610351562,
+              48.0
+            ],
+            [
+              199.6953125,
+              428.0,
+              146.3046875,
+              120.0
+            ],
+            [
+              44.0,
+              560.0,
+              302.0,
+              80.0
+            ]
+          ],
           "rect": [
             24.0,
-            536.0,
+            352.0,
             342.0,
-            308.0
+            372.0
+          ]
+        },
+        {
+          "label": "Atenção: On its way",
+          "rect": [
+            44.0,
+            468.0,
+            147.6953125,
+            40.0
+          ]
+        },
+        {
+          "label": "Track order",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            44.0,
+            656.0,
+            194.23086547851562,
+            48.0
+          ]
+        },
+        {
+          "label": "Order #MX-1031\nDesk lamp · Delivered 3 December",
+          "clip": "part",
+          "parts": [
+            [
+              44.0,
+              756.0,
+              238.47500610351562,
+              48.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            736.0,
+            342.0,
+            108.0
+          ]
+        },
+        {
+          "label": "Sucesso: Delivered",
+          "clip": "all",
+          "rect": [
+            44.0,
+            852.0,
+            136.5546875,
+            40.0
           ]
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            6
+          ]
+        }
+      ]
     },
     {
       "component": "parcel_tracking_page",
       "story": "default",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__default__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Parcel tracking, cabeçalho",
         "2. Delivery updates are available.",
@@ -2354,34 +3315,56 @@
           "rect": [
             16.0,
             14.0,
-            330.0,
+            145.578125,
             28.0
           ]
         },
         {
           "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              195.6357421875,
+              20.0
+            ]
+          ],
           "rect": [
             24.0,
             80.0,
             342.0,
-            72.0
+            52.0
           ]
         },
         {
           "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              168.0,
+              103.77812194824219,
+              24.0
+            ],
+            [
+              44.0,
+              236.0,
+              146.2587890625,
+              20.0
+            ]
+          ],
           "rect": [
             24.0,
-            168.0,
+            148.0,
             342.0,
-            212.0
+            192.0
           ]
         },
         {
           "label": "In transit",
           "rect": [
             44.0,
-            220.0,
-            157.0,
+            200.0,
+            84.49609375,
             24.0
           ]
         },
@@ -2395,18 +3378,33 @@
           ],
           "rect": [
             44.0,
-            312.0,
-            217.1999969482422,
+            272.0,
+            129.4402313232422,
             48.0
           ]
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
     },
     {
       "component": "parcel_tracking_page",
       "story": "default",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__default__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Parcel tracking, cabeçalho",
         "2. Delivery updates are available.",
@@ -2423,34 +3421,56 @@
           "rect": [
             16.0,
             9.5,
-            358.0,
+            194.99986267089844,
             37.0
           ]
         },
         {
           "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              282.0,
+              80.0
+            ]
+          ],
           "rect": [
             24.0,
             80.0,
             342.0,
-            232.0
+            112.0
           ]
         },
         {
           "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              228.0,
+              205.6062469482422,
+              48.0
+            ],
+            [
+              44.0,
+              336.0,
+              287.017578125,
+              40.0
+            ]
+          ],
           "rect": [
             24.0,
-            328.0,
+            208.0,
             342.0,
-            412.0
+            252.0
           ]
         },
         {
           "label": "In transit",
           "rect": [
             44.0,
-            452.0,
-            277.0,
+            284.0,
+            131.9921875,
             40.0
           ]
         },
@@ -2464,18 +3484,33 @@
           ],
           "rect": [
             44.0,
-            640.0,
-            302.0,
-            80.0
+            392.0,
+            185.6804656982422,
+            48.0
           ]
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
     },
     {
       "component": "parcel_tracking_page",
       "story": "playground",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__playground__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Parcel tracking, cabeçalho",
         "2. Delivery updates are available.",
@@ -2492,34 +3527,56 @@
           "rect": [
             16.0,
             14.0,
-            330.0,
+            145.578125,
             28.0
           ]
         },
         {
           "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              195.6357421875,
+              20.0
+            ]
+          ],
           "rect": [
             24.0,
             80.0,
             342.0,
-            72.0
+            52.0
           ]
         },
         {
           "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              168.0,
+              103.77812194824219,
+              24.0
+            ],
+            [
+              44.0,
+              236.0,
+              146.2587890625,
+              20.0
+            ]
+          ],
           "rect": [
             24.0,
-            168.0,
+            148.0,
             342.0,
-            212.0
+            192.0
           ]
         },
         {
           "label": "In transit",
           "rect": [
             44.0,
-            220.0,
-            157.0,
+            200.0,
+            84.49609375,
             24.0
           ]
         },
@@ -2533,18 +3590,33 @@
           ],
           "rect": [
             44.0,
-            312.0,
-            217.1999969482422,
+            272.0,
+            129.4402313232422,
             48.0
           ]
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
     },
     {
       "component": "parcel_tracking_page",
       "story": "playground",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__playground__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Parcel tracking, cabeçalho",
         "2. Delivery updates are available.",
@@ -2561,34 +3633,56 @@
           "rect": [
             16.0,
             9.5,
-            358.0,
+            194.99986267089844,
             37.0
           ]
         },
         {
           "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              282.0,
+              80.0
+            ]
+          ],
           "rect": [
             24.0,
             80.0,
             342.0,
-            232.0
+            112.0
           ]
         },
         {
           "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              228.0,
+              205.6062469482422,
+              48.0
+            ],
+            [
+              44.0,
+              336.0,
+              287.017578125,
+              40.0
+            ]
+          ],
           "rect": [
             24.0,
-            328.0,
+            208.0,
             342.0,
-            412.0
+            252.0
           ]
         },
         {
           "label": "In transit",
           "rect": [
             44.0,
-            452.0,
-            277.0,
+            284.0,
+            131.9921875,
             40.0
           ]
         },
@@ -2602,18 +3696,33 @@
           ],
           "rect": [
             44.0,
-            640.0,
-            302.0,
-            80.0
+            392.0,
+            185.6804656982422,
+            48.0
           ]
         }
       ],
-      "findings": []
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
     },
     {
       "component": "signup_flow",
       "story": "default",
       "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__default__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Create your account, cabeçalho",
         "2. Your details",
@@ -2631,7 +3740,7 @@
           "rect": [
             16.0,
             14.0,
-            358.0,
+            196.28125,
             28.0
           ]
         },
@@ -2639,8 +3748,8 @@
           "label": "Your details",
           "rect": [
             24.0,
-            272.0,
-            288.0,
+            282.0,
+            125.80078125,
             32.0
           ]
         },
@@ -2648,9 +3757,9 @@
           "label": "Create an account to keep your orders in one place.",
           "rect": [
             72.0,
-            336.0,
+            346.0,
             278.0,
-            60.0
+            40.0
           ]
         },
         {
@@ -2663,7 +3772,7 @@
           ],
           "rect": [
             24.0,
-            432.0,
+            422.0,
             280.0,
             56.0
           ]
@@ -2678,7 +3787,7 @@
           ],
           "rect": [
             24.0,
-            504.0,
+            494.0,
             280.0,
             56.0
           ]
@@ -2693,8 +3802,8 @@
           ],
           "rect": [
             24.0,
-            580.0,
-            186.8000030517578,
+            570.0,
+            131.00507736206055,
             48.0
           ]
         }
@@ -2705,6 +3814,13 @@
       "component": "signup_flow",
       "story": "default",
       "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__default__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
       "reading": [
         "1. Create your account, cabeçalho",
         "2. Your details",
@@ -2722,7 +3838,7 @@
           "rect": [
             16.0,
             9.5,
-            358.0,
+            262.91632080078125,
             37.0
           ]
         },
@@ -2730,18 +3846,18 @@
           "label": "Your details",
           "rect": [
             24.0,
-            90.0,
-            342.0,
-            128.0
+            202.0,
+            251.6015625,
+            64.0
           ]
         },
         {
           "label": "Create an account to keep your orders in one place.",
           "rect": [
             72.0,
-            250.0,
+            298.0,
             278.0,
-            280.0
+            120.0
           ]
         },
         {
@@ -2754,7 +3870,7 @@
           ],
           "rect": [
             24.0,
-            566.0,
+            454.0,
             280.0,
             80.0
           ]
@@ -2769,7 +3885,7 @@
           ],
           "rect": [
             24.0,
-            662.0,
+            550.0,
             280.0,
             80.0
           ]
@@ -2784,8 +3900,8 @@
           ],
           "rect": [
             24.0,
-            762.0,
-            274.8000030517578,
+            650.0,
+            163.2101593017578,
             48.0
           ]
         }
@@ -2795,9 +3911,9 @@
   ],
   "summary": {
     "stories": 94,
-    "findings": 2,
+    "findings": 6,
     "byKind": {
-      "offscreen": 2
+      "split_group": 6
     }
   }
 }

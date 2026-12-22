@@ -7,33 +7,122 @@
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "8f7eb0d00a39",
+  "sha": "3e73cff6e7af",
   "baseSha": "7220b6563ba5",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/33",
-  "updatedAt": "2026-12-22T19:59:38Z",
+  "updatedAt": "2026-12-22T20:12:12Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
-    "level": "low",
-    "reasons": []
+    "level": "medium",
+    "reasons": [
+      "changed_components"
+    ]
   },
   "summary": {
-    "changedComponents": 0,
+    "changedComponents": 7,
     "internalImpacted": 0,
-    "pagesImpacted": 0,
+    "pagesImpacted": 3,
     "tokensChanged": 0,
-    "nonComponentFiles": 2,
+    "nonComponentFiles": 4,
     "visuallyChanged": 0,
     "a11yFindings": 0,
-    "fuzzFindings": 0,
+    "fuzzFindings": 1,
     "globalChange": false
   },
-  "changedComponents": [],
+  "changedComponents": [
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar"
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "category": "Actions",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.34,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "kind": "component",
+      "category": "Inputs",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField"
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage"
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "category": "Flows",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
+    }
+  ],
   "impacted": [],
   "globals": [],
   "nonComponentFiles": [
     ".github/workflows/morphix.yml",
-    "azure-pipelines-morphix.yml"
+    "README.md",
+    "azure-pipelines-morphix.yml",
+    "pubspec.yaml"
   ],
   "externalImpact": null
 }
