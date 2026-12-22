@@ -8,6 +8,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.0.0
   morphix_annotations:
     git:
       url: https://github.com/pablostefan/morphix.git
@@ -22,6 +23,11 @@ dev_dependencies:
     git:
       url: https://github.com/pablostefan/morphix.git
       path: packages/morphix
+      ref: 4fc1523684eb56479abc6e93affd68cf3d3b7217
+  morphix_capture:
+    git:
+      url: https://github.com/pablostefan/morphix.git
+      path: packages/morphix_capture
       ref: 4fc1523684eb56479abc6e93affd68cf3d3b7217
 
 # O morphix pede as anotações da main; aqui elas ficam no mesmo commit.

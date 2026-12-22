@@ -9,21 +9,33 @@ import '../widgets/feedback/ds_banner.dart';
 import '../widgets/inputs/ds_text_field.dart';
 
 /// A small registration flow with editable details, review, and completion.
-@MorphixPage(category: 'Flows', tags: ['morphix:flow'])
+@MorphixPage(category: 'Flows', tags: ['morphix:flow'], auto: false)
 class SignupFlow extends StatefulWidget {
-  const SignupFlow({super.key});
+  const SignupFlow({super.key}) : _step = _SignupStep.details;
+
+  /// Abre direto na revisão, com dados fictícios.
+  const SignupFlow.review({super.key}) : _step = _SignupStep.review;
+
+  /// Abre direto na conclusão.
+  const SignupFlow.done({super.key}) : _step = _SignupStep.done;
+
+  final _SignupStep _step;
 
   @override
   State<SignupFlow> createState() => _SignupFlowState();
 }
 
+enum _SignupStep { details, review, done }
+
 class _SignupFlowState extends State<SignupFlow> {
-  String _name = '';
-  String _email = '';
+  late String _name = widget._step == _SignupStep.details ? '' : 'Ana Souza';
+  late String _email = widget._step == _SignupStep.details
+      ? ''
+      : 'ana@example.com';
   String? _nameError;
   String? _emailError;
-  bool _reviewing = false;
-  bool _complete = false;
+  late bool _reviewing = widget._step == _SignupStep.review;
+  late bool _complete = widget._step == _SignupStep.done;
 
   void _continue() {
     setState(() {

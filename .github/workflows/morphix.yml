@@ -46,6 +46,30 @@ jobs:
           flutter pub get
           flutter test --no-pub test/delivery_points_test.dart
 
+  # Imagens das telas do fluxo, sem fixture. O HTML abre offline.
+  capture:
+    if: github.event_name == 'pull_request' && github.event.action != 'closed' && github.event.action != 'labeled' && github.event.action != 'unlabeled'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/morphix-access
+        with:
+          deploy-key: ${{ secrets.MORPHIX_DEPLOY_KEY }}
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.2'
+          cache: true
+      - run: flutter pub get
+      - run: dart run morphix capture --flow compra --profile phone
+      - run: dart run morphix capture --flow compra --profile tablet_dark
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: morphix-capture-compra
+          path: .morphix/captures
+          include-hidden-files: true
+          if-no-files-found: error
+
   morphix:
     if: >-
       (github.event_name != 'issue_comment' && github.event.action != 'labeled' && github.event.action != 'unlabeled') ||
@@ -69,7 +93,27 @@ jobs:
         with:
           node-version: '22'
       - run: flutter pub get
+      # Resolve o consumidor de graph.consumers.
+      - run: flutter pub get
+        if: github.event_name != 'issue_comment'
+        working-directory: examples/loja_demo
+      # Compara a adocao do DS na Base e no Head com a mesma politica.
+      - name: Governance report
+        if: github.event_name == 'pull_request' && github.event.action != 'closed' && github.event.action != 'labeled' && github.event.action != 'unlabeled'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/governance-base"
+          mkdir -p "$base" build/morphix
+          git archive "$BASE_SHA" | tar -x -C "$base"
+          cp morphix.yaml "$base/morphix.yaml"
+          dart run morphix ci governance --config "$base/morphix.yaml" --label "$BASE_SHA" --out "$RUNNER_TEMP/base.json"
+          dart run morphix ci governance --label "$HEAD_SHA" --base "$RUNNER_TEMP/base.json" --out "$RUNNER_TEMP/head.json"
+          jq -s '{schemaVersion:1,reports:.}' "$RUNNER_TEMP/base.json" "$RUNNER_TEMP/head.json" > build/morphix/governance-pr.json
       - run: dart run morphix ci run --config morphix.yaml
         env:
+          MORPHIX_PUBLISH_GOVERNANCE_PR: ${{ github.event_name == 'pull_request' }}
           GITHUB_TOKEN: ${{ github.token }}
           MORPHIX_TOKEN: ${{ github.token }}
