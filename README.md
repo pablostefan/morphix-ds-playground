@@ -27,7 +27,7 @@ O [plano de evolução](docs/PLAYGROUND_EVOLUTION.md) registra os próximos cen�
 
 ## Integração
 
-O SDK, as anotações e a GitHub Action usam o mesmo commit publicado do Morphix. Para atualizar a integração, altere as duas referências Git em `pubspec.yaml` e a referência da action em `.github/workflows/morphix.yml` para o mesmo commit e valide novamente.
+O SDK e as anotações usam o mesmo commit publicado do Morphix. Para atualizar a integração, altere todas as referências Git do Morphix em `pubspec.yaml`, inclusive a de `dependency_overrides`, para o mesmo commit e valide novamente.
 
 O Morphix interpreta um subconjunto dos parâmetros do `@Preview`: por exemplo, `theme`, `textScaleFactor` e `localizations` ainda não são aplicados. Consulte a documentação do Morphix para as limitações completas.
 

@@ -12,7 +12,7 @@ dependencies:
     git:
       url: https://github.com/pablostefan/morphix.git
       path: packages/morphix_annotations
-      ref: eb147da4237887ab9a463cf816060f8cde428ebb
+      ref: 4fc1523684eb56479abc6e93affd68cf3d3b7217
 
 dev_dependencies:
   flutter_test:
@@ -22,4 +22,12 @@ dev_dependencies:
     git:
       url: https://github.com/pablostefan/morphix.git
       path: packages/morphix
-      ref: eb147da4237887ab9a463cf816060f8cde428ebb
+      ref: 4fc1523684eb56479abc6e93affd68cf3d3b7217
+
+# O morphix pede as anotações da main; aqui elas ficam no mesmo commit.
+dependency_overrides:
+  morphix_annotations:
+    git:
+      url: https://github.com/pablostefan/morphix.git
+      path: packages/morphix_annotations
+      ref: 4fc1523684eb56479abc6e93affd68cf3d3b7217
