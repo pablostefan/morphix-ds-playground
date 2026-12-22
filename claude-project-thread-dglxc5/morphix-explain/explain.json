@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": 1,
+  "sha": "1e852008660b089ad83c3db1b970793557c6de13",
+  "baseSha": "7220b6563ba52042377b60ee395c2c080f83afb9",
+  "mode": "deterministic",
+  "evidence": "graph",
+  "components": {
+    "checkout_page": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "New component",
+      "reasons": [
+        {
+          "code": "component_added",
+          "effect": "intentional",
+          "text": "new component"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "added",
+        "evidence": "graph",
+        "partial": false,
+        "change": "added",
+        "visual": {
+          "status": "added",
+          "maxContentDiffPercent": 100.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/pages/checkout_page.dart",
+            "change": "added",
+            "cosmetic": false,
+            "otherChanges": true
+          },
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "ds_rating": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "New component",
+      "reasons": [
+        {
+          "code": "component_added",
+          "effect": "intentional",
+          "text": "new component"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "added",
+        "evidence": "graph",
+        "partial": false,
+        "change": "added",
+        "visual": {
+          "status": "added",
+          "maxContentDiffPercent": 100.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          },
+          {
+            "path": "lib/src/widgets/inputs/ds_rating.dart",
+            "change": "added",
+            "cosmetic": false,
+            "otherChanges": true
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "signup_flow": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "auto added: false in signup_flow.dart:12 (+15 more)",
+      "reasons": [
+        {
+          "code": "structural_change",
+          "effect": "info",
+          "text": "the code changed in ways no single value describes; compare Base and Head"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 21,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Navegar') Widget signupNavigate(BuildContext context)…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 25,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Revisao') Widget signupReview(BuildContext context) =…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 29,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Conclusao') Widget signupDone(BuildContext context) =…"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 12,
+          "before": "",
+          "after": "false"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 14,
+          "before": "",
+          "after": ": _step = _SignupStep.details"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 17,
+          "before": "",
+          "after": "SignupFlow.review({super.key}) : _step = _SignupStep.review"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 20,
+          "before": "",
+          "after": "SignupFlow.done({super.key}) : _step = _SignupStep.done"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 22,
+          "before": "",
+          "after": "final _SignupStep _step"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 28,
+          "before": "",
+          "after": "enum _SignupStep { details, review, done }"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 31,
+          "before": "",
+          "after": "widget._step == _SignupStep.details ?"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 31,
+          "before": "",
+          "after": ": 'Ana Souza'"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 32,
+          "before": "",
+          "after": "widget._step == _SignupStep.details ?"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 34,
+          "before": "",
+          "after": ": 'ana@example.com'"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 37,
+          "before": "false",
+          "after": "widget._step == _SignupStep.review"
+        },
+        {
+          "file": "lib/src/pages/signup_flow.dart",
+          "line": 38,
+          "before": "false",
+          "after": "widget._step == _SignupStep.done"
+        },
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 100.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/morphix/stories.dart",
+            "change": "modified",
+            "cosmetic": false,
+            "otherChanges": true
+          },
+          {
+            "path": "lib/src/pages/signup_flow.dart",
+            "change": "modified",
+            "cosmetic": false
+          },
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 21,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Navegar') Widget signupNavigate(BuildContext context)…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 25,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Revisao') Widget signupReview(BuildContext context) =…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 29,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Conclusao') Widget signupDone(BuildContext context) =…"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 12,
+            "kind": "prop_added",
+            "name": "auto",
+            "before": "",
+            "after": "false"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 14,
+            "kind": "code",
+            "before": "",
+            "after": ": _step = _SignupStep.details"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 17,
+            "kind": "code",
+            "before": "",
+            "after": "SignupFlow.review({super.key}) : _step = _SignupStep.review"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 20,
+            "kind": "code",
+            "before": "",
+            "after": "SignupFlow.done({super.key}) : _step = _SignupStep.done"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 22,
+            "kind": "code",
+            "before": "",
+            "after": "final _SignupStep _step"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 28,
+            "kind": "code",
+            "before": "",
+            "after": "enum _SignupStep { details, review, done }"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 31,
+            "kind": "code",
+            "name": "_name",
+            "before": "",
+            "after": "widget._step == _SignupStep.details ?"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 31,
+            "kind": "code",
+            "name": "_name",
+            "before": "",
+            "after": ": 'Ana Souza'"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 32,
+            "kind": "code",
+            "name": "_email",
+            "before": "",
+            "after": "widget._step == _SignupStep.details ?"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 34,
+            "kind": "code",
+            "name": "_email",
+            "before": "",
+            "after": ": 'ana@example.com'"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 37,
+            "baseLine": 25,
+            "kind": "code",
+            "name": "_reviewing",
+            "before": "false",
+            "after": "widget._step == _SignupStep.review"
+          },
+          {
+            "file": "lib/src/pages/signup_flow.dart",
+            "line": 38,
+            "baseLine": 26,
+            "kind": "code",
+            "name": "_complete",
+            "before": "false",
+            "after": "widget._step == _SignupStep.done"
+          },
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "ds_banner": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13 (+4 more)",
+      "reasons": [
+        {
+          "code": "literal_explains",
+          "effect": "intentional",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` explains the change",
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        },
+        {
+          "file": "lib/src/widgets/feedback/ds_banner.dart",
+          "line": 17,
+          "before": "",
+          "after": "this.onDismiss"
+        },
+        {
+          "file": "lib/src/widgets/feedback/ds_banner.dart",
+          "line": 28,
+          "before": "",
+          "after": "final VoidCallback? onDismiss"
+        },
+        {
+          "file": "lib/src/widgets/feedback/ds_banner.dart",
+          "line": 45,
+          "before": "EdgeInsets.all(DsSpacing.md)",
+          "after": "EdgeInsets.all(18)"
+        },
+        {
+          "file": "lib/src/widgets/feedback/ds_banner.dart",
+          "line": 57,
+          "before": "",
+          "after": "if (onDismiss != null) GestureDetector(onTap: onDismiss, child: Icon(Icons.clos…"
+        }
+      ],
+      "affects": [
+        "info",
+        "error",
+        "playground",
+        "success",
+        "disabled"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 19.27
+        },
+        "stories": [
+          {
+            "id": "info",
+            "name": "Info",
+            "percent": 19.27,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "error",
+            "name": "Error",
+            "percent": 19.27,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "playground",
+            "name": "Playground",
+            "percent": 19.27,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "success",
+            "name": "Success",
+            "percent": 14.57,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "disabled",
+            "name": "Disabled",
+            "percent": 7.3,
+            "themes": [
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          },
+          {
+            "path": "lib/src/widgets/feedback/ds_banner.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          },
+          {
+            "file": "lib/src/widgets/feedback/ds_banner.dart",
+            "line": 17,
+            "kind": "code",
+            "before": "",
+            "after": "this.onDismiss"
+          },
+          {
+            "file": "lib/src/widgets/feedback/ds_banner.dart",
+            "line": 28,
+            "kind": "code",
+            "before": "",
+            "after": "final VoidCallback? onDismiss"
+          },
+          {
+            "file": "lib/src/widgets/feedback/ds_banner.dart",
+            "line": 45,
+            "baseLine": 40,
+            "kind": "code",
+            "name": "padding",
+            "before": "EdgeInsets.all(DsSpacing.md)",
+            "after": "EdgeInsets.all(18)"
+          },
+          {
+            "file": "lib/src/widgets/feedback/ds_banner.dart",
+            "line": 57,
+            "kind": "code",
+            "before": "",
+            "after": "if (onDismiss != null) GestureDetector(onTap: onDismiss, child: Icon(Icons.clos…"
+          }
+        ]
+      }
+    },
+    "banner": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13",
+      "reasons": [
+        {
+          "code": "dependency_explains",
+          "effect": "intentional",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsBanner` explains the change",
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [
+        "claro",
+        "escuro"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 6.37
+        },
+        "stories": [
+          {
+            "id": "claro",
+            "name": "Claro",
+            "percent": 6.37,
+            "themes": [
+              "dark"
+            ]
+          },
+          {
+            "id": "escuro",
+            "name": "Escuro",
+            "percent": 6.37,
+            "themes": [
+              "dark"
+            ]
+          }
+        ],
+        "path": [
+          "bannerPreview",
+          "DsBanner"
+        ],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "order_history_page": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13",
+      "reasons": [
+        {
+          "code": "dependency_explains",
+          "effect": "intentional",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsBanner` explains the change",
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [
+        "default"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 5.17
+        },
+        "stories": [
+          {
+            "id": "default",
+            "name": "Default",
+            "percent": 5.17,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          }
+        ],
+        "path": [
+          "OrderHistoryPage",
+          "DsBanner"
+        ],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "ds_button": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13 (+3 more)",
+      "reasons": [
+        {
+          "code": "structural_change",
+          "effect": "info",
+          "text": "the code changed in ways no single value describes; compare Base and Head"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 21,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Navegar') Widget signupNavigate(BuildContext context)…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 25,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Revisao') Widget signupReview(BuildContext context) =…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 29,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Conclusao') Widget signupDone(BuildContext context) =…"
+        },
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [
+        "danger_factory",
+        "primary",
+        "danger",
+        "playground",
+        "icone",
+        "loading"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 2.57
+        },
+        "stories": [
+          {
+            "id": "danger_factory",
+            "name": "Danger (factory)",
+            "percent": 2.57,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "primary",
+            "name": "Primary",
+            "percent": 1.95,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "danger",
+            "name": "Danger",
+            "percent": 1.95,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "playground",
+            "name": "Playground",
+            "percent": 1.95,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "icone",
+            "name": "Icone",
+            "percent": 1.88,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "loading",
+            "name": "Loading",
+            "percent": 1.47,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/morphix/stories.dart",
+            "change": "modified",
+            "cosmetic": false,
+            "otherChanges": true
+          },
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 21,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Navegar') Widget signupNavigate(BuildContext context)…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 25,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Revisao') Widget signupReview(BuildContext context) =…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 29,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Conclusao') Widget signupDone(BuildContext context) =…"
+          },
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "icon_button": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13",
+      "reasons": [
+        {
+          "code": "dependency_explains",
+          "effect": "intentional",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` explains the change",
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [
+        "botao_com_icone"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 1.88
+        },
+        "stories": [
+          {
+            "id": "botao_com_icone",
+            "name": "Botao com icone",
+            "percent": 1.88,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "danger_button": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13",
+      "reasons": [
+        {
+          "code": "dependency_explains",
+          "effect": "intentional",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` explains the change",
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [
+        "acao_destrutiva"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 1.79
+        },
+        "stories": [
+          {
+            "id": "acao_destrutiva",
+            "name": "Acao destrutiva",
+            "percent": 1.79,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "ds_text_field": {
+      "verdict": "review",
+      "confidence": "low",
+      "headline": "No cause found in the code",
+      "reasons": [
+        {
+          "code": "unexpected_pixels",
+          "effect": "review",
+          "text": "pixels changed but neither its code nor any dependency changed: possible regression (font, asset, external package or rendering)"
+        }
+      ],
+      "causes": [],
+      "affects": [
+        "default",
+        "obscure",
+        "disabled",
+        "playground"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_cause",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 0.76
+        },
+        "stories": [
+          {
+            "id": "default",
+            "name": "Default",
+            "percent": 0.76,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "obscure",
+            "name": "Obscure",
+            "percent": 0.76,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "disabled",
+            "name": "Disabled",
+            "percent": 0.76,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "playground",
+            "name": "Playground",
+            "percent": 0.76,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          }
+        ],
+        "path": [],
+        "files": [],
+        "literals": []
+      }
+    },
+    "ds_notice": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13 (+3 more)",
+      "reasons": [
+        {
+          "code": "structural_change",
+          "effect": "info",
+          "text": "the code changed in ways no single value describes; compare Base and Head"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 21,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Navegar') Widget signupNavigate(BuildContext context)…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 25,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Revisao') Widget signupReview(BuildContext context) =…"
+        },
+        {
+          "file": "lib/src/morphix/stories.dart",
+          "line": 29,
+          "before": "",
+          "after": "@Story(SignupFlow, name: 'Conclusao') Widget signupDone(BuildContext context) =…"
+        },
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [
+        "highlighted",
+        "inverted",
+        "composicao_e_densidade"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 0.6
+        },
+        "stories": [
+          {
+            "id": "highlighted",
+            "name": "Highlighted",
+            "percent": 0.6,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "inverted",
+            "name": "Inverted",
+            "percent": 0.6,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "composicao_e_densidade",
+            "name": "Composicao e densidade",
+            "percent": 0.08,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          }
+        ],
+        "path": [
+          "DsNotice",
+          "DsTokens",
+          "DsRadius"
+        ],
+        "files": [
+          {
+            "path": "lib/src/morphix/stories.dart",
+            "change": "modified",
+            "cosmetic": false,
+            "otherChanges": true
+          },
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 21,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Navegar') Widget signupNavigate(BuildContext context)…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 25,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Revisao') Widget signupReview(BuildContext context) =…"
+          },
+          {
+            "file": "lib/src/morphix/stories.dart",
+            "line": 29,
+            "kind": "code",
+            "before": "",
+            "after": "@Story(SignupFlow, name: 'Conclusao') Widget signupDone(BuildContext context) =…"
+          },
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "parcel_tracking_page": {
+      "verdict": "intentional",
+      "confidence": "high",
+      "headline": "md 12 → 16 in ds_spacing.dart:13",
+      "reasons": [
+        {
+          "code": "dependency_explains",
+          "effect": "intentional",
+          "text": "md `12` → `16` in `ds_spacing.dart:13` via `DsRadius` explains the change",
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [
+        "default",
+        "playground"
+      ],
+      "note": "",
+      "deterministic": {
+        "outcome": "explained",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "changed",
+          "maxContentDiffPercent": 0.17
+        },
+        "stories": [
+          {
+            "id": "default",
+            "name": "Default",
+            "percent": 0.17,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          },
+          {
+            "id": "playground",
+            "name": "Playground",
+            "percent": 0.17,
+            "themes": [
+              "light",
+              "dark"
+            ]
+          }
+        ],
+        "path": [
+          "ParcelTrackingPage",
+          "DsBadge",
+          "DsRadius"
+        ],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    },
+    "ds_avatar": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change: only comments or formatting changed",
+      "reasons": [
+        {
+          "code": "cosmetic_only",
+          "effect": "info",
+          "text": "only comments or formatting changed"
+        }
+      ],
+      "causes": [],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "no_visual_change",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [],
+        "files": [],
+        "literals": []
+      }
+    },
+    "ds_badge": {
+      "verdict": "unknown",
+      "confidence": "high",
+      "headline": "No visual change; code: md 12 → 16 in ds_spacing.dart:13",
+      "reasons": [
+        {
+          "code": "dependent_no_pixels",
+          "effect": "info",
+          "text": "a dependency (`DsRadius`) changed but no captured story changed: the stories may not exercise it"
+        }
+      ],
+      "causes": [
+        {
+          "file": "lib/src/tokens/ds_spacing.dart",
+          "line": 13,
+          "before": "12",
+          "after": "16"
+        }
+      ],
+      "affects": [],
+      "note": "",
+      "deterministic": {
+        "outcome": "code_only",
+        "evidence": "graph",
+        "partial": false,
+        "change": "modified",
+        "visual": {
+          "status": "unchanged",
+          "maxContentDiffPercent": 0.0
+        },
+        "stories": [],
+        "path": [
+          "DsBadge",
+          "DsRadius"
+        ],
+        "files": [
+          {
+            "path": "lib/src/tokens/ds_spacing.dart",
+            "change": "modified",
+            "cosmetic": false
+          }
+        ],
+        "literals": [
+          {
+            "file": "lib/src/tokens/ds_spacing.dart",
+            "line": 13,
+            "baseLine": 13,
+            "kind": "number",
+            "name": "md",
+            "before": "12",
+            "after": "16"
+          }
+        ]
+      }
+    }
+  },
+  "tokenCheck": {
+    "tokens": 8,
+    "owners": {
+      "spacing": [
+        "DsSpacing"
+      ],
+      "radius": [
+        "DsRadius"
+      ]
+    },
+    "findings": [
+      {
+        "file": "lib/src/widgets/feedback/ds_banner.dart",
+        "line": 45,
+        "category": "spacing",
+        "value": "18",
+        "label": "padding: 18",
+        "status": "off_scale",
+        "nearest": {
+          "ref": "DsSpacing.md",
+          "value": "16",
+          "distance": 2.0
+        },
+        "components": [
+          "ds_banner"
+        ],
+        "message": "`padding: 18` is not in DsSpacing; nearest token: `DsSpacing.md` (16)"
+      }
+    ]
+  }
+}

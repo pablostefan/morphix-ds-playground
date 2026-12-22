@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "number": "32",
+  "title": "[Teste] Demonstra as funcionalidades do Morphix, não integrar",
+  "branch": "claude/project-thread-dglxc5",
+  "branchSlug": "claude-project-thread-dglxc5",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "1e852008660b",
+  "baseSha": "7220b6563ba5",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/32",
+  "updatedAt": "2026-12-22T10:31:14Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "global_change",
+      "unexpected_visual"
+    ]
+  },
+  "summary": {
+    "changedComponents": 14,
+    "internalImpacted": 8,
+    "pagesImpacted": 5,
+    "tokensChanged": 1,
+    "nonComponentFiles": 9,
+    "visuallyChanged": 12,
+    "a11yFindings": 20,
+    "fuzzFindings": 6,
+    "globalChange": true
+  },
+  "changedComponents": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 6.37,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13"
+    },
+    {
+      "id": "checkout_page",
+      "title": "Checkout Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "added",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "New component",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/checkout_page.dart#CheckoutPage"
+    },
+    {
+      "id": "danger_button",
+      "title": "Danger Button",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 1.79,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13"
+    },
+    {
+      "id": "ds_avatar",
+      "title": "Ds Avatar",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unchanged",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change: only comments or formatting changed",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar"
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "component",
+      "category": "Display",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "same",
+      "maxVisualDiffPercent": 0.0,
+      "explainHeadline": "No visual change; code: md 12 → 16 in ds_spacing.dart:13",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
+    },
+    {
+      "id": "ds_banner",
+      "title": "Ds Banner",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "modified",
+      "impactedCount": 2,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 19.27,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13 (+4 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
+    },
+    {
+      "id": "ds_button",
+      "title": "Ds Button",
+      "kind": "component",
+      "category": "Actions",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 2.57,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13 (+3 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "component",
+      "category": "Feedback",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.6,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13 (+3 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
+    },
+    {
+      "id": "ds_rating",
+      "title": "Ds Rating",
+      "kind": "component",
+      "category": "Inputs",
+      "change": "added",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "New component",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_rating.dart#DsRating"
+    },
+    {
+      "id": "ds_text_field",
+      "title": "Ds Text Field",
+      "kind": "component",
+      "category": "Inputs",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "unexpected",
+      "maxVisualDiffPercent": 0.76,
+      "explainHeadline": "No cause found in the code",
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField"
+    },
+    {
+      "id": "icon_button",
+      "title": "Icon Button",
+      "kind": "component",
+      "category": "Native previews",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 1.88,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13"
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 5.17,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "category": "Pages",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 0.17,
+      "explainHeadline": "md 12 → 16 in ds_spacing.dart:13",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage"
+    },
+    {
+      "id": "signup_flow",
+      "title": "Signup Flow",
+      "kind": "page",
+      "category": "Flows",
+      "change": "modified",
+      "impactedCount": 0,
+      "visualStatus": "changed",
+      "maxVisualDiffPercent": 100.0,
+      "explainHeadline": "auto added: false in signup_flow.dart:12 (+15 more)",
+      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
+    }
+  ],
+  "impacted": [
+    {
+      "id": "banner",
+      "title": "Banner",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "ds_banner"
+      ],
+      "chain": [
+        "bannerPreview",
+        "DsBanner"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "ds_badge",
+      "title": "Ds Badge",
+      "kind": "widget",
+      "depth": 1,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "DsBadge",
+        "DsRadius"
+      ],
+      "visualStatus": "same",
+      "uncertain": false
+    },
+    {
+      "id": "order_history_page",
+      "title": "Order History Page",
+      "kind": "page",
+      "depth": 1,
+      "via": [
+        "DsRadius",
+        "ds_banner"
+      ],
+      "chain": [
+        "OrderHistoryPage",
+        "DsBanner"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "ds_notice",
+      "title": "Ds Notice",
+      "kind": "widget",
+      "depth": 2,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "DsNotice",
+        "DsTokens",
+        "DsRadius"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    },
+    {
+      "id": "parcel_tracking_page",
+      "title": "Parcel Tracking Page",
+      "kind": "page",
+      "depth": 2,
+      "via": [
+        "DsRadius"
+      ],
+      "chain": [
+        "ParcelTrackingPage",
+        "DsBadge",
+        "DsRadius"
+      ],
+      "visualStatus": "changed",
+      "uncertain": false
+    }
+  ],
+  "globals": [
+    {
+      "id": "package:morphix_ds_playground/src/theme/ds_theme.dart#buildDsTheme",
+      "name": "buildDsTheme",
+      "reason": "dependent",
+      "components": [
+        "banner",
+        "card",
+        "checkout_page",
+        "danger_button",
+        "delivery_points_page",
+        "ds_badge",
+        "ds_banner",
+        "ds_button",
+        "ds_card",
+        "ds_notice",
+        "ds_rating",
+        "icon_button",
+        "order_history_page",
+        "parcel_tracking_page",
+        "signup_flow"
+      ],
+      "feeders": [
+        "DsRadius"
+      ]
+    }
+  ],
+  "nonComponentFiles": [
+    ".github/workflows/morphix.yml",
+    "README.md",
+    "examples/loja_demo/lib/home_page.dart",
+    "examples/loja_demo/pubspec.yaml",
+    "flows/compra.flow.yaml",
+    "lib/morphix_ds_playground.dart",
+    "lib/src/tokens/ds_spacing.dart",
+    "morphix.yaml",
+    "pubspec.yaml"
+  ],
+  "externalImpact": null
+}
