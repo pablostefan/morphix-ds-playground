@@ -1,0 +1,6539 @@
+{
+  "schemaVersion": 1,
+  "readingLocale": "pt-BR",
+  "checks": [
+    "missing_label",
+    "image_unlabeled",
+    "redundant_role",
+    "duplicate_label",
+    "reading_order",
+    "touch_target",
+    "offscreen",
+    "nothing_read",
+    "split_group"
+  ],
+  "stories": [
+    {
+      "component": "banner",
+      "story": "claro",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__claro__1.0.png",
+        "width": 369.0,
+        "height": 100.0
+      },
+      "reading": [
+        "1. Nao foi possivel salvar.",
+        "2. Tentar de novo, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Nao foi possivel salvar.",
+          "rect": [
+            50.0,
+            32.0,
+            149.5068359375,
+            20.0
+          ]
+        },
+        {
+          "label": "Tentar de novo",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            215.5068359375,
+            18.0,
+            118.5738296508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "banner",
+      "story": "claro",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__claro__2.0.png",
+        "width": 390.0,
+        "height": 172.0
+      },
+      "reading": [
+        "1. Nao foi possivel salvar.",
+        "2. Tentar de novo, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Nao foi possivel salvar.",
+          "rect": [
+            50.0,
+            18.0,
+            102.25234985351562,
+            120.0
+          ]
+        },
+        {
+          "label": "Tentar de novo",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            168.25234985351562,
+            54.0,
+            203.74765014648438,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "banner",
+      "story": "escuro",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__escuro__1.0.png",
+        "width": 369.0,
+        "height": 100.0
+      },
+      "reading": [
+        "1. Nao foi possivel salvar.",
+        "2. Tentar de novo, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Nao foi possivel salvar.",
+          "rect": [
+            50.0,
+            32.0,
+            149.5068359375,
+            20.0
+          ]
+        },
+        {
+          "label": "Tentar de novo",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            215.5068359375,
+            18.0,
+            118.5738296508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "banner",
+      "story": "escuro",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "banner__escuro__2.0.png",
+        "width": 390.0,
+        "height": 172.0
+      },
+      "reading": [
+        "1. Nao foi possivel salvar.",
+        "2. Tentar de novo, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Nao foi possivel salvar.",
+          "rect": [
+            50.0,
+            18.0,
+            102.25234985351562,
+            120.0
+          ]
+        },
+        {
+          "label": "Tentar de novo",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            168.25234985351562,
+            54.0,
+            203.74765014648438,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "card",
+      "story": "cartao",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "card__cartao__1.0.png",
+        "width": 336.0,
+        "height": 156.0
+      },
+      "reading": [
+        "1. Plano Pro\nR$ 29 por mes"
+      ],
+      "nodes": [
+        {
+          "label": "Plano Pro\nR$ 29 por mes",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              70.9906234741211,
+              24.0
+            ],
+            [
+              20.0,
+              52.0,
+              93.333984375,
+              20.0
+            ]
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            320.0,
+            140.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "card",
+      "story": "cartao",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "card__cartao__2.0.png",
+        "width": 336.0,
+        "height": 156.0
+      },
+      "reading": [
+        "1. Plano Pro\nR$ 29 por mes"
+      ],
+      "nodes": [
+        {
+          "label": "Plano Pro\nR$ 29 por mes",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              140.63125610351562,
+              48.0
+            ],
+            [
+              20.0,
+              76.0,
+              183.41796875,
+              40.0
+            ]
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            320.0,
+            140.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "standard",
+      "textScale": 1.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__standard__1.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega padrão",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            340.8740234375,
+            0.0,
+            138.251953125,
+            24.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            38.0,
+            183.046875,
+            28.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              124.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              156.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            104.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              216.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              248.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            196.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              308.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              340.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            288.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Entrega padrão",
+          "rect": [
+            24.0,
+            396.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            416.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            436.0,
+            772.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            476.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            524.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "standard",
+      "textScale": 2.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__standard__2.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega padrão",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            291.998046875,
+            0.0,
+            236.00390625,
+            40.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            49.5,
+            245.189208984375,
+            37.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              140.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              196.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            120.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              276.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              332.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            256.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              412.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              468.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            392.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Entrega padrão",
+          "rect": [
+            24.0,
+            544.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            584.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            624.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            680.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            728.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "express",
+      "textScale": 1.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__express__1.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega expressa",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            340.8740234375,
+            0.0,
+            138.251953125,
+            24.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            38.0,
+            183.046875,
+            28.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              124.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              156.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            104.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              216.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              248.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            196.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              308.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              340.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            288.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Entrega expressa",
+          "rect": [
+            24.0,
+            396.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            416.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            436.0,
+            772.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            476.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            524.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "express",
+      "textScale": 2.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__express__2.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega expressa",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            291.998046875,
+            0.0,
+            236.00390625,
+            40.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            49.5,
+            245.189208984375,
+            37.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              140.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              196.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            120.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              276.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              332.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            256.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              412.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              468.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            392.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Entrega expressa",
+          "rect": [
+            24.0,
+            544.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            584.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            624.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            680.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            728.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "ok",
+      "textScale": 1.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__ok__1.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega expressa",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            340.8740234375,
+            0.0,
+            138.251953125,
+            24.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            38.0,
+            183.046875,
+            28.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              124.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              156.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            104.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              216.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              248.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            196.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              308.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              340.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            288.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Entrega expressa",
+          "rect": [
+            24.0,
+            396.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            416.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            436.0,
+            772.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            476.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            524.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "ok",
+      "textScale": 2.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__ok__2.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega expressa",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            291.998046875,
+            0.0,
+            236.00390625,
+            40.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            49.5,
+            245.189208984375,
+            37.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              140.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              196.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            120.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              276.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              332.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            256.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              412.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              468.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            392.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Entrega expressa",
+          "rect": [
+            24.0,
+            544.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            584.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            624.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            680.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            728.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "empty",
+      "textScale": 1.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__empty__1.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Seu pedido está vazio."
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            340.8740234375,
+            0.0,
+            138.251953125,
+            24.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            38.0,
+            183.046875,
+            28.0
+          ]
+        },
+        {
+          "label": "Seu pedido está vazio.",
+          "rect": [
+            337.54736328125,
+            620.0,
+            144.9052734375,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "empty",
+      "textScale": 2.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__empty__2.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Seu pedido está vazio."
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            291.998046875,
+            0.0,
+            236.00390625,
+            40.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            49.5,
+            245.189208984375,
+            37.0
+          ]
+        },
+        {
+          "label": "Seu pedido está vazio.",
+          "rect": [
+            267.8447265625,
+            618.0,
+            284.310546875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "error",
+      "textScale": 1.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__error__1.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Não foi possível carregar o pedido."
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            340.8740234375,
+            0.0,
+            138.251953125,
+            24.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            38.0,
+            183.046875,
+            28.0
+          ]
+        },
+        {
+          "label": "Não foi possível carregar o pedido.",
+          "rect": [
+            313.41552734375,
+            620.0,
+            225.1689453125,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "error",
+      "textScale": 2.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__error__2.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Não foi possível carregar o pedido."
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            291.998046875,
+            0.0,
+            236.00390625,
+            40.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            49.5,
+            245.189208984375,
+            37.0
+          ]
+        },
+        {
+          "label": "Não foi possível carregar o pedido.",
+          "rect": [
+            205.2060546875,
+            618.0,
+            441.587890625,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "loading",
+      "textScale": 1.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__loading__1.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Carregando o pedido…"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            340.8740234375,
+            0.0,
+            138.251953125,
+            24.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            38.0,
+            183.046875,
+            28.0
+          ]
+        },
+        {
+          "label": "Carregando o pedido…",
+          "rect": [
+            337.85546875,
+            620.0,
+            144.2890625,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "loading",
+      "textScale": 2.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__loading__2.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Carregando o pedido…"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            291.998046875,
+            0.0,
+            236.00390625,
+            40.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            49.5,
+            245.189208984375,
+            37.0
+          ]
+        },
+        {
+          "label": "Carregando o pedido…",
+          "rect": [
+            268.2109375,
+            618.0,
+            283.578125,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__playground__1.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega expressa",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            340.8740234375,
+            0.0,
+            138.251953125,
+            24.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            38.0,
+            183.046875,
+            28.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              124.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              156.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            104.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              216.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              248.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            196.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              308.0,
+              62.69843673706055,
+              24.0
+            ],
+            [
+              44.0,
+              340.0,
+              48.9658203125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            288.0,
+            772.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Entrega expressa",
+          "rect": [
+            24.0,
+            396.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            416.0,
+            772.0,
+            20.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            436.0,
+            772.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            476.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            524.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "checkout_page",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 820.0,
+      "height": 1180.0,
+      "photo": {
+        "file": "checkout_page__playground__2.0.png",
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "reading": [
+        "1. Ambiente de teste",
+        "2. Resumo do pedido, cabeçalho",
+        "3. Exemplo\nR$ 0.01",
+        "4. Exemplo\nR$ 0.01",
+        "5. Exemplo\nR$ 0.01",
+        "6. Entrega expressa",
+        "7. Cupom FRETE10",
+        "8. Loja bem avaliada, 4 de 5",
+        "9. Pagar, botão",
+        "10. Voltar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Ambiente de teste",
+          "rect": [
+            291.998046875,
+            0.0,
+            236.00390625,
+            40.0
+          ]
+        },
+        {
+          "label": "Resumo do pedido",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            49.5,
+            245.189208984375,
+            37.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              140.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              196.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            120.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              276.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              332.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            256.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Exemplo\nR$ 0.01",
+          "parts": [
+            [
+              44.0,
+              412.0,
+              124.34687805175781,
+              48.0
+            ],
+            [
+              44.0,
+              468.0,
+              96.181640625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            392.0,
+            772.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Entrega expressa",
+          "rect": [
+            24.0,
+            544.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Cupom FRETE10",
+          "rect": [
+            24.0,
+            584.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Loja bem avaliada, 4 de 5",
+          "rect": [
+            24.0,
+            624.0,
+            772.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Pagar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            680.0,
+            772.0,
+            48.0
+          ]
+        },
+        {
+          "label": "Voltar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            728.0,
+            772.0,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "danger_button",
+      "story": "acao_destrutiva",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "danger_button__acao_destrutiva__1.0.png",
+        "width": 147.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Excluir conta, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Excluir conta",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            130.1007843017578,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "danger_button",
+      "story": "acao_destrutiva",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "danger_button__acao_destrutiva__2.0.png",
+        "width": 203.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Excluir conta, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Excluir conta",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            186.9015655517578,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "ok",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__ok__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Pickup point 1\nExemplo",
+        "3. Pickup point 2\nExemplo",
+        "4. Pickup point 3\nExemplo"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            161.7236328125,
+            28.0
+          ]
+        },
+        {
+          "label": "Pickup point 1\nExemplo",
+          "parts": [
+            [
+              36.0,
+              92.0,
+              104.5218734741211,
+              24.0
+            ],
+            [
+              36.0,
+              124.0,
+              55.4326171875,
+              20.0
+            ]
+          ],
+          "rect": [
+            16.0,
+            72.0,
+            358.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Pickup point 2\nExemplo",
+          "parts": [
+            [
+              36.0,
+              184.0,
+              104.5218734741211,
+              24.0
+            ],
+            [
+              36.0,
+              216.0,
+              55.4326171875,
+              20.0
+            ]
+          ],
+          "rect": [
+            16.0,
+            164.0,
+            358.0,
+            92.0
+          ]
+        },
+        {
+          "label": "Pickup point 3\nExemplo",
+          "parts": [
+            [
+              36.0,
+              276.0,
+              104.5218734741211,
+              24.0
+            ],
+            [
+              36.0,
+              308.0,
+              55.4326171875,
+              20.0
+            ]
+          ],
+          "rect": [
+            16.0,
+            256.0,
+            358.0,
+            92.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "ok",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__ok__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Pickup point 1\nExemplo",
+        "3. Pickup point 2\nExemplo",
+        "4. Pickup point 3\nExemplo"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            216.62696838378906,
+            37.0
+          ]
+        },
+        {
+          "label": "Pickup point 1\nExemplo",
+          "parts": [
+            [
+              36.0,
+              92.0,
+              206.94375610351562,
+              48.0
+            ],
+            [
+              36.0,
+              148.0,
+              109.115234375,
+              40.0
+            ]
+          ],
+          "rect": [
+            16.0,
+            72.0,
+            358.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Pickup point 2\nExemplo",
+          "parts": [
+            [
+              36.0,
+              228.0,
+              206.94375610351562,
+              48.0
+            ],
+            [
+              36.0,
+              284.0,
+              109.115234375,
+              40.0
+            ]
+          ],
+          "rect": [
+            16.0,
+            208.0,
+            358.0,
+            136.0
+          ]
+        },
+        {
+          "label": "Pickup point 3\nExemplo",
+          "parts": [
+            [
+              36.0,
+              364.0,
+              206.94375610351562,
+              48.0
+            ],
+            [
+              36.0,
+              420.0,
+              109.115234375,
+              40.0
+            ]
+          ],
+          "rect": [
+            16.0,
+            344.0,
+            358.0,
+            136.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "empty",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__empty__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. No pickup locations nearby."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            161.7236328125,
+            28.0
+          ]
+        },
+        {
+          "label": "No pickup locations nearby.",
+          "rect": [
+            105.78271484375,
+            440.0,
+            178.4345703125,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "empty",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__empty__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. No pickup locations nearby."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            216.62696838378906,
+            37.0
+          ]
+        },
+        {
+          "label": "No pickup locations nearby.",
+          "rect": [
+            19.9404296875,
+            430.0,
+            350.119140625,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "error",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__error__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Could not load pickup locations."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            161.7236328125,
+            28.0
+          ]
+        },
+        {
+          "label": "Could not load pickup locations.",
+          "rect": [
+            91.34912109375,
+            440.0,
+            207.3017578125,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "error",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__error__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Could not load pickup locations."
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            216.62696838378906,
+            37.0
+          ]
+        },
+        {
+          "label": "Could not load pickup locations.",
+          "rect": [
+            0.0,
+            410.0,
+            390.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "loading",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__loading__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Searching nearby…"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            161.7236328125,
+            28.0
+          ]
+        },
+        {
+          "label": "Searching nearby…",
+          "rect": [
+            134.89599609375,
+            440.0,
+            120.2080078125,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "delivery_points_page",
+      "story": "loading",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "delivery_points_page__loading__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Pickup locations, cabeçalho",
+        "2. Searching nearby…"
+      ],
+      "nodes": [
+        {
+          "label": "Pickup locations",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            216.62696838378906,
+            37.0
+          ]
+        },
+        {
+          "label": "Searching nearby…",
+          "rect": [
+            76.9169921875,
+            430.0,
+            236.166015625,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "small",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__small__1.0.png",
+        "width": 40.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            24.0,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "small",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__small__2.0.png",
+        "width": 40.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            24.0,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "medium",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__medium__1.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            40.0,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "medium",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__medium__2.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            40.0,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "large",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__large__1.0.png",
+        "width": 80.0,
+        "height": 80.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            64.0,
+            64.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "large",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__large__2.0.png",
+        "width": 80.0,
+        "height": 80.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            64.0,
+            64.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__playground__1.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            40.0,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_avatar",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_avatar__playground__2.0.png",
+        "width": 56.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Ana Souza"
+      ],
+      "nodes": [
+        {
+          "label": "Ana Souza",
+          "rect": [
+            0.0,
+            0.0,
+            40.0,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "neutral",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__neutral__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Novo",
+          "rect": [
+            0.0,
+            0.0,
+            61.943359375,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "neutral",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__neutral__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Novo",
+          "rect": [
+            0.0,
+            0.0,
+            89.88671875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "success",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__success__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Sucesso: Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Sucesso: Novo",
+          "rect": [
+            0.0,
+            0.0,
+            61.943359375,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "success",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__success__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Sucesso: Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Sucesso: Novo",
+          "rect": [
+            0.0,
+            0.0,
+            89.88671875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "warning",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__warning__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Atenção: Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Atenção: Novo",
+          "rect": [
+            0.0,
+            0.0,
+            61.943359375,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "warning",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__warning__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Atenção: Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Atenção: Novo",
+          "rect": [
+            0.0,
+            0.0,
+            89.88671875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "error",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__error__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Erro: Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Erro: Novo",
+          "rect": [
+            0.0,
+            0.0,
+            61.943359375,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "error",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__error__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Erro: Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Erro: Novo",
+          "rect": [
+            0.0,
+            0.0,
+            89.88671875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "dense",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__dense__1.0.png",
+        "width": 62.0,
+        "height": 36.0
+      },
+      "reading": [
+        "1. Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Novo",
+          "rect": [
+            0.0,
+            0.0,
+            45.943359375,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "dense",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__dense__2.0.png",
+        "width": 90.0,
+        "height": 52.0
+      },
+      "reading": [
+        "1. Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Novo",
+          "rect": [
+            0.0,
+            0.0,
+            73.88671875,
+            36.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__playground__1.0.png",
+        "width": 78.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Novo",
+          "rect": [
+            0.0,
+            0.0,
+            61.943359375,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_badge",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_badge__playground__2.0.png",
+        "width": 106.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Novo"
+      ],
+      "nodes": [
+        {
+          "label": "Novo",
+          "rect": [
+            0.0,
+            0.0,
+            89.88671875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_banner",
+      "story": "info",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__info__1.0.png",
+        "width": 271.0,
+        "height": 76.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            20.0,
+            166.658203125,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            216.658203125,
+            20.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_banner",
+      "story": "info",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__info__2.0.png",
+        "width": 390.0,
+        "height": 132.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            18.0,
+            302.0,
+            80.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            352.0,
+            48.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_banner",
+      "story": "success",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__success__1.0.png",
+        "width": 271.0,
+        "height": 76.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            20.0,
+            166.658203125,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            216.658203125,
+            20.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_banner",
+      "story": "success",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__success__2.0.png",
+        "width": 390.0,
+        "height": 132.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            18.0,
+            302.0,
+            80.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            352.0,
+            48.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_banner",
+      "story": "error",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__error__1.0.png",
+        "width": 271.0,
+        "height": 76.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            20.0,
+            166.658203125,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            216.658203125,
+            20.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_banner",
+      "story": "error",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__error__2.0.png",
+        "width": 390.0,
+        "height": 132.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            18.0,
+            302.0,
+            80.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            352.0,
+            48.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_banner",
+      "story": "disabled",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__disabled__1.0.png",
+        "width": 251.0,
+        "height": 76.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos."
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            20.0,
+            166.658203125,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_banner",
+      "story": "disabled",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__disabled__2.0.png",
+        "width": 390.0,
+        "height": 132.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos."
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            18.0,
+            322.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_banner",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__playground__1.0.png",
+        "width": 271.0,
+        "height": 76.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            20.0,
+            166.658203125,
+            20.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            216.658203125,
+            20.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_banner",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_banner__playground__2.0.png",
+        "width": 390.0,
+        "height": 132.0
+      },
+      "reading": [
+        "1. Seus dados foram salvos.",
+        "2. (sem rótulo)"
+      ],
+      "nodes": [
+        {
+          "label": "Seus dados foram salvos.",
+          "rect": [
+            50.0,
+            18.0,
+            302.0,
+            80.0
+          ]
+        },
+        {
+          "label": "",
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            352.0,
+            48.0,
+            20.0,
+            20.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "missing_label",
+          "message": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text.",
+          "positions": [
+            2
+          ]
+        },
+        {
+          "kind": "touch_target",
+          "message": "\"no label\" is 20x20; the iOS minimum is 44x44.",
+          "positions": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "component": "ds_button",
+      "story": "primary",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__primary__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            110.0884780883789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "primary",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__primary__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            147.2769546508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "secondary",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__secondary__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            110.0884780883789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "secondary",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__secondary__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            147.2769546508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "danger",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            110.0884780883789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "danger",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            147.2769546508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "loading",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__loading__1.0.png",
+        "width": 151.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            134.0884780883789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "loading",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__loading__2.0.png",
+        "width": 188.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            171.2769546508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "disabled",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__disabled__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            110.0884780883789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "disabled",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__disabled__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, esmaecido, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button",
+            "disabled"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            147.2769546508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "icone",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__icone__1.0.png",
+        "width": 130.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Salvar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Salvar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            113.5169906616211,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "icone",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__icone__2.0.png",
+        "width": 145.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Salvar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Salvar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            128.4339828491211,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "danger_factory",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger_factory__1.0.png",
+        "width": 107.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Excluir, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Excluir",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            90.70000076293945,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "danger_factory",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__danger_factory__2.0.png",
+        "width": 125.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Excluir, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Excluir",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            108.69999694824219,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__playground__1.0.png",
+        "width": 127.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            110.0884780883789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_button",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_button__playground__2.0.png",
+        "width": 164.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Continuar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Continuar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            147.2769546508789,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_card",
+      "story": "default",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__default__1.0.png",
+        "width": 89.0,
+        "height": 108.0
+      },
+      "reading": [
+        "1. Title\nChild"
+      ],
+      "nodes": [
+        {
+          "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              32.5390625,
+              24.0
+            ],
+            [
+              20.0,
+              52.0,
+              32.763671875,
+              20.0
+            ]
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            72.763671875,
+            92.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_card",
+      "story": "default",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__default__2.0.png",
+        "width": 121.0,
+        "height": 152.0
+      },
+      "reading": [
+        "1. Title\nChild"
+      ],
+      "nodes": [
+        {
+          "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              64.328125,
+              48.0
+            ],
+            [
+              20.0,
+              76.0,
+              64.27734375,
+              40.0
+            ]
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            104.328125,
+            136.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_card",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__playground__1.0.png",
+        "width": 89.0,
+        "height": 108.0
+      },
+      "reading": [
+        "1. Title\nChild"
+      ],
+      "nodes": [
+        {
+          "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              32.5390625,
+              24.0
+            ],
+            [
+              20.0,
+              52.0,
+              32.763671875,
+              20.0
+            ]
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            72.763671875,
+            92.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_card",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_card__playground__2.0.png",
+        "width": 121.0,
+        "height": 152.0
+      },
+      "reading": [
+        "1. Title\nChild"
+      ],
+      "nodes": [
+        {
+          "label": "Title\nChild",
+          "parts": [
+            [
+              20.0,
+              20.0,
+              64.328125,
+              48.0
+            ],
+            [
+              20.0,
+              76.0,
+              64.27734375,
+              40.0
+            ]
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            104.328125,
+            136.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_filter",
+      "story": "default",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_filter__default__1.0.png",
+        "width": 135.0,
+        "height": 64.0,
+        "left": -10.0
+      },
+      "reading": [
+        "1. Frete grátis, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Frete grátis",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            108.35527038574219,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_filter",
+      "story": "default",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_filter__default__2.0.png",
+        "width": 218.0,
+        "height": 76.0,
+        "left": -30.0
+      },
+      "reading": [
+        "1. Frete grátis, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Frete grátis",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            171.5105438232422,
+            60.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_filter",
+      "story": "selected",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_filter__selected__1.0.png",
+        "width": 145.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Frete grátis, selecionado, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Frete grátis",
+          "flags": [
+            "button",
+            "selected"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            128.3552703857422,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_filter",
+      "story": "selected",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_filter__selected__2.0.png",
+        "width": 228.0,
+        "height": 76.0
+      },
+      "reading": [
+        "1. Frete grátis, selecionado, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Frete grátis",
+          "flags": [
+            "button",
+            "selected"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            211.5105438232422,
+            60.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_filter",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_filter__playground__1.0.png",
+        "width": 135.0,
+        "height": 64.0,
+        "left": -10.0
+      },
+      "reading": [
+        "1. Frete grátis, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Frete grátis",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            108.35527038574219,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_filter",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_filter__playground__2.0.png",
+        "width": 218.0,
+        "height": 76.0,
+        "left": -30.0
+      },
+      "reading": [
+        "1. Frete grátis, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Frete grátis",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            171.5105438232422,
+            60.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "neutral",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__neutral__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            178.2294921875,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "neutral",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__neutral__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            330.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "highlighted",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__highlighted__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            178.2294921875,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "highlighted",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__highlighted__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            330.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "inverted",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__inverted__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            178.2294921875,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "inverted",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__inverted__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            330.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "composicao_e_densidade",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__composicao_e_densidade__1.0.png",
+        "width": 390.0,
+        "height": 236.0
+      },
+      "reading": [
+        "1. Densidade compacta, desligado, interruptor",
+        "2. Superfície invertida, desligado, interruptor",
+        "3. Destaque, ligado, interruptor",
+        "4. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Densidade compacta",
+          "actions": [
+            "tap"
+          ],
+          "role": "switch",
+          "state": "off",
+          "rect": [
+            0.0,
+            0.0,
+            390.0,
+            56.0
+          ]
+        },
+        {
+          "label": "Superfície invertida",
+          "actions": [
+            "tap"
+          ],
+          "role": "switch",
+          "state": "off",
+          "rect": [
+            0.0,
+            56.0,
+            390.0,
+            56.0
+          ]
+        },
+        {
+          "label": "Destaque",
+          "flags": [
+            "toggled"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "role": "switch",
+          "state": "on",
+          "rect": [
+            0.0,
+            112.0,
+            390.0,
+            56.0
+          ]
+        },
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            119.88525390625,
+            184.0,
+            178.2294921875,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "composicao_e_densidade",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__composicao_e_densidade__2.0.png",
+        "width": 390.0,
+        "height": 416.0
+      },
+      "reading": [
+        "1. Densidade compacta, desligado, interruptor",
+        "2. Superfície invertida, desligado, interruptor",
+        "3. Destaque, ligado, interruptor",
+        "4. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Densidade compacta",
+          "actions": [
+            "tap"
+          ],
+          "role": "switch",
+          "state": "off",
+          "rect": [
+            0.0,
+            0.0,
+            390.0,
+            112.0
+          ]
+        },
+        {
+          "label": "Superfície invertida",
+          "actions": [
+            "tap"
+          ],
+          "role": "switch",
+          "state": "off",
+          "rect": [
+            0.0,
+            112.0,
+            390.0,
+            112.0
+          ]
+        },
+        {
+          "label": "Destaque",
+          "flags": [
+            "toggled"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "role": "switch",
+          "state": "on",
+          "rect": [
+            0.0,
+            224.0,
+            390.0,
+            64.0
+          ]
+        },
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            304.0,
+            330.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__playground__1.0.png",
+        "width": 255.0,
+        "height": 68.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            178.2294921875,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_notice",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_notice__playground__2.0.png",
+        "width": 390.0,
+        "height": 128.0
+      },
+      "reading": [
+        "1. Tudo pronto para continuar."
+      ],
+      "nodes": [
+        {
+          "label": "Tudo pronto para continuar.",
+          "rect": [
+            44.0,
+            16.0,
+            330.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_rating",
+      "story": "small",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_rating__small__1.0.png",
+        "width": 144.0,
+        "height": 36.0
+      },
+      "reading": [
+        "1. Ótimo, 4 de 5"
+      ],
+      "nodes": [
+        {
+          "label": "Ótimo, 4 de 5",
+          "rect": [
+            0.0,
+            0.0,
+            127.1005859375,
+            20.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_rating",
+      "story": "small",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_rating__small__2.0.png",
+        "width": 181.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Ótimo, 4 de 5"
+      ],
+      "nodes": [
+        {
+          "label": "Ótimo, 4 de 5",
+          "rect": [
+            0.0,
+            0.0,
+            164.951171875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_rating",
+      "story": "medium",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_rating__medium__1.0.png",
+        "width": 184.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Ótimo, 4 de 5"
+      ],
+      "nodes": [
+        {
+          "label": "Ótimo, 4 de 5",
+          "rect": [
+            0.0,
+            0.0,
+            167.1005859375,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_rating",
+      "story": "medium",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_rating__medium__2.0.png",
+        "width": 221.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Ótimo, 4 de 5"
+      ],
+      "nodes": [
+        {
+          "label": "Ótimo, 4 de 5",
+          "rect": [
+            0.0,
+            0.0,
+            204.951171875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_rating",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_rating__playground__1.0.png",
+        "width": 184.0,
+        "height": 40.0
+      },
+      "reading": [
+        "1. Ótimo, 4 de 5"
+      ],
+      "nodes": [
+        {
+          "label": "Ótimo, 4 de 5",
+          "rect": [
+            0.0,
+            0.0,
+            167.1005859375,
+            24.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_rating",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_rating__playground__2.0.png",
+        "width": 221.0,
+        "height": 56.0
+      },
+      "reading": [
+        "1. Ótimo, 4 de 5"
+      ],
+      "nodes": [
+        {
+          "label": "Ótimo, 4 de 5",
+          "rect": [
+            0.0,
+            0.0,
+            204.951171875,
+            40.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "default",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__default__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            56.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "default",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__default__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "obscure",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__obscure__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            56.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "obscure",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__obscure__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "disabled",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__disabled__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            56.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "disabled",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__disabled__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__playground__1.0.png",
+        "width": 296.0,
+        "height": 72.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            56.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "ds_text_field",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "ds_text_field__playground__2.0.png",
+        "width": 296.0,
+        "height": 96.0
+      },
+      "reading": [
+        "1. E-mail, campo de texto"
+      ],
+      "nodes": [
+        {
+          "label": "E-mail",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            280.0,
+            80.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "icon_button",
+      "story": "botao_com_icone",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "icon_button__botao_com_icone__1.0.png",
+        "width": 130.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Salvar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Salvar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            113.5169906616211,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "icon_button",
+      "story": "botao_com_icone",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "icon_button__botao_com_icone__2.0.png",
+        "width": 145.0,
+        "height": 64.0
+      },
+      "reading": [
+        "1. Salvar, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Salvar",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            0.0,
+            0.0,
+            128.4339828491211,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "order_history_page",
+      "story": "default",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "order_history_page__default__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. My orders, cabeçalho",
+        "2. Ana Souza",
+        "3. Good afternoon, Ana",
+        "4. Your order history is up to date.",
+        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+        "6. Atenção: On its way",
+        "7. Track order, botão",
+        "8. Order #MX-1031\nDesk lamp · Delivered 3 December",
+        "9. Sucesso: Delivered"
+      ],
+      "nodes": [
+        {
+          "label": "My orders",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            97.7001953125,
+            28.0
+          ]
+        },
+        {
+          "label": "Ana Souza",
+          "rect": [
+            350.0,
+            16.0,
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Good afternoon, Ana",
+          "rect": [
+            24.0,
+            80.0,
+            342.0,
+            32.0
+          ]
+        },
+        {
+          "label": "Your order history is up to date.",
+          "parts": [
+            [
+              74.0,
+              140.0,
+              202.1171875,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            120.0,
+            342.0,
+            60.0
+          ]
+        },
+        {
+          "label": "Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+          "parts": [
+            [
+              44.0,
+              224.0,
+              120.2874984741211,
+              24.0
+            ],
+            [
+              144.34765625,
+              256.0,
+              201.65234375,
+              40.0
+            ],
+            [
+              44.0,
+              308.0,
+              250.220703125,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            204.0,
+            342.0,
+            208.0
+          ]
+        },
+        {
+          "label": "Atenção: On its way",
+          "rect": [
+            44.0,
+            264.0,
+            92.34765625,
+            24.0
+          ]
+        },
+        {
+          "label": "Track order",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            44.0,
+            344.0,
+            146.6654281616211,
+            48.0
+          ]
+        },
+        {
+          "label": "Order #MX-1031\nDesk lamp · Delivered 3 December",
+          "parts": [
+            [
+              44.0,
+              444.0,
+              120.2874984741211,
+              24.0
+            ],
+            [
+              142.52734375,
+              476.0,
+              203.47265625,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            424.0,
+            342.0,
+            112.0
+          ]
+        },
+        {
+          "label": "Sucesso: Delivered",
+          "rect": [
+            44.0,
+            484.0,
+            86.52734375,
+            24.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "2 texts are read only after the whole group around them, not where they appear. Merge the group into one label or separate its texts.",
+          "positions": [
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "component": "order_history_page",
+      "story": "default",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "order_history_page__default__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. My orders, cabeçalho",
+        "2. Ana Souza",
+        "3. Good afternoon, Ana",
+        "4. Your order history is up to date.",
+        "5. Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+        "6. Atenção: On its way",
+        "7. Track order, botão",
+        "8. Order #MX-1031\nDesk lamp · Delivered 3 December",
+        "9. Sucesso: Delivered"
+      ],
+      "nodes": [
+        {
+          "label": "My orders",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            130.86819458007812,
+            37.0
+          ]
+        },
+        {
+          "label": "Ana Souza",
+          "rect": [
+            350.0,
+            16.0,
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "label": "Good afternoon, Ana",
+          "rect": [
+            24.0,
+            80.0,
+            342.0,
+            128.0
+          ]
+        },
+        {
+          "label": "Your order history is up to date.",
+          "parts": [
+            [
+              74.0,
+              234.0,
+              274.0,
+              80.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            216.0,
+            342.0,
+            116.0
+          ]
+        },
+        {
+          "label": "Order #MX-1048\nEstimated delivery: 18 December\nEveryday backpack · 1 item · R$ 249,00",
+          "parts": [
+            [
+              44.0,
+              376.0,
+              238.47500610351562,
+              48.0
+            ],
+            [
+              199.6953125,
+              432.0,
+              146.3046875,
+              120.0
+            ],
+            [
+              44.0,
+              564.0,
+              302.0,
+              80.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            356.0,
+            342.0,
+            372.0
+          ]
+        },
+        {
+          "label": "Atenção: On its way",
+          "rect": [
+            44.0,
+            472.0,
+            147.6953125,
+            40.0
+          ]
+        },
+        {
+          "label": "Track order",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            44.0,
+            660.0,
+            194.23086547851562,
+            48.0
+          ]
+        },
+        {
+          "label": "Order #MX-1031\nDesk lamp · Delivered 3 December",
+          "clip": "part",
+          "parts": [
+            [
+              44.0,
+              760.0,
+              238.47500610351562,
+              48.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            740.0,
+            342.0,
+            104.0
+          ]
+        },
+        {
+          "label": "Sucesso: Delivered",
+          "clip": "all",
+          "rect": [
+            44.0,
+            856.0,
+            136.5546875,
+            40.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "component": "parcel_tracking_page",
+      "story": "default",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__default__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Parcel tracking, cabeçalho",
+        "2. Delivery updates are available.",
+        "3. Parcel #P-204\nDestination: Cedar Bay",
+        "4. In transit",
+        "5. View journey, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Parcel tracking",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            145.578125,
+            28.0
+          ]
+        },
+        {
+          "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              195.6357421875,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            80.0,
+            342.0,
+            52.0
+          ]
+        },
+        {
+          "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              168.0,
+              103.77812194824219,
+              24.0
+            ],
+            [
+              44.0,
+              236.0,
+              146.2587890625,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            148.0,
+            342.0,
+            192.0
+          ]
+        },
+        {
+          "label": "In transit",
+          "rect": [
+            44.0,
+            200.0,
+            84.49609375,
+            24.0
+          ]
+        },
+        {
+          "label": "View journey",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            44.0,
+            272.0,
+            129.4402313232422,
+            48.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "component": "parcel_tracking_page",
+      "story": "default",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__default__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Parcel tracking, cabeçalho",
+        "2. Delivery updates are available.",
+        "3. Parcel #P-204\nDestination: Cedar Bay",
+        "4. In transit",
+        "5. View journey, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Parcel tracking",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            194.99986267089844,
+            37.0
+          ]
+        },
+        {
+          "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              282.0,
+              80.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            80.0,
+            342.0,
+            112.0
+          ]
+        },
+        {
+          "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              228.0,
+              205.6062469482422,
+              48.0
+            ],
+            [
+              44.0,
+              336.0,
+              287.017578125,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            208.0,
+            342.0,
+            252.0
+          ]
+        },
+        {
+          "label": "In transit",
+          "rect": [
+            44.0,
+            284.0,
+            131.9921875,
+            40.0
+          ]
+        },
+        {
+          "label": "View journey",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            44.0,
+            392.0,
+            185.6804656982422,
+            48.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "component": "parcel_tracking_page",
+      "story": "playground",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__playground__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Parcel tracking, cabeçalho",
+        "2. Delivery updates are available.",
+        "3. Parcel #P-204\nDestination: Cedar Bay",
+        "4. In transit",
+        "5. View journey, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Parcel tracking",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            145.578125,
+            28.0
+          ]
+        },
+        {
+          "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              195.6357421875,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            80.0,
+            342.0,
+            52.0
+          ]
+        },
+        {
+          "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              168.0,
+              103.77812194824219,
+              24.0
+            ],
+            [
+              44.0,
+              236.0,
+              146.2587890625,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            148.0,
+            342.0,
+            192.0
+          ]
+        },
+        {
+          "label": "In transit",
+          "rect": [
+            44.0,
+            200.0,
+            84.49609375,
+            24.0
+          ]
+        },
+        {
+          "label": "View journey",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            44.0,
+            272.0,
+            129.4402313232422,
+            48.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "component": "parcel_tracking_page",
+      "story": "playground",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "parcel_tracking_page__playground__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Parcel tracking, cabeçalho",
+        "2. Delivery updates are available.",
+        "3. Parcel #P-204\nDestination: Cedar Bay",
+        "4. In transit",
+        "5. View journey, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Parcel tracking",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            194.99986267089844,
+            37.0
+          ]
+        },
+        {
+          "label": "Delivery updates are available.",
+          "parts": [
+            [
+              68.0,
+              96.0,
+              282.0,
+              80.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            80.0,
+            342.0,
+            112.0
+          ]
+        },
+        {
+          "label": "Parcel #P-204\nDestination: Cedar Bay",
+          "parts": [
+            [
+              44.0,
+              228.0,
+              205.6062469482422,
+              48.0
+            ],
+            [
+              44.0,
+              336.0,
+              287.017578125,
+              40.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            208.0,
+            342.0,
+            252.0
+          ]
+        },
+        {
+          "label": "In transit",
+          "rect": [
+            44.0,
+            284.0,
+            131.9921875,
+            40.0
+          ]
+        },
+        {
+          "label": "View journey",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            44.0,
+            392.0,
+            185.6804656982422,
+            48.0
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "kind": "split_group",
+          "message": "One text is read only after the whole group around it, not where it appears. Merge the group into one label or separate its texts.",
+          "positions": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "component": "signup_flow",
+      "story": "navegar",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__navegar__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Create your account, cabeçalho",
+        "2. Your details",
+        "3. Create an account to keep your orders in one place.",
+        "4. Full name, campo de texto",
+        "5. Email, campo de texto",
+        "6. Continue, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Create your account",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            196.28125,
+            28.0
+          ]
+        },
+        {
+          "label": "Your details",
+          "rect": [
+            24.0,
+            280.0,
+            125.80078125,
+            32.0
+          ]
+        },
+        {
+          "label": "Create an account to keep your orders in one place.",
+          "rect": [
+            74.0,
+            346.0,
+            274.0,
+            40.0
+          ]
+        },
+        {
+          "label": "Full name",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            424.0,
+            280.0,
+            56.0
+          ]
+        },
+        {
+          "label": "Email",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            496.0,
+            280.0,
+            56.0
+          ]
+        },
+        {
+          "label": "Continue",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            572.0,
+            131.00507736206055,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "signup_flow",
+      "story": "navegar",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__navegar__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Create your account, cabeçalho",
+        "2. Your details",
+        "3. Create an account to keep your orders in one place.",
+        "4. Full name, campo de texto",
+        "5. Email, campo de texto",
+        "6. Continue, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Create your account",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            262.91632080078125,
+            37.0
+          ]
+        },
+        {
+          "label": "Your details",
+          "rect": [
+            24.0,
+            200.0,
+            251.6015625,
+            64.0
+          ]
+        },
+        {
+          "label": "Create an account to keep your orders in one place.",
+          "rect": [
+            74.0,
+            298.0,
+            274.0,
+            120.0
+          ]
+        },
+        {
+          "label": "Full name",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            456.0,
+            280.0,
+            80.0
+          ]
+        },
+        {
+          "label": "Email",
+          "flags": [
+            "textField"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            552.0,
+            280.0,
+            80.0
+          ]
+        },
+        {
+          "label": "Continue",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            652.0,
+            163.2101593017578,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "signup_flow",
+      "story": "revisao",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__revisao__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Create your account, cabeçalho",
+        "2. Review your details",
+        "3. Account profile\nAna Souza\nAna Souza\nana@example.com",
+        "4. Sucesso: Ready to create",
+        "5. Create account, botão",
+        "6. Edit details, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Create your account",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            196.28125,
+            28.0
+          ]
+        },
+        {
+          "label": "Review your details",
+          "rect": [
+            24.0,
+            290.0,
+            204.80859375,
+            32.0
+          ]
+        },
+        {
+          "label": "Account profile\nAna Souza\nAna Souza\nana@example.com",
+          "parts": [
+            [
+              44.0,
+              358.0,
+              111.7421875,
+              24.0
+            ],
+            [
+              124.0,
+              390.0,
+              77.5218734741211,
+              24.0
+            ],
+            [
+              124.0,
+              414.0,
+              123.4541015625,
+              20.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            338.0,
+            342.0,
+            148.0
+          ]
+        },
+        {
+          "label": "Sucesso: Ready to create",
+          "rect": [
+            124.0,
+            442.0,
+            122.908203125,
+            24.0
+          ]
+        },
+        {
+          "label": "Create account",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            506.0,
+            170.4947280883789,
+            48.0
+          ]
+        },
+        {
+          "label": "Edit details",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            562.0,
+            118.62577819824219,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "signup_flow",
+      "story": "revisao",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__revisao__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Create your account, cabeçalho",
+        "2. Review your details",
+        "3. Account profile\nAna Souza\nAna Souza\nana@example.com",
+        "4. Sucesso: Ready to create",
+        "5. Create account, botão",
+        "6. Edit details, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Create your account",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            262.91632080078125,
+            37.0
+          ]
+        },
+        {
+          "label": "Review your details",
+          "rect": [
+            24.0,
+            180.0,
+            342.0,
+            128.0
+          ]
+        },
+        {
+          "label": "Account profile\nAna Souza\nAna Souza\nana@example.com",
+          "parts": [
+            [
+              44.0,
+              344.0,
+              221.234375,
+              48.0
+            ],
+            [
+              124.0,
+              400.0,
+              153.69375610351562,
+              48.0
+            ],
+            [
+              124.0,
+              448.0,
+              222.0,
+              80.0
+            ]
+          ],
+          "rect": [
+            24.0,
+            324.0,
+            342.0,
+            272.0
+          ]
+        },
+        {
+          "label": "Sucesso: Ready to create",
+          "rect": [
+            124.0,
+            536.0,
+            206.31640625,
+            40.0
+          ]
+        },
+        {
+          "label": "Create account",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            616.0,
+            241.58944702148438,
+            48.0
+          ]
+        },
+        {
+          "label": "Edit details",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            24.0,
+            672.0,
+            164.0515594482422,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "signup_flow",
+      "story": "conclusao",
+      "textScale": 1.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__conclusao__1.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Create your account, cabeçalho",
+        "2. Your account is ready. Welcome!",
+        "3. Start again, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Create your account",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            14.0,
+            196.28125,
+            28.0
+          ]
+        },
+        {
+          "label": "Your account is ready. Welcome!",
+          "rect": [
+            106.1787109375,
+            406.0,
+            209.642578125,
+            20.0
+          ]
+        },
+        {
+          "label": "Start again",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            136.18486404418945,
+            466.0,
+            117.6302719116211,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    },
+    {
+      "component": "signup_flow",
+      "story": "conclusao",
+      "textScale": 2.0,
+      "width": 390.0,
+      "height": 844.0,
+      "photo": {
+        "file": "signup_flow__conclusao__2.0.png",
+        "width": 390.0,
+        "height": 844.0
+      },
+      "reading": [
+        "1. Create your account, cabeçalho",
+        "2. Your account is ready. Welcome!",
+        "3. Start again, botão"
+      ],
+      "nodes": [
+        {
+          "label": "Create your account",
+          "flags": [
+            "header"
+          ],
+          "rect": [
+            16.0,
+            9.5,
+            262.91632080078125,
+            37.0
+          ]
+        },
+        {
+          "label": "Your account is ready. Welcome!",
+          "rect": [
+            74.0,
+            376.0,
+            274.0,
+            80.0
+          ]
+        },
+        {
+          "label": "Start again",
+          "flags": [
+            "button"
+          ],
+          "actions": [
+            "tap"
+          ],
+          "rect": [
+            113.91972351074219,
+            494.0,
+            162.16055297851562,
+            48.0
+          ]
+        }
+      ],
+      "findings": []
+    }
+  ],
+  "summary": {
+    "stories": 124,
+    "findings": 22,
+    "byKind": {
+      "missing_label": 8,
+      "touch_target": 8,
+      "split_group": 6
+    }
+  }
+}

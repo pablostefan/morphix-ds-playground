@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "sha": "64116e847081034fcd2a5f81e98c9c014c1dda8b",
+  "baseSha": "7220b6563ba52042377b60ee395c2c080f83afb9",
+  "axes": {
+    "visual": {
+      "enabled": true,
+      "changedComponents": 13,
+      "changedStories": 42,
+      "totalStories": 63,
+      "maxPercent": 100.0
+    },
+    "impact": {
+      "enabled": true,
+      "changed": 19,
+      "dependents": 7,
+      "global": true,
+      "baseAvailable": true,
+      "visuallyConfirmed": 13,
+      "visuallySame": 5,
+      "unverified": 0,
+      "unexpected": 0
+    },
+    "figma": {
+      "enabled": false
+    },
+    "explain": {
+      "enabled": true,
+      "mode": "deterministic",
+      "components": 15
+    },
+    "fuzz": {
+      "enabled": true,
+      "components": 3,
+      "findings": 6,
+      "overflow": 6,
+      "layout": 0,
+      "exception": 0,
+      "comparison": "available",
+      "newFindings": 3,
+      "storiesRun": 55,
+      "casesRun": 459,
+      "truncated": false,
+      "blocking": 0
+    },
+    "a11y": {
+      "enabled": true,
+      "findings": 22,
+      "newFindings": 8,
+      "problems": 5,
+      "newProblems": 1,
+      "readingChanges": 11,
+      "components": 3,
+      "baseAvailable": true,
+      "blocking": 0
+    }
+  },
+  "components": {
+    "checkout_page": {
+      "change": "added",
+      "visual": {
+        "status": "added",
+        "maxContentDiffPercent": 100
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "_CheckoutPageState"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "New component",
+        "reasons": [
+          "component_added"
+        ]
+      },
+      "figma": null
+    },
+    "ds_avatar": {
+      "change": "modified",
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "global",
+        "via": [
+          "buildDsTheme"
+        ],
+        "path": [
+          "buildDsTheme",
+          "DsRadius"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependent_no_pixels"
+        ]
+      },
+      "figma": null
+    },
+    "ds_badge": {
+      "change": "modified",
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "DsRadius"
+        ],
+        "path": [
+          "DsBadge",
+          "DsRadius"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "No visual change; code: md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependent_no_pixels"
+        ]
+      },
+      "figma": null
+    },
+    "ds_banner": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 19.27
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsBanner"
+        ],
+        "depth": 0,
+        "dependents": [
+          "banner",
+          "order_history_page"
+        ],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13 (+4 more)",
+        "reasons": [
+          "literal_explains"
+        ]
+      },
+      "figma": null,
+      "a11y": {
+        "findings": 16,
+        "newFindings": 8,
+        "readingChanges": 8,
+        "headline": "Interactive element without a label: VoiceOver reads only its role. Add a Semantics label, a tooltip or a visible text."
+      }
+    },
+    "ds_button": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 2.57
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsButton"
+        ],
+        "depth": 0,
+        "dependents": [
+          "danger_button",
+          "icon_button",
+          "order_history_page",
+          "parcel_tracking_page"
+        ],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13 (+1 more)",
+        "reasons": [
+          "structural_change"
+        ]
+      },
+      "figma": null
+    },
+    "ds_filter": {
+      "change": "added",
+      "visual": {
+        "status": "added",
+        "maxContentDiffPercent": 100
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsFilter"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "New component",
+        "reasons": [
+          "component_added"
+        ]
+      },
+      "figma": null
+    },
+    "ds_notice": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 0.6
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "DsRadius"
+        ],
+        "path": [
+          "DsNotice",
+          "DsTokens",
+          "DsRadius"
+        ],
+        "depth": 2,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "structural_change"
+        ]
+      },
+      "figma": null
+    },
+    "ds_rating": {
+      "change": "added",
+      "visual": {
+        "status": "added",
+        "maxContentDiffPercent": 100
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "DsRating"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "New component",
+        "reasons": [
+          "component_added"
+        ]
+      },
+      "figma": null,
+      "fuzz": {
+        "findings": 3,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 4260 pixels on the right. (ds_rating.dart:44) · small · stress · 320 px · 2x"
+      }
+    },
+    "ds_text_field": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 0.76
+      },
+      "impact": {
+        "role": "global",
+        "via": [
+          "buildDsTheme"
+        ],
+        "path": [
+          "buildDsTheme",
+          "DsRadius"
+        ],
+        "depth": 1,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependency_explains"
+        ]
+      },
+      "figma": null
+    },
+    "order_history_page": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 5.17
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "DsRadius",
+          "ds_banner",
+          "ds_button"
+        ],
+        "path": [
+          "OrderHistoryPage",
+          "DsButton"
+        ],
+        "depth": 1,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependency_explains"
+        ]
+      },
+      "figma": null,
+      "fuzz": {
+        "findings": 1,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 53 pixels on the right. (order_history_page.dart:45) · default · narrow + large text · 320 px · 2x"
+      },
+      "a11y": {
+        "findings": 1,
+        "newFindings": 0,
+        "readingChanges": 1,
+        "headline": "Reading changed: Atenção: On its way"
+      }
+    },
+    "parcel_tracking_page": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 0.17
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "DsRadius",
+          "ds_button"
+        ],
+        "path": [
+          "ParcelTrackingPage",
+          "DsButton"
+        ],
+        "depth": 1,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependency_explains"
+        ]
+      },
+      "figma": null
+    },
+    "signup_flow": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 100
+      },
+      "impact": {
+        "role": "changed",
+        "via": [],
+        "path": [
+          "_SignupFlowState"
+        ],
+        "depth": 0,
+        "dependents": [],
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "unknown",
+        "confidence": "high",
+        "headline": "auto added: false in signup_flow.dart:12 (+15 more)",
+        "reasons": [
+          "structural_change"
+        ]
+      },
+      "figma": null
+    },
+    "banner": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 6.37
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "ds_banner"
+        ],
+        "path": [
+          "bannerPreview",
+          "DsBanner"
+        ],
+        "depth": 1,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependency_explains"
+        ]
+      },
+      "figma": null,
+      "fuzz": {
+        "findings": 2,
+        "kinds": [
+          "overflow"
+        ],
+        "headline": "A RenderFlex overflowed by 173 pixels on the right. (ds_banner.dart:46) · claro · narrow + large text · 320 px · 2x"
+      },
+      "a11y": {
+        "findings": 0,
+        "newFindings": 0,
+        "readingChanges": 2,
+        "headline": "Reading changed: Nao foi possivel salvar."
+      }
+    },
+    "danger_button": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 1.79
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "ds_button"
+        ],
+        "path": [
+          "dangerButtonPreview",
+          "DsButton"
+        ],
+        "depth": 1,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependency_explains"
+        ]
+      },
+      "figma": null
+    },
+    "icon_button": {
+      "change": "modified",
+      "visual": {
+        "status": "changed",
+        "maxContentDiffPercent": 1.88
+      },
+      "impact": {
+        "role": "dependent",
+        "via": [
+          "ds_button"
+        ],
+        "path": [
+          "iconButtonPreview",
+          "DsButton"
+        ],
+        "depth": 1,
+        "visual": "changed"
+      },
+      "explain": {
+        "verdict": "intentional",
+        "confidence": "high",
+        "headline": "md 12 → 16 in ds_spacing.dart:13",
+        "reasons": [
+          "dependency_explains"
+        ]
+      },
+      "figma": null
+    },
+    "card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "global",
+        "via": [
+          "buildDsTheme"
+        ],
+        "path": [
+          "buildDsTheme",
+          "DsRadius"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
+      "explain": null,
+      "figma": null
+    },
+    "delivery_points_page": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "global",
+        "via": [
+          "buildDsTheme"
+        ],
+        "path": [
+          "buildDsTheme",
+          "DsRadius"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
+      "explain": null,
+      "figma": null
+    },
+    "ds_card": {
+      "visual": {
+        "status": "unchanged",
+        "maxContentDiffPercent": 0
+      },
+      "impact": {
+        "role": "global",
+        "via": [
+          "buildDsTheme"
+        ],
+        "path": [
+          "buildDsTheme",
+          "DsRadius"
+        ],
+        "depth": 1,
+        "visual": "same"
+      },
+      "explain": null,
+      "figma": null
+    }
+  }
+}
