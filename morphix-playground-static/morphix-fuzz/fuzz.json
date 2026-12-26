@@ -17,7 +17,7 @@
   "truncated": false,
   "storiesRun": 62,
   "casesRun": 495,
-  "elapsedMs": 5685,
+  "elapsedMs": 5202,
   "components": {
     "checkout_page": {
       "stories": {
@@ -503,5 +503,5 @@
     }
   },
   "coverage": "all",
-  "sha": "3525f72aafeab26b89cd249b6dd463885ef4df3d"
+  "sha": "26e202c7d518d1a68732590b19e6986acc7d3074"
 }
