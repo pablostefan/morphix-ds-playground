@@ -6,13 +6,13 @@
   "branchSlug": "claude-project-thread-8kxt66",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "a07984e0a0af",
   "baseSha": "3525f72aafea",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/33",
-  "updatedAt": "2026-12-26T20:46:48Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-26T20:51:47Z",
+  "closedAt": "2026-12-26T20:51:47Z",
+  "previewAvailable": false,
   "risk": {
     "level": "low",
     "reasons": []

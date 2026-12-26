@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T20:46:50Z",
+  "generatedAt": "2026-12-26T20:51:47Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,26 +13,6 @@
     "consumers": 0
   },
   "prs": [
-    {
-      "number": "33",
-      "title": "Autentica o acesso ao Morphix no Azure Pipelines",
-      "branch": "claude/project-thread-8kxt66",
-      "branchSlug": "claude-project-thread-8kxt66",
-      "baseBranch": "main",
-      "author": "pablostefan",
-      "state": "open",
-      "sha": "a07984e0a0af",
-      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/33",
-      "updatedAt": "2026-12-26T20:46:48Z",
-      "closedAt": null,
-      "previewAvailable": true,
-      "risk": "low",
-      "changedCount": 0,
-      "impactedCount": 0,
-      "pagesImpacted": 0,
-      "visuallyChanged": 0,
-      "globalChange": false
-    },
     {
       "number": "1",
       "title": "Teste: validar Morphix com componentes, página e fluxo",
@@ -84,6 +64,26 @@
         "signup_flow",
         "Signup Flow"
       ]
+    },
+    {
+      "number": "33",
+      "title": "Autentica o acesso ao Morphix no Azure Pipelines",
+      "branch": "claude/project-thread-8kxt66",
+      "branchSlug": "claude-project-thread-8kxt66",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "merged",
+      "sha": "a07984e0a0af",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/33",
+      "updatedAt": "2026-12-26T20:51:47Z",
+      "closedAt": "2026-12-26T20:51:47Z",
+      "previewAvailable": false,
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "pagesImpacted": 0,
+      "visuallyChanged": 0,
+      "globalChange": false
     },
     {
       "number": "32",
