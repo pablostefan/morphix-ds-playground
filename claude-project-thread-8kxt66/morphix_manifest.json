@@ -34,7 +34,7 @@
     {
       "ref": "DsRadius.md",
       "category": "radius",
-      "value": "12"
+      "value": "16"
     },
     {
       "ref": "DsRadius.pill",
@@ -90,6 +90,92 @@
           "name": "Cartao",
           "defaultDark": false,
           "kind": "example"
+        }
+      ]
+    },
+    {
+      "id": "checkout_page",
+      "title": "Checkout Page",
+      "description": "Resumo do pedido, com API simulada pelo Morphix.",
+      "category": "Pages",
+      "tags": [],
+      "sourcePaths": [
+        "lib/src/pages/checkout_page.dart"
+      ],
+      "previewFiles": [],
+      "className": "CheckoutPage",
+      "importUri": "package:morphix_ds_playground/src/pages/checkout_page.dart",
+      "kind": "page",
+      "viewport": {
+        "width": 820.0,
+        "height": 1180.0
+      },
+      "stories": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "coupon": "FRETE10",
+            "delivery": "standard"
+          }
+        },
+        {
+          "id": "express",
+          "name": "Express",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "coupon": "FRETE10",
+            "delivery": "express"
+          }
+        },
+        {
+          "id": "ok",
+          "name": "Ok",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "coupon": "FRETE10",
+            "delivery": "express"
+          }
+        },
+        {
+          "id": "empty",
+          "name": "Vazio",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "coupon": "FRETE10",
+            "delivery": "express"
+          }
+        },
+        {
+          "id": "error",
+          "name": "Erro",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "coupon": "FRETE10",
+            "delivery": "express"
+          }
+        },
+        {
+          "id": "loading",
+          "name": "Carregando",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "coupon": "FRETE10",
+            "delivery": "express"
+          }
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
         }
       ]
     },
@@ -523,7 +609,8 @@
           "args": {
             "message": "Seus dados foram salvos.",
             "kind": "info",
-            "onAction": null
+            "onAction": null,
+            "onDismiss": null
           }
         },
         {
@@ -818,6 +905,52 @@
       ]
     },
     {
+      "id": "ds_filter",
+      "title": "Ds Filter",
+      "description": "Filtro de lista, já no Material separado (`package:material_ui`). Os demais componentes seguem em `package:flutter/material.dart`.",
+      "category": "Inputs",
+      "tags": [
+        "material_ui",
+        "novo"
+      ],
+      "sourcePaths": [
+        "lib/src/widgets/inputs/ds_filter.dart"
+      ],
+      "previewFiles": [],
+      "className": "DsFilter",
+      "importUri": "package:morphix_ds_playground/src/widgets/inputs/ds_filter.dart",
+      "stories": [
+        {
+          "id": "default",
+          "name": "Default",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Frete grátis",
+            "selected": false,
+            "enabled": true
+          }
+        },
+        {
+          "id": "selected",
+          "name": "Selected",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Frete grátis",
+            "selected": true,
+            "enabled": true
+          }
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground"
+        }
+      ]
+    },
+    {
       "id": "ds_notice",
       "title": "Ds Notice",
       "description": "Uma mensagem curta para acompanhar uma tarefa.",
@@ -879,6 +1012,135 @@
           "name": "Playground",
           "defaultDark": false,
           "kind": "playground"
+        }
+      ]
+    },
+    {
+      "id": "ds_rating",
+      "title": "Ds Rating",
+      "description": "Nota em estrelas com um rótulo ao lado.",
+      "category": "Inputs",
+      "tags": [
+        "novo"
+      ],
+      "sourcePaths": [
+        "lib/src/widgets/inputs/ds_rating.dart"
+      ],
+      "previewFiles": [],
+      "className": "DsRating",
+      "figmaName": "Avaliação",
+      "importUri": "package:morphix_ds_playground/src/widgets/inputs/ds_rating.dart",
+      "stories": [
+        {
+          "id": "small",
+          "name": "Small",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Ótimo",
+            "value": 4,
+            "size": "small",
+            "showLabel": true
+          },
+          "code": "DsRating(\n  label: 'Ótimo',\n  value: 4,\n  size: DsRatingSize.small,\n  showLabel: true,\n)",
+          "codeBindings": [
+            {
+              "id": "label",
+              "start": 19,
+              "end": 26,
+              "kind": "string"
+            },
+            {
+              "id": "value",
+              "start": 37,
+              "end": 38,
+              "kind": "integer"
+            },
+            {
+              "id": "size",
+              "start": 61,
+              "end": 66,
+              "kind": "enumeration"
+            },
+            {
+              "id": "showLabel",
+              "start": 81,
+              "end": 85,
+              "kind": "boolean"
+            }
+          ]
+        },
+        {
+          "id": "medium",
+          "name": "Medium",
+          "defaultDark": false,
+          "kind": "variant",
+          "args": {
+            "label": "Ótimo",
+            "value": 4,
+            "size": "medium",
+            "showLabel": true
+          },
+          "code": "DsRating(\n  label: 'Ótimo',\n  value: 4,\n  size: DsRatingSize.medium,\n  showLabel: true,\n)",
+          "codeBindings": [
+            {
+              "id": "label",
+              "start": 19,
+              "end": 26,
+              "kind": "string"
+            },
+            {
+              "id": "value",
+              "start": 37,
+              "end": 38,
+              "kind": "integer"
+            },
+            {
+              "id": "size",
+              "start": 61,
+              "end": 67,
+              "kind": "enumeration"
+            },
+            {
+              "id": "showLabel",
+              "start": 82,
+              "end": 86,
+              "kind": "boolean"
+            }
+          ]
+        },
+        {
+          "id": "playground",
+          "name": "Playground",
+          "defaultDark": false,
+          "kind": "playground",
+          "code": "DsRating(\n  label: 'Ótimo',\n  value: 4,\n  size: DsRatingSize.medium,\n  showLabel: true,\n)",
+          "codeBindings": [
+            {
+              "id": "label",
+              "start": 19,
+              "end": 26,
+              "kind": "string"
+            },
+            {
+              "id": "value",
+              "start": 37,
+              "end": 38,
+              "kind": "integer"
+            },
+            {
+              "id": "size",
+              "start": 61,
+              "end": 67,
+              "kind": "enumeration"
+            },
+            {
+              "id": "showLabel",
+              "start": 82,
+              "end": 86,
+              "kind": "boolean"
+            }
+          ]
         }
       ]
     },
@@ -1158,7 +1420,9 @@
       "sourcePaths": [
         "lib/src/pages/signup_flow.dart"
       ],
-      "previewFiles": [],
+      "previewFiles": [
+        "lib/src/morphix/stories.dart"
+      ],
       "className": "SignupFlow",
       "importUri": "package:morphix_ds_playground/src/pages/signup_flow.dart",
       "kind": "page",
@@ -1168,11 +1432,22 @@
       },
       "stories": [
         {
-          "id": "default",
-          "name": "Default",
+          "id": "navegar",
+          "name": "Navegar",
           "defaultDark": false,
-          "kind": "variant",
-          "code": "SignupFlow()"
+          "kind": "example"
+        },
+        {
+          "id": "revisao",
+          "name": "Revisao",
+          "defaultDark": false,
+          "kind": "example"
+        },
+        {
+          "id": "conclusao",
+          "name": "Conclusao",
+          "defaultDark": false,
+          "kind": "example"
         }
       ]
     }
@@ -1180,8 +1455,8 @@
   "build": {
     "branch": "claude/project-thread-8kxt66",
     "branchSlug": "claude-project-thread-8kxt66",
-    "sha": "3e73cff6e7af56df88fa2b5a2fa6f5c8891c812c",
-    "shortSha": "3e73cff6e7af",
-    "builtAt": "2026-12-22T20:10:02Z"
+    "sha": "a07984e0a0aff743e5469010ab4c0739c9ef00b3",
+    "shortSha": "a07984e0a0af",
+    "builtAt": "2026-12-26T20:43:05Z"
   }
 }

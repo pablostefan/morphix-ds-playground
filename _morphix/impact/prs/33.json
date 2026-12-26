@@ -1,128 +1,38 @@
 {
   "schemaVersion": 1,
   "number": "33",
-  "title": "ci: usa o Morphix da main no Azure e libera o approve para os dois CIs",
+  "title": "Autentica o acesso ao Morphix no Azure Pipelines",
   "branch": "claude/project-thread-8kxt66",
   "branchSlug": "claude-project-thread-8kxt66",
   "baseBranch": "main",
   "author": "pablostefan",
   "state": "open",
-  "sha": "3e73cff6e7af",
-  "baseSha": "7220b6563ba5",
+  "sha": "a07984e0a0af",
+  "baseSha": "3525f72aafea",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/33",
-  "updatedAt": "2026-12-22T20:12:12Z",
+  "updatedAt": "2026-12-26T20:46:48Z",
   "closedAt": null,
   "previewAvailable": true,
   "risk": {
-    "level": "medium",
-    "reasons": [
-      "changed_components"
-    ]
+    "level": "low",
+    "reasons": []
   },
   "summary": {
-    "changedComponents": 7,
+    "changedComponents": 0,
     "internalImpacted": 0,
-    "pagesImpacted": 3,
+    "pagesImpacted": 0,
     "tokensChanged": 0,
-    "nonComponentFiles": 4,
+    "nonComponentFiles": 1,
     "visuallyChanged": 0,
     "a11yFindings": 0,
-    "fuzzFindings": 1,
+    "fuzzFindings": 0,
     "globalChange": false
   },
-  "changedComponents": [
-    {
-      "id": "ds_avatar",
-      "title": "Ds Avatar",
-      "kind": "component",
-      "category": "Display",
-      "change": "modified",
-      "impactedCount": 0,
-      "visualStatus": "unchanged",
-      "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change: only comments or formatting changed",
-      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_avatar.dart#DsAvatar"
-    },
-    {
-      "id": "ds_badge",
-      "title": "Ds Badge",
-      "kind": "component",
-      "category": "Display",
-      "change": "modified",
-      "impactedCount": 0,
-      "visualStatus": "unchanged",
-      "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change: only comments or formatting changed",
-      "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_badge.dart#DsBadge"
-    },
-    {
-      "id": "ds_button",
-      "title": "Ds Button",
-      "kind": "component",
-      "category": "Actions",
-      "change": "modified",
-      "impactedCount": 0,
-      "visualStatus": "unchanged",
-      "maxVisualDiffPercent": 0.34,
-      "explainHeadline": "No visual change: only comments or formatting changed",
-      "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
-    },
-    {
-      "id": "ds_text_field",
-      "title": "Ds Text Field",
-      "kind": "component",
-      "category": "Inputs",
-      "change": "modified",
-      "impactedCount": 0,
-      "visualStatus": "unchanged",
-      "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change: only comments or formatting changed",
-      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_text_field.dart#DsTextField"
-    },
-    {
-      "id": "order_history_page",
-      "title": "Order History Page",
-      "kind": "page",
-      "category": "Pages",
-      "change": "modified",
-      "impactedCount": 0,
-      "visualStatus": "unchanged",
-      "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change: only comments or formatting changed",
-      "graphNodeId": "package:morphix_ds_playground/src/pages/order_history_page.dart#OrderHistoryPage"
-    },
-    {
-      "id": "parcel_tracking_page",
-      "title": "Parcel Tracking Page",
-      "kind": "page",
-      "category": "Pages",
-      "change": "modified",
-      "impactedCount": 0,
-      "visualStatus": "unchanged",
-      "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change: only comments or formatting changed",
-      "graphNodeId": "package:morphix_ds_playground/src/pages/parcel_tracking_page.dart#ParcelTrackingPage"
-    },
-    {
-      "id": "signup_flow",
-      "title": "Signup Flow",
-      "kind": "page",
-      "category": "Flows",
-      "change": "modified",
-      "impactedCount": 0,
-      "visualStatus": "unchanged",
-      "maxVisualDiffPercent": 0.0,
-      "explainHeadline": "No visual change: only comments or formatting changed",
-      "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
-    }
-  ],
+  "changedComponents": [],
   "impacted": [],
   "globals": [],
   "nonComponentFiles": [
-    ".github/workflows/morphix.yml",
-    "README.md",
-    "azure-pipelines-morphix.yml",
-    "pubspec.yaml"
+    "azure-pipelines-morphix.yml"
   ],
   "externalImpact": null
 }
