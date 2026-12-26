@@ -640,8 +640,8 @@
   "build": {
     "branch": "claude/regra-modulos",
     "branchSlug": "claude-regra-modulos",
-    "sha": "a85e446304aeacc9284fedf8538ed419ecec5fc8",
-    "shortSha": "a85e446304ae",
-    "builtAt": "2026-12-26T17:55:51Z"
+    "sha": "885e0ea551ff516b212f6a61e02ec9323f1d9ad5",
+    "shortSha": "885e0ea551ff",
+    "builtAt": "2026-12-26T18:04:57Z"
   }
 }
