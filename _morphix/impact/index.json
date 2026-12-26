@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:17:35Z",
+  "generatedAt": "2026-12-26T17:58:54Z",
   "title": "Morphix DS Playground",
   "defaultBranch": "main",
   "retentionDays": 90,
@@ -13,6 +13,26 @@
     "consumers": 0
   },
   "prs": [
+    {
+      "number": "35",
+      "title": "docs: regra de separação de módulos",
+      "branch": "claude/regra-modulos",
+      "branchSlug": "claude-regra-modulos",
+      "baseBranch": "main",
+      "author": "pablostefan",
+      "state": "open",
+      "sha": "a85e446304ae",
+      "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/35",
+      "updatedAt": "2026-12-26T17:58:51Z",
+      "closedAt": null,
+      "previewAvailable": true,
+      "risk": "low",
+      "changedCount": 0,
+      "impactedCount": 0,
+      "pagesImpacted": 0,
+      "visuallyChanged": 0,
+      "globalChange": false
+    },
     {
       "number": "34",
       "title": "[Teste] Demonstra o Morphix atual, não integrar",

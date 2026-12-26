@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "number": "35",
+  "title": "docs: regra de separação de módulos",
+  "branch": "claude/regra-modulos",
+  "branchSlug": "claude-regra-modulos",
+  "baseBranch": "main",
+  "author": "pablostefan",
+  "state": "open",
+  "sha": "a85e446304ae",
+  "baseSha": "7220b6563ba5",
+  "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/35",
+  "updatedAt": "2026-12-26T17:58:51Z",
+  "closedAt": null,
+  "previewAvailable": true,
+  "risk": {
+    "level": "low",
+    "reasons": []
+  },
+  "summary": {
+    "changedComponents": 0,
+    "internalImpacted": 0,
+    "pagesImpacted": 0,
+    "tokensChanged": 0,
+    "nonComponentFiles": 3,
+    "visuallyChanged": 0,
+    "a11yFindings": 0,
+    "fuzzFindings": 0,
+    "globalChange": false
+  },
+  "changedComponents": [],
+  "impacted": [],
+  "globals": [],
+  "nonComponentFiles": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "modulos.json"
+  ],
+  "externalImpact": null
+}
