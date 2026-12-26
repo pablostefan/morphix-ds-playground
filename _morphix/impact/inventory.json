@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T19:49:30Z",
+  "generatedAt": "2026-12-26T20:21:55Z",
   "branch": "main",
-  "sha": "030a70cfbcb4",
+  "sha": "3525f72aafea",
   "counts": {
-    "components": 11,
+    "components": 13,
     "tokens": 2,
-    "pages": 4,
+    "pages": 5,
     "consumers": 0
   },
   "items": [
@@ -31,6 +31,18 @@
       "hasPreview": true,
       "storyCount": 1,
       "dependentsCount": 0
+    },
+    {
+      "id": "checkout_page",
+      "title": "Checkout Page",
+      "package": "morphix_ds_playground",
+      "kind": "page",
+      "category": "Pages",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 7,
+      "dependentsCount": 0,
+      "graphNodeId": "package:morphix_ds_playground/src/pages/checkout_page.dart#CheckoutPage"
     },
     {
       "id": "danger_button",
@@ -88,7 +100,7 @@
       "documented": true,
       "hasPreview": true,
       "storyCount": 5,
-      "dependentsCount": 2,
+      "dependentsCount": 3,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_banner.dart#DsBanner"
     },
     {
@@ -100,7 +112,7 @@
       "documented": true,
       "hasPreview": true,
       "storyCount": 8,
-      "dependentsCount": 3,
+      "dependentsCount": 4,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/actions/ds_button.dart#DsButton"
     },
     {
@@ -112,8 +124,20 @@
       "documented": true,
       "hasPreview": true,
       "storyCount": 2,
-      "dependentsCount": 4,
+      "dependentsCount": 5,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/display/ds_card.dart#DsCard"
+    },
+    {
+      "id": "ds_filter",
+      "title": "Ds Filter",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Inputs",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 3,
+      "dependentsCount": 0,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_filter.dart#DsFilter"
     },
     {
       "id": "ds_notice",
@@ -126,6 +150,18 @@
       "storyCount": 5,
       "dependentsCount": 1,
       "graphNodeId": "package:morphix_ds_playground/src/widgets/feedback/ds_notice.dart#DsNotice"
+    },
+    {
+      "id": "ds_rating",
+      "title": "Ds Rating",
+      "package": "morphix_ds_playground",
+      "kind": "component",
+      "category": "Inputs",
+      "documented": true,
+      "hasPreview": true,
+      "storyCount": 3,
+      "dependentsCount": 1,
+      "graphNodeId": "package:morphix_ds_playground/src/widgets/inputs/ds_rating.dart#DsRating"
     },
     {
       "id": "ds_text_field",
@@ -182,7 +218,7 @@
       "category": "Flows",
       "documented": true,
       "hasPreview": true,
-      "storyCount": 1,
+      "storyCount": 3,
       "dependentsCount": 0,
       "graphNodeId": "package:morphix_ds_playground/src/pages/signup_flow.dart#SignupFlow"
     }
@@ -193,14 +229,14 @@
       "name": "DsRadius",
       "package": "morphix_ds_playground",
       "file": "lib/src/tokens/ds_spacing.dart",
-      "dependentsCount": 7
+      "dependentsCount": 8
     },
     {
       "id": "package:morphix_ds_playground/src/tokens/ds_spacing.dart#DsSpacing",
       "name": "DsSpacing",
       "package": "morphix_ds_playground",
       "file": "lib/src/tokens/ds_spacing.dart",
-      "dependentsCount": 10
+      "dependentsCount": 12
     }
   ]
 }

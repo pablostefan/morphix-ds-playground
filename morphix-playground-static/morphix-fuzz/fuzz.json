@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 1,
+  "settings": {
+    "width": 600,
+    "narrowWidth": 320,
+    "textScale": 2.0,
+    "longTextLength": 160,
+    "maxCases": 100,
+    "version": 1,
+    "kinds": [
+      "exception",
+      "layout",
+      "overflow"
+    ]
+  },
+  "done": true,
+  "truncated": false,
+  "storiesRun": 62,
+  "casesRun": 495,
+  "elapsedMs": 5685,
+  "components": {
+    "checkout_page": {
+      "stories": {
+        "standard": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "express": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "ok": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "empty": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "error": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "loading": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_avatar": {
+      "stories": {
+        "small": {
+          "cases": 9,
+          "invalid": 0,
+          "findings": []
+        },
+        "medium": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "large": {
+          "cases": 9,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_badge": {
+      "stories": {
+        "neutral": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "success": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "warning": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "error": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "dense": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_banner": {
+      "stories": {
+        "info": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "success": {
+          "cases": 12,
+          "invalid": 0,
+          "findings": []
+        },
+        "error": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "disabled": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_button": {
+      "stories": {
+        "primary": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "secondary": {
+          "cases": 12,
+          "invalid": 0,
+          "findings": []
+        },
+        "danger": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "loading": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "disabled": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "icone": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "danger_factory": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_card": {
+      "stories": {
+        "default": {
+          "cases": 8,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 8,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_filter": {
+      "stories": {
+        "default": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "selected": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 10,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_notice": {
+      "stories": {
+        "neutral": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "highlighted": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "inverted": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "composicao_e_densidade": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "ds_rating": {
+      "stories": {
+        "small": {
+          "cases": 12,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "message": "A RenderFlex overflowed by 4260 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/inputs/ds_rating.dart:44",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum",
+                  "value": 100.0
+                }
+              }
+            }
+          ]
+        },
+        "medium": {
+          "cases": 12,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "message": "A RenderFlex overflowed by 4300 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/inputs/ds_rating.dart:44",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum",
+                  "value": 100.0
+                }
+              }
+            }
+          ]
+        },
+        "playground": {
+          "cases": 12,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "message": "A RenderFlex overflowed by 4300 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/inputs/ds_rating.dart:44",
+              "cases": 3,
+              "example": {
+                "label": "stress",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {
+                  "label": "Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum dolor sit amet consectetur Donaudampfschifffahrtsgesellschaft Lorem ipsum",
+                  "value": 100.0
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "ds_text_field": {
+      "stories": {
+        "default": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "obscure": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "disabled": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 11,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "parcel_tracking_page": {
+      "stories": {
+        "default": {
+          "cases": 5,
+          "invalid": 0,
+          "findings": []
+        },
+        "playground": {
+          "cases": 5,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "banner": {
+      "stories": {
+        "claro": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "message": "A RenderFlex overflowed by 173 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/feedback/ds_banner.dart:46",
+              "cases": 1,
+              "example": {
+                "label": "narrow + large text",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {}
+              }
+            }
+          ]
+        },
+        "escuro": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "message": "A RenderFlex overflowed by 173 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/feedback/ds_banner.dart:46",
+              "cases": 1,
+              "example": {
+                "label": "narrow + large text",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {}
+              }
+            }
+          ]
+        }
+      }
+    },
+    "card": {
+      "stories": {
+        "cartao": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "message": "A RenderFlex overflowed by 84 pixels on the bottom.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/widgets/display/ds_card.dart:28",
+              "cases": 2,
+              "example": {
+                "label": "narrow + large text",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {}
+              }
+            }
+          ]
+        }
+      }
+    },
+    "danger_button": {
+      "stories": {
+        "acao_destrutiva": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "delivery_points_page": {
+      "stories": {
+        "ok": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "empty": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "error": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "loading": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "icon_button": {
+      "stories": {
+        "botao_com_icone": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    },
+    "order_history_page": {
+      "stories": {
+        "default": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": [
+            {
+              "kind": "overflow",
+              "message": "A RenderFlex overflowed by 53 pixels on the right.",
+              "location": "/home/runner/work/morphix-ds-playground/morphix-ds-playground/lib/src/pages/order_history_page.dart:45",
+              "cases": 1,
+              "example": {
+                "label": "narrow + large text",
+                "width": 320.0,
+                "textScale": 2.0,
+                "knobs": {}
+              }
+            }
+          ]
+        }
+      }
+    },
+    "signup_flow": {
+      "stories": {
+        "navegar": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "revisao": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        },
+        "conclusao": {
+          "cases": 4,
+          "invalid": 0,
+          "findings": []
+        }
+      }
+    }
+  },
+  "coverage": "all",
+  "sha": "3525f72aafeab26b89cd249b6dd463885ef4df3d"
+}
