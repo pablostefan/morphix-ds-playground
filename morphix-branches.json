@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:22:03Z",
+  "generatedAt": "2026-12-26T20:43:54Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -15,13 +15,6 @@
       "shortSha": "3e73cff6e7af",
       "builtAt": "2026-12-22T20:10:02Z",
       "componentCount": 15
-    },
-    {
-      "slug": "claude-project-thread-dglxc5",
-      "branch": "claude/project-thread-dglxc5",
-      "shortSha": "b3bab0215382",
-      "builtAt": "2026-12-22T10:36:55Z",
-      "componentCount": 17
     },
     {
       "slug": "codex-test-latest-morphix",
