@@ -29,6 +29,10 @@ O [plano de evolução](docs/PLAYGROUND_EVOLUTION.md) registra os próximos cen�
 
 O SDK e as anotações usam o mesmo commit publicado do Morphix. Para atualizar a integração, altere todas as referências Git do Morphix em `pubspec.yaml`, inclusive a de `dependency_overrides`, para o mesmo commit e valide novamente.
 
+Para gerar as telas do fluxo de compra, rode `dart run morphix capture --flow compra --profile phone`. O job `capture` anexa o mesmo resultado a cada PR.
+
+O app `examples/loja_demo` consome o design system e alimenta os usos depreciados do grafo.
+
 O Morphix interpreta um subconjunto dos parâmetros do `@Preview`: por exemplo, `theme`, `textScaleFactor` e `localizations` ainda não são aplicados. Consulte a documentação do Morphix para as limitações completas.
 
 Na versão fixada, valores padrão de propriedades que referenciam constantes próprias podem gerar código sem o import necessário. Por isso, o valor padrão de `DsCard.padding` está explícito no construtor; o token equivalente é `DsSpacing.md`.

@@ -1,0 +1,12 @@
+name: loja_demo
+description: App consumidor mínimo, para o grafo achar usos depreciados do DS.
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  morphix_ds_playground:
+    path: ../..
