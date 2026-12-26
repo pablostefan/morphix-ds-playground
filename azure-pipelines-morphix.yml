@@ -28,6 +28,14 @@ pool:
   vmImage: ubuntu-latest
 
 steps:
+  # O repositório do Morphix é privado: o `flutter pub get` precisa de acesso.
+  # O git lê MORPHIX_TOKEN só na hora de clonar; o token não vai para o disco.
+  - bash: |
+      set -euo pipefail
+      git config --global credential.https://github.com/pablostefan/morphix.git.helper \
+        '!f() { test "$1" = get && echo username=x-access-token && echo "password=$MORPHIX_TOKEN"; }; f'
+    displayName: Configure Morphix access
+
   - template: templates/azure-pipelines/morphix.yml@morphix
     parameters:
       config: morphix-azure.yaml
