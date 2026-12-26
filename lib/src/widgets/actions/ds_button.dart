@@ -29,6 +29,8 @@ class DsButton extends StatelessWidget {
        leading = null;
 
   /// Acao destrutiva, sempre em [DsButtonVariant.danger].
+  // DEMO: depreciado para o grafo listar quem ainda usa, inclusive no app consumidor.
+  @Deprecated('Use DsButton(variant: DsButtonVariant.danger).')
   factory DsButton.danger({required String label, VoidCallback? onPressed}) =>
       DsButton(
         label: label,

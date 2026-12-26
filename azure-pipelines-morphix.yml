@@ -21,7 +21,7 @@ resources:
     - repository: morphix
       type: github
       name: pablostefan/morphix
-      ref: refs/heads/feat/azure-github-repo
+      ref: refs/heads/main
       endpoint: github-morphix
 
 pool:

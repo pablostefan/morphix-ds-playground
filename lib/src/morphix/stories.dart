@@ -3,6 +3,7 @@ import 'package:morphix_annotations/morphix_annotations.dart';
 
 import '../widgets/actions/ds_button.dart';
 import '../theme/ds_tokens.dart';
+import '../pages/signup_flow.dart';
 import '../widgets/feedback/ds_notice.dart';
 
 // Stories escritas a mao para o que o construtor nao gera.
@@ -14,6 +15,20 @@ Widget dsButtonIcon(BuildContext context) =>
 @Story(DsButton, name: 'Danger (factory)')
 Widget dsButtonDanger(BuildContext context) =>
     DsButton.danger(label: 'Excluir', onPressed: () {});
+
+// Etapas do fluxo de cadastro: a primeira navega, as demais abrem uma tela fixa.
+
+@Story(SignupFlow, name: 'Navegar')
+Widget signupNavigate(BuildContext context) =>
+    const SignupFlow(key: ValueKey('navigate'));
+
+@Story(SignupFlow, name: 'Revisao')
+Widget signupReview(BuildContext context) =>
+    const SignupFlow.review(key: ValueKey('review'));
+
+@Story(SignupFlow, name: 'Conclusao')
+Widget signupDone(BuildContext context) =>
+    const SignupFlow.done(key: ValueKey('done'));
 
 /// Exercises combinations while retaining the catalog's brand and brightness.
 @Story(DsNotice, name: 'Composicao e densidade')
