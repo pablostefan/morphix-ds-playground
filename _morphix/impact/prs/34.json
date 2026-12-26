@@ -6,13 +6,13 @@
   "branchSlug": "claude-demo-morphix-atual-1797970075",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "64116e847081",
   "baseSha": "7220b6563ba5",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/34",
-  "updatedAt": "2026-12-22T20:17:33Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-26T20:20:14Z",
+  "closedAt": "2026-12-26T20:20:14Z",
+  "previewAvailable": false,
   "risk": {
     "level": "high",
     "reasons": [

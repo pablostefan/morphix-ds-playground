@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:49:40Z",
+  "generatedAt": "2026-12-26T20:20:14Z",
   "defaultBranch": "main",
   "branches": [
     {
@@ -8,13 +8,6 @@
       "shortSha": "030a70cfbcb4",
       "builtAt": "2026-12-26T19:49:12Z",
       "componentCount": 15
-    },
-    {
-      "slug": "claude-demo-morphix-atual-1797970075",
-      "branch": "claude/demo-morphix-atual-1797970075",
-      "shortSha": "64116e847081",
-      "builtAt": "2026-12-22T20:12:56Z",
-      "componentCount": 18
     },
     {
       "slug": "claude-project-thread-8kxt66",
