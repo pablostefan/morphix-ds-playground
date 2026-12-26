@@ -1,0 +1,46 @@
+{
+  "modulos": {
+    "ds": {
+      "pasta": "lib/morphix_ds_playground.dart",
+      "esconde": "o que o pacote oferece para fora",
+      "pode_usar": ["pages", "theme", "tokens", "widgets"]
+    },
+    "pages": {
+      "pasta": "lib/src/pages",
+      "esconde": "páginas e fluxos de exemplo",
+      "pode_usar": ["widgets"]
+    },
+    "widgets": {
+      "pasta": "lib/src/widgets",
+      "esconde": "aparência e comportamento dos componentes",
+      "pode_usar": ["tokens"]
+    },
+    "theme": {
+      "pasta": "lib/src/theme",
+      "esconde": "montagem do ThemeData",
+      "pode_usar": ["tokens"]
+    },
+    "tokens": {
+      "pasta": "lib/src/tokens",
+      "esconde": "valores de marca e espaçamento",
+      "pode_usar": []
+    },
+    "morphix": {
+      "pasta": "lib/src/morphix",
+      "esconde": "anotações e histórias do catálogo Morphix",
+      "pode_usar": ["pages", "theme", "tokens", "widgets"]
+    },
+    "tools": {
+      "pasta": "tools",
+      "esconde": "verificação de regressão",
+      "pode_usar": []
+    }
+  },
+  "excecoes": [
+    {
+      "de": "lib/src/widgets/feedback/ds_notice.dart",
+      "para": "lib/src/theme/ds_tokens.dart",
+      "motivo": "Antigo: o aviso lê os tokens pela pasta do tema."
+    }
+  ]
+}

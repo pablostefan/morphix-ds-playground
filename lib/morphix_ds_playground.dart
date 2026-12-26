@@ -10,6 +10,7 @@ export 'src/widgets/display/ds_badge.dart';
 export 'src/widgets/display/ds_card.dart';
 export 'src/widgets/feedback/ds_banner.dart';
 export 'src/widgets/feedback/ds_notice.dart';
+export 'src/widgets/inputs/ds_filter.dart';
 export 'src/widgets/inputs/ds_rating.dart';
 export 'src/widgets/inputs/ds_text_field.dart';
 export 'src/pages/checkout_page.dart';
