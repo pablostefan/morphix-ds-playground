@@ -6,13 +6,13 @@
   "branchSlug": "claude-regra-modulos",
   "baseBranch": "main",
   "author": "pablostefan",
-  "state": "open",
+  "state": "merged",
   "sha": "885e0ea551ff",
   "baseSha": "7220b6563ba5",
   "prUrl": "https://github.com/pablostefan/morphix-ds-playground/pull/35",
-  "updatedAt": "2026-12-26T18:07:13Z",
-  "closedAt": null,
-  "previewAvailable": true,
+  "updatedAt": "2026-12-26T19:48:04Z",
+  "closedAt": "2026-12-26T19:48:04Z",
+  "previewAvailable": false,
   "risk": {
     "level": "low",
     "reasons": []
